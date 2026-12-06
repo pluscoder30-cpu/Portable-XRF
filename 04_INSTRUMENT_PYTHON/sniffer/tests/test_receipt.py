@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import copy
 import json
+from pathlib import Path
 
 import numpy as np
 import pytest
@@ -158,6 +159,28 @@ def test_provenance_is_carried_into_the_receipt():
     assert receipt["provenance"] == "instrument"
     assert receipt["report"]["provenance"] == "instrument"
     assert verify_receipt(receipt)["ok"]
+
+
+def test_legacy_simulated_provenance_still_verifies():
+    """The pre-2026-11-09 provenance class ``simulated`` is the instrument's
+    own forward response under its legacy spelling; the verifier still accepts
+    it, so receipts sealed before the rename verify."""
+    receipt = seal(minimal_report("simulated"), timestamp=1_700_000_000.0)
+    assert receipt["provenance"] == "simulated"
+    assert receipt["report"]["provenance"] == "simulated"
+    verdict = verify_receipt(receipt)
+    assert verdict["ok"], verdict
+    assert verdict["checks"]["provenance"]["ok"]
+
+    # an actual receipt sealed before the 2026-11-09 rename (seq 9, ES256)
+    legacy_path = (Path(__file__).resolve().parents[2] / "TISSUE_CHANNEL"
+                   / "first_reading.receipt.json")
+    legacy = json.loads(legacy_path.read_text(encoding="utf-8"))
+    assert legacy["provenance"] == "simulated"
+    assert legacy["report"]["provenance"] == "simulated"
+    legacy_verdict = verify_receipt(legacy)
+    assert legacy_verdict["ok"], legacy_verdict
+    assert legacy_verdict["checks"]["provenance"]["ok"]
 
 
 def test_receipt_is_canonical_json_serialisable():

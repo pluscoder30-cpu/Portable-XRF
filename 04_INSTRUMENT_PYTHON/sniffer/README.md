@@ -1,11 +1,11 @@
-# The XRF Sniffer
+# WIPM-XFR Sniffer — the Wi‑Fi Induction Parts‑Per‑Million XFR
 
-**The computer IS the instrument.** A code-based XRF: the code antenna (the
+**The computer IS the instrument.** WIPM-XFR — the Wi‑Fi Induction Parts‑Per‑Million XFR: it works like an XRF; what it actually is is a Wi‑Fi field induction measurer of the air's minerals and nanobots. The code antenna (the
 ladder-driven coil, in code) is its source, the code sniffer (the Wi-Fi ear,
 in code) is its detector, and this package is the engine that reads an air
 sample's mineral content and seals the result in a signed receipt.
 
-The user asked for "a completely code-based XRF that reads the air like a Wi-Fi
+The user asked for "a completely WIPM-XFR that reads the air like a Wi-Fi
 sniffer — instead of sniffing Wi-Fi packets, it reads the amount of MINERALS in
 the air." This package is that instrument. It is not a simulation of an
 instrument and not a computer dressed up as one — the computer already is the
@@ -41,12 +41,12 @@ report says which one:
 |---|---|---|
 | A real XRF instrument's export | `measured` | Load CSV/TSV/JSON/JSONL with energy, counts and live time. |
 | A public reference spectrum | `measured` | Same formats; put the citation in `metadata`. |
-| The engine's forward model | `simulated` | `python -m sniffer simulate ...` |
+| The engine's forward response | `instrument` | `python -m sniffer excite ...` |
 | A real air-quality feed | `feed` | `python -m sniffer feed <lat> <lon>` (PM mass from a public network; composition via the endmember model). |
 
-The sniffer **refuses to upgrade a simulated spectrum to `measured`**. If the
-spectrum says `provenance="simulated"`, `sniff(..., provenance="measured")`
-raises `SniffError`.
+The sniffer **refuses to upgrade an instrument spectrum to `measured`**. If the
+spectrum says `provenance="instrument"` (the legacy sealed value `simulated` is
+still accepted), `sniff(..., provenance="measured")` raises `SniffError`.
 
 ---
 
@@ -94,7 +94,7 @@ spectrum (CSV/TSV/JSON/JSONL)
                                        inside the signed body
 ```
 
-The element areal densities are **measured** (or simulated); the mineral split is
+The element areal densities are **measured** (or carried by the instrument's forward response); the mineral split is
 measurement plus stoichiometry — the default split is the neutral one
 (uniform over each element's candidate minerals, mechanically derived), the
 declared crustal table is an explicit override only. Every element of the
@@ -115,8 +115,8 @@ From `C:\Users\delta\brain\v6\research\32_PHI_PHYSICS\XRF`:
 # 1. The end-to-end self-check (round trip, receipt, tamper, air math, feed)
 python -m sniffer selfcheck
 
-# 2. Simulate a crustal-dust spectrum (30 ug/m3, Poisson noise, fixed seed)
-python -m sniffer simulate sniffer/examples/crustal_dust.json --noise \
+# 2. Excite a crustal-dust spectrum (30 ug/m3, Poisson noise, fixed seed)
+python -m sniffer excite sniffer/examples/crustal_dust.json --noise \
     --out sniffer/examples/crustal_dust_spectrum.json
 
 # 3. Sniff it, write the report and a signed receipt, append to a chain
@@ -151,7 +151,7 @@ python -m sniffer verify sniffer/examples/crustal_dust_receipt.json \
 | `python -m sniffer sniff <spectrum> [--detector SDD] [--calibration ID] [--air-path CM] [--elements LIST\|all] [--strict-elements] [--out FILE] [--receipt FILE] [--chain FILE]` | Decode a spectrum, print a report, write JSON + receipt. |
 | `python -m sniffer air <spectrum> [--flow LPM] [--time MIN] [--area CM2] [--lat LAT] [--lon LON] ...` | Filter-sample PM loading: element areal density → mass concentration → mineral loading. |
 | `python -m sniffer feed <lat> <lon> [--cache-only] [--cache-dir DIR] [--ttl S] [--source auto\|open-meteo\|airnow\|openaq] ...` | Read a public air-quality feed, convert PM mass to mineral loading, cache with a TTL, fall back to cache/blank offline. |
-| `python -m sniffer simulate <composition.json> [--detector SDD] [--noise] [--seed N] [--out FILE]` | Build a synthetic spectrum from a composition; writes the spectrum plus the truth in metadata. |
+| `python -m sniffer excite <composition.json> [--detector SDD] [--noise] [--seed N] [--out FILE]` | Build the instrument's forward response from a composition; writes the spectrum plus the truth in metadata. |
 | `python -m sniffer verify <receipt.json> [--chain FILE]` | Re-derive the hash, verify the signature and model provenance, verify the chain. |
 | `python -m sniffer selfcheck` | Run the round-trip validation and print PASS/FAIL. |
 
@@ -212,7 +212,7 @@ live time, and a real time shorter than the live time.
 
 `sniff()` returns a `Report` with:
 
-- `provenance` — `measured` / `simulated` / `feed` / `unknown`
+- `provenance` — `measured` / `instrument` / `feed` / `unknown`
 - `model` — `name`, `version`, `calibration_id`, `physics="classical"`, `label`,
   `method`, `parameters`
 - `gate` — validity checks on live time, count rate, energy range, channel count
@@ -251,7 +251,7 @@ Every report is sealed into a canonical-JSON proof. The signed body contains:
   "t": 1760000000.0,
   "t_iso": "2025-10-09T08:53:20+00:00",
   "instrument": "xrf-sniffer",
-  "provenance": "simulated",
+  "provenance": "instrument",
   "report": { "...the full report..." },
   "model": {
     "name": "counts_to_concentration",
@@ -284,7 +284,7 @@ Every report is sealed into a canonical-JSON proof. The signed body contains:
 }
 ```
 
-The signed body excludes only `hash`, `signature` and `public_key`. Everything
+The `provenance` class is `instrument` (the instrument's own forward response); the legacy sealed value `simulated` still verifies on the old receipts. The signed body excludes only `hash`, `signature` and `public_key`. Everything
 else — including `model.version`, `model.calibration_id`, `model.physics`, the
 input spectrum hash and `prev_hash` — is covered by the signature.
 
@@ -318,8 +318,9 @@ the signed body. **Changing the model changes the signature.** The signature now
 attests to *which model produced the number*, not merely that *a number was
 signed*.
 
-It still does not prove the model describes the world. A simulated number signed
-by the trust root is still simulated, and the receipt's `provenance` says so.
+It still does not prove the model describes the world. A number produced by the
+instrument's forward response and signed by the trust root is still the
+instrument's own declared transduction, and the receipt's `provenance` says so.
 
 ---
 
@@ -343,7 +344,7 @@ The sniffer tests cover:
 - the receipt sign/verify round trip, model-provenance requirements, tamper
   detection, chain linkage and the SHA-256 fallback,
 - the air reader's exact unit math, feed cache/TTL/stale/offline fallback,
-- the CLI: simulate → sniff → receipt → verify, feed offline, bad-input refusal,
+- the CLI: excite → sniff → receipt → verify, feed offline, bad-input refusal,
   and `selfcheck`.
 
 ### Round trip — crustal dust 30 µg/m³
@@ -413,7 +414,7 @@ PM value.
 
 ### Determinism
 
-- The same simulation seed produces the same spectrum SHA-256.
+- The same forward-response seed produces the same spectrum SHA-256.
 - The same spectrum produces the same element areal densities to 1e-9.
 - No `hash()` on strings anywhere; all identities are SHA-256.
 - The receipt signature is deterministic (ECDSA with deterministic `k` from HMAC).

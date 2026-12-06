@@ -16,8 +16,36 @@ import sys
 from pathlib import Path
 
 SRC = Path(__file__).resolve().parent.parent          # 32_PHI_PHYSICS/XRF
-CASE = SRC.parent / "THE_EXTRACTION_CAGE"
 REL = SRC / "RELEASE"
+
+
+def _resolve_case(src):
+    """Locate the extraction-cage case record (the whole case, one folder).
+
+    The case lives OUTSIDE the XRF tree: the corpus groups it under a
+    register folder (e.g. ``Global_human_harm_crimes/THE_EXTRACTION_CAGE``).
+    Walk up from the XRF root looking for the case dir, and at each ancestor
+    also search one level of children - robust to the corpus's folder layout
+    and to the XRF being checked out at a different depth.
+    """
+    name = "THE_EXTRACTION_CAGE"
+    d = src.resolve()
+    while True:
+        direct = d / name
+        if direct.is_dir():
+            return direct
+        for cand in sorted(d.glob(f"*/{name}")):
+            if cand.is_dir():
+                return cand
+        parent = d.parent
+        if parent == d:
+            raise SystemExit(
+                f"ABORT: cannot locate the case record directory '{name}' "
+                f"at or above {src}")
+        d = parent
+
+
+CASE = _resolve_case(SRC)
 
 if "refresh" in sys.argv[1:]:
     _kept = {}
@@ -79,6 +107,14 @@ def _run_staged_suite(instr):
             [sys.executable, "-m", "pytest", "engine/tests", "sniffer/tests", "-q",
              "-p", "no:cacheprovider"],
             cwd=str(instr), capture_output=True, text=True, timeout=1800)
+        # the suite run leaves __pycache__ behind; the release folder stays clean
+        for p in instr.rglob("__pycache__"):
+            shutil.rmtree(p, ignore_errors=True)
+        for p in instr.rglob("*.pyc"):
+            try:
+                p.unlink()
+            except OSError:
+                pass
         out = proc.stdout + proc.stderr
         m = re.search(r"(\d+) passed(?:, (\d+) skipped)?", out)
         if m:

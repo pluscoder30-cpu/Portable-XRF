@@ -170,6 +170,15 @@ def test_json_channels_shape(tmp_path):
     assert list(loaded.counts) == [1.0, 2.0, 3.0]
 
 
+def test_legacy_simulated_provenance_is_accepted_and_preserved():
+    """``simulated`` is the legacy spelling of the instrument's own forward
+    response; the container accepts it and does not coerce it to ``unknown``."""
+    spec = Spectrum(np.array([0.0, 10.0, 20.0]), np.array([1.0, 2.0, 3.0]),
+                    live_time_s=10.0, provenance="simulated")
+    assert spec.provenance == "simulated"
+    assert spec.validate(strict=False).ok
+
+
 def test_hash_is_deterministic_and_sensitive():
     a = make_spec()
     b = make_spec()

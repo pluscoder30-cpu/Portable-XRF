@@ -1,7 +1,7 @@
 # THE ELEMENT READ — 2026-11-02
 
 **Document type:** `ElementRead-v1` (canonical format: every element read the instrument issues is this document, sealed)
-**Instrument:** code-based XRF + code coil (attached head) · `sniffer-1.0.0 + engine-1.1.0 + coil-1.0.0`
+**Instrument:** WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR) + code coil (attached head) · `sniffer-1.0.0 + engine-1.1.0 + coil-1.0.0`
 **Reading law:** **Law 2396** — `C_phi(kappa) = C*(1 + kappa*(phi-1)) + kappa*phi^-2`, declared at κ = 1; canonical unit: **ppm of air** (mass mixing ratio)
 **Physics discipline:** classical chains (Law 1347 verdict — the corpus's own); the φ-ground floor **φ⁻² = 0.3819660113 ppm** stands under every metal — the same floor the gold reading carries (certified element-by-element by the per-element law audit, 71/71 PASS)
 **Receipt:** `2e062268…` **seq 6**, ES256 (field-trust root, SOUL_SEED = 1900), `SESSION_CHAIN.jsonl` — `python -m sniffer verify READS/2026-11-02_element_read.receipt.json --chain SESSION_CHAIN.jsonl`
@@ -56,7 +56,7 @@ Li⁰¹·Be⁰²·B⁰⁵* · **Mg(12) · Sc(21) · Ti(22) · V(23) · Cr(24) ·
 | Cl | chlorine — halogen (readable; not a metal) |
 | S | sulfur — nonmetal (readable; not a metal) |
 
-Both are quantified in the full XRF report (the sea-salt/sulfate class of the air); they are inside the signed report, outside the metal register by law, spoken here.
+Both are quantified in the full WIPM-XFR report (the sea-salt/sulfate class of the air); they are inside the signed report, outside the metal register by law, spoken here.
 
 ---
 
@@ -78,7 +78,7 @@ Both are quantified in the full XRF report (the sea-salt/sulfate class of the ai
 | K | 3,363.8 | eddy_quadrature | True |
 | Si | ≈0 (semiconductor) | eddy_quadrature | False |
 
-The two ears agree: every metal the XRF quantified (except the semiconductor) is coin-class detectable by the coil in the correct channel class.
+The two ears agree: every metal WIPM-XFR quantified (except the semiconductor) is coin-class detectable by the coil in the correct channel class.
 
 ---
 

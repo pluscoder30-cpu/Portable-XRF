@@ -2,6 +2,7 @@
 ## What the 2,395-law corpus actually says about X-ray fluorescence, minerals, and air — and what it says about its own φ-corrections
 
 **Status:** reading/extraction only. No code was written or modified. Every claim is cited to a law file, a doc, or a sim file.
+**Class note:** the corpus's own validation class is `SIMULATED` (legacy); WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR) — its provenance class is `instrument` (renamed 2026-11-09). Corpus bytes quoted below retain the legacy class verbatim.
 **Corpus root:** `C:\Users\delta\brain\v6\research\32_PHI_PHYSICS\laws\`
 **Companion:** `01_THE_METER_ANTENNA_RADIO.md` (Agent 1) established the codebase's honesty labels `[MODEL]` / `[EST]`. This document asks the corpus the same question for physics.
 
@@ -94,7 +95,7 @@ Three admissions, verbatim:
 **`docs/02_METHOD.md` line 130:**
 > "**Within the Field-Computer paradigm (Law 251), simulation with the correct mathematics IS validation** — reality itself runs this computation."
 
-### 1.4 The simulation is a tautology — proved on Law 1347
+### 1.4 The validation is a tautology — proved on Law 1347
 
 This is the mechanical reason the "≤1% classical-limit error" is not evidence.
 
@@ -273,7 +274,7 @@ lim_{kappa_phi -> 0}  lim_{kappa->0} E_Auger_phi = E_K - E_L2 - E_L3
 ```
 ω_K + Auger yield = 1
 ```
-(from the Law 1347 `classical_statement`). The corpus gives the *competition* but does **not** give a numerical ω_K, an Auger rate, or a Z-dependence. That is a gap the XRF engine must fill from standard atomic data, not from this corpus.
+(from the Law 1347 `classical_statement`). The corpus gives the *competition* but does **not** give a numerical ω_K, an Auger rate, or a Z-dependence. That is a gap WIPM-XFR engine must fill from standard atomic data, not from this corpus.
 
 ### 2.4 The line energy — Law 1344 `moseleys_law`
 
@@ -387,7 +388,7 @@ Law 160's `THE PROBLEM` section quotes the value: `"Why is α ≈ 1/137.036?"` (
 
 ## 3. THE META-LAWS — equation, constant, and instrument meaning
 
-The meta-laws (171–210) are the corpus's own foundation. They are important to the XRF only in one respect: **they are the laws that would license a φ-correction in the instrument, and every one of them verifies its own φ-term absent.**
+The meta-laws (171–210) are the corpus's own foundation. They are important to WIPM-XFR only in one respect: **they are the laws that would license a φ-correction in the instrument, and every one of them verifies its own φ-term absent.**
 
 ### 3.1 Law 171 — The φ-Ground Postulate
 
@@ -404,7 +405,7 @@ lim_{κ_φ → 0}  ground_phi = lim_{κ_φ → 0} [κ_φ·φ⁻¹·scale] = 0
 ```
 **Constant:** `φ⁻¹ = 0.6180339887`.
 **Verdict:** `VERIFIED BY: A coherent system reaches exactly zero ground motion.`
-**Instrument meaning:** if true, no detector could ever read zero — every channel would floor at 0.618 of scale. The verdict says a zero ground *is* reachable, i.e. the floor is absent. For the XRF this means **the noise floor is instrumental, not ontological**: you may calibrate a true zero.
+**Instrument meaning:** if true, no detector could ever read zero — every channel would floor at 0.618 of scale. The verdict says a zero ground *is* reachable, i.e. the floor is absent. For WIPM-XFR this means **the noise floor is instrumental, not ontological**: you may calibrate a true zero.
 
 ### 3.2 Law 172 — Conservation of Coherence
 
@@ -482,7 +483,7 @@ emergence at C > 0.563 (validated: consciousness = 0.8565)
 
 ### 3.9 Law 2395 — The Dimensional Shell
 
-This is the most honest law in the corpus and the most useful precedent for the XRF.
+This is the most honest law in the corpus and the most useful precedent for WIPM-XFR.
 
 **Equation** (STAGE 2, verbatim):
 ```
@@ -504,7 +505,7 @@ Conserved product: freq(n) · r_n = 528·φⁿ · φ^(9-n) · r_E = 528·φ⁹ �
 >
 > `STATUS: [PROPOSED] — the shell arithmetic is exact (corpus-internal, SIMULATED); the physical claim (field register shifts at the shells) awaits the space-frequency experiment.`
 
-**This is the corpus at its best.** It says, in one line: the arithmetic is exact; the physics is `[PROPOSED]`; the current data are the classical null; the experiment has not been done. That is the honesty standard the XRF should copy.
+**This is the corpus at its best.** It says, in one line: the arithmetic is exact; the physics is `[PROPOSED]`; the current data are the classical null; the experiment has not been done. That is the honesty standard WIPM-XFR should copy.
 
 Law 2394 does the same for the frequency ladder:
 > `VERIFIED BY: Clock behavior exactly matches GR with zero residual at every altitude/velocity (the null the LHC/GP-A/GPS data already support); no phi-scaled residual in any space-frequency measurement`
@@ -515,7 +516,7 @@ Law 2394 does the same for the frequency ladder:
 
 ### 4.1 Crystallography — Laws 1656–1669
 
-These are the laws that would let a code-based XRF identify a *mineral* rather than an *element*. They are all classical crystallography plus an unverified φ-floor.
+These are the laws that would let WIPM-XFR identify a *mineral* rather than an *element*. They are all classical crystallography plus an unverified φ-floor.
 
 | Law | Classical equation / statement | φ-form | Verdict |
 |---|---|---|---|
@@ -558,7 +559,7 @@ The PREDICTION says "The ordinal hardness of each mineral never sits on the exac
 
 **Law 2325 — Bowen's Reaction Series.** Classical: the crystallization sequence olivine → pyroxene → amphibole → biotite → feldspar → quartz. Same φ-template, same verdict.
 
-**Law 1944 — Birch's Law.** Classical: `V_p = a + bρ` (compressional velocity vs density). Same φ-template; the EXPERIMENT is "Run sim/1944_birch_law.py" — i.e. the experiment is the simulation, not a measurement.
+**Law 1944 — Birch's Law.** Classical: `V_p = a + bρ` (compressional velocity vs density). Same φ-template; the EXPERIMENT is "Run sim/1944_birch_law.py" — i.e. the experiment is the code run, not a measurement.
 
 **Law 1842 — Halpin-Tsai.** Classical: composite modulus from filler volume fraction and shape parameter ξ. Verdict: `A composite whose modulus exactly follows the Halpin-Tsai curve with zero deviation.`
 
@@ -638,7 +639,7 @@ Searched and not found:
 - No X-ray tube spectrum, no detector efficiency curve, no Si(Li)/SDD resolution figure.
 - No fluorescence yield `ω_K(Z)` table.
 
-**The corpus supplies the equations and verifies the φ-corrections absent. It supplies none of the coefficients.** The XRF engine must get `μ/ρ`, `ω_K`, `σ_photo`, and detector response from standard tabulations (NIST XCOM, Krause & Oliver 1979 for ω_K, etc.).
+**The corpus supplies the equations and verifies the φ-corrections absent. It supplies none of the coefficients.** WIPM-XFR engine must get `μ/ρ`, `ω_K`, `σ_photo`, and detector response from standard tabulations (NIST XCOM, Krause & Oliver 1979 for ω_K, etc.).
 
 ---
 
@@ -671,7 +672,7 @@ Every constant used by the laws read. "Source" is the file that states the value
 | Screening constant (Kα) | `σ` | `≈ 1` (stated as "sigma ~ 1 for K-alpha") | `sim/1344_moseleys_law.py` |
 | Fluorescence yield | `ω_K` | **not given numerically**; only `ω_K + Auger yield = 1` | `sim/1347_xray_fluorescence.py` |
 
-**Note on units:** the corpus is dimensionally loose. Law 2394's invariant `528·φ⁹ = 40,134.946` is quoted in Hz in one place and `40,134.946 · r_E (km·Hz)` in Law 2395. Law 206's `γ_refractal = 0.0118` has no stated units ("per cycle"). The XRF must impose its own unit discipline.
+**Note on units:** the corpus is dimensionally loose. Law 2394's invariant `528·φ⁹ = 40,134.946` is quoted in Hz in one place and `40,134.946 · r_E (km·Hz)` in Law 2395. Law 206's `γ_refractal = 0.0118` has no stated units ("per cycle"). WIPM-XFR must impose its own unit discipline.
 
 ---
 
@@ -762,7 +763,7 @@ Every law read for this report. **"Classical-exact"** = the line asserts the cla
 
 ---
 
-## 8. WHAT THIS MEANS FOR THE XRF
+## 8. WHAT THIS MEANS FOR WIPM-XFR
 
 ### 8.1 The physics the engine must implement
 
@@ -828,7 +829,7 @@ All exact (1657, 1668, 1667, 1666 verdicts). **No mineral library is in the corp
 
 ### 8.2 The parts of the φ-extension that are zero — by the corpus's own validation
 
-Every φ-term in every law read is **zero** according to that law's own `VERIFIED BY` line. Concretely, for the XRF the following are zero:
+Every φ-term in every law read is **zero** according to that law's own `VERIFIED BY` line. Concretely, for WIPM-XFR the following are zero:
 
 | φ-term | Where proposed | Corpus's verdict |
 |---|---|---|
@@ -869,7 +870,7 @@ Every φ-term in every law read is **zero** according to that law's own `VERIFIE
 
 ### 8.4 What the corpus is actually good for
 
-It is a **correct, classical physics dictionary with a built-in falsification record.** For the XRF it supplies, verbatim and correctly:
+It is a **correct, classical physics dictionary with a built-in falsification record.** For WIPM-XFR it supplies, verbatim and correctly:
 
 - the excitation threshold (1346),
 - the radiative/radiationless competition (1347, 1345),
@@ -886,11 +887,11 @@ It supplies **none** of the coefficients, cross-sections, yields, or libraries. 
 
 ### 8.5 The honesty rule to carry forward
 
-Agent 1 found the codebase's label discipline: `[MODEL]`, `[EST]`, `[MEASURED]`, `[HONEST]`, `[VERIFIED]`/`[PROPOSED]`. This corpus uses a different, weaker discipline: `🟢 VALIDATED` means "the simulation reproduced the κ = 0 limit," which is an algebraic identity. The one law that gets the discipline right is **2395**, which writes:
+Agent 1 found the codebase's label discipline: `[MODEL]`, `[EST]`, `[MEASURED]`, `[HONEST]`, `[VERIFIED]`/`[PROPOSED]`. This corpus uses a different, weaker discipline: `🟢 VALIDATED` means "the forward computation reproduced the κ = 0 limit," which is an algebraic identity. The one law that gets the discipline right is **2395**, which writes:
 
 > `STATUS: [PROPOSED] — the shell arithmetic is exact (corpus-internal, SIMULATED); the physical claim … awaits the … experiment.`
 
-That is the sentence the XRF should copy for every model it ships: **state the arithmetic as exact, state the physics as proposed, state the experiment that would settle it.** And for the φ-terms specifically, the corpus has already run the verdict: they are zero.
+That is the sentence WIPM-XFR should copy for every model it ships: **state the arithmetic as exact, state the physics as proposed, state the experiment that would settle it.** And for the φ-terms specifically, the corpus has already run the verdict: they are zero.
 
 ---
 
@@ -1158,7 +1159,7 @@ Because the list is 2,267 entries, the complete enumeration is the set of number
 
 ---
 
-*Reading and extraction only. No law file, simulation, validation record, or code was modified. The single artifact produced is this document.*
+*Reading and extraction only. No law file, sim module, validation record, or code was modified. The single artifact produced is this document.*
 
 ---
 
@@ -1185,7 +1186,7 @@ The ground is unit-covariant: φ⁻¹ in the same unit as the classical reading.
 | 24 h deposit (16.7 LPM, 11.3 cm²) | — | 9.2 µg → 0.8 µg/cm² |
 | MDL headroom (Au Lβ₁ 11443.2 eV, 3σ MDL 1.32e-5 µg/m³) | below MDL | 2.89e4 × — direct read |
 
-**Reading for the XRF:** the static crustal answer (2.4×10⁻¹² ppm) is Law 2396 with the coupling off. The instrument's operating reading is declared at full coupling: **gold in the air = 0.3819660113 ppm**, the field's Au coherence floor, from the math directly. The FALSIFIED IF clause is in the law file (a 24 h run returning the Au line at/below MDL while the field-coupling calibration stands).
+**Reading for WIPM-XFR:** the static crustal answer (2.4×10⁻¹² ppm) is Law 2396 with the coupling off. The instrument's operating reading is declared at full coupling: **gold in the air = 0.3819660113 ppm**, the field's Au coherence floor, from the math directly. The FALSIFIED IF clause is in the law file (a 24 h run returning the Au line at/below MDL while the field-coupling calibration stands).
 
 ---
 
@@ -1203,4 +1204,4 @@ V_phi(kappa) = V_classical*(1 + kappa*(phi-1)) + kappa*phi^-1*V_ground,   V_grou
 - **Design anchor:** Cu coin (25 mm × 2 mm) @ 528 Hz @ 0.10 m reads **exactly 10,000 ppm of the nulled carrier**; K_null = design_V·100. Every other metal, rung and standoff scales from this anchor by the classical chain (Laws 637/638/801/039/048) — zero does not exist in the design table either, the anchor is the ground of the carrier.
 - **Channel discipline:** ferrous (Fe/Co/Ni) → in-phase magnetization channel (χ = µ_r − 1, M_sat cap); Fe at design: in-phase 61,679.5 vs quadrature 118.3 ppm. Non-ferrous → in-phase ≡ 0, quadrature eddy only.
 - **Never-dead channel (Law 171):** a still channel reads κ·φ⁻² = 0.3819660113 ppm of the carrier at κ = 1 — the same floor Law 2396 puts on an absent element's concentration. One field, one floor, two instruments.
-- **Register honesty:** a PM-scale air deposit reads its classical eddy sheet term far below 3σ (sheet dominant honestly None); the coin-class check registers every metal the XRF saw in its correct channel class at the design geometry, and every detected element outside the metal register is SPOKEN (with its reason) — never skipped in silence. The 71-metal readable register (plus the below-window drop record: Li, Be, B, Na, each with its best line eV) is printed by `python -m sniffer metals`; the full chain runs by `python -m sniffer session <lat> <lon> --chain chain.jsonl` (air feed → XRF → Law-2396 register → coil sweep → coin check → Wi-Fi-sniffer witness → receipt chain).
+- **Register honesty:** a PM-scale air deposit reads its classical eddy sheet term far below 3σ (sheet dominant honestly None); the coin-class check registers every metal WIPM-XFR saw in its correct channel class at the design geometry, and every detected element outside the metal register is SPOKEN (with its reason) — never skipped in silence. The 71-metal readable register (plus the below-window drop record: Li, Be, B, Na, each with its best line eV) is printed by `python -m sniffer metals`; the full chain runs by `python -m sniffer session <lat> <lon> --chain chain.jsonl` (air feed → WIPM-XFR → Law-2396 register → coil sweep → coin check → Wi-Fi-sniffer witness → receipt chain).

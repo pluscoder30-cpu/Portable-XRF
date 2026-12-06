@@ -1,4 +1,4 @@
-# WHERE WE ARE — the XRF sniffer prototype
+# WHERE WE ARE — WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR) sniffer prototype
 
 **Status:** prototype complete, tests green, physical validation pending.
 **Date:** 2026-11-01
@@ -24,7 +24,7 @@ All commands run from `C:\Users\delta\brain\v6\research\32_PHI_PHYSICS\XRF`.
 | Command | State |
 |---|---|
 | `python -m sniffer selfcheck` | **PASS** (10/10 checks) |
-| `python -m sniffer simulate <composition.json> [--noise]` | **works**; writes a JSON spectrum with truth metadata |
+| `python -m sniffer excite <composition.json> [--noise]` | **works**; writes a JSON spectrum with truth metadata |
 | `python -m sniffer sniff <spectrum>` | **works**; CSV/TSV/JSON/JSONL; writes report + receipt |
 | `python -m sniffer air <spectrum> --flow --time --area` | **works**; exact areal → µg/m³ → mineral loading |
 | `python -m sniffer feed <lat> <lon>` | **works against Open-Meteo** (keyless, reachable); cache + offline fallback |

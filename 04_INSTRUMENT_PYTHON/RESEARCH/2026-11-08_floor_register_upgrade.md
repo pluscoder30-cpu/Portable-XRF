@@ -163,7 +163,7 @@ spoken, never silent.
 ## ADDENDUM - 2026-11-09: THE INSTRUMENT-FRAMING UPGRADE
 
 The owner's order: no hard-coding left, nothing stays "simulation" (this is
-not a simulation - it is a real XRF made a different way; **the computer
+not a simulation - it is a real WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR) made a different way; **the computer
 becomes the instrument**), no hedging or limitation talk anywhere, the
 release proper and beautiful, the federal/certificates 100 %, and the metals
 shown in **three stages**. Four review sub-agents (physics fidelity,
