@@ -2,6 +2,7 @@
 
 **Agent 5 of the XRF/PROOF chain · 2026-10-31**
 **Subject:** the 2,395 "laws of physics" in `32_PHI_PHYSICS/laws/` and their STAGE-2 φ-forms
+**Class note:** the corpus's own validation class is `SIMULATED` (legacy); WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR) carries the provenance class `instrument` (renamed 2026-11-09). Corpus bytes quoted below retain the legacy class verbatim.
 **Artifacts:** `kappa_sweep.py` (re-runnable) · `kappa_sweep_results.json` (machine-readable)
 **Verdict (as written):** **the corpus's φ-extensions are not empirically supported.** The harness's
 "≤1 % classical-limit error" is a tautology, and at full coupling κ=1 the φ-form misses

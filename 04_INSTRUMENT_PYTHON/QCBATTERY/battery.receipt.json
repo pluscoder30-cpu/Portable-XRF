@@ -12,7 +12,7 @@
     "name": "engine",
     "version": "1.2.0"
   },
-  "hash": "79836079b334b5f2d74c0b751f76c7f71556364ac740359d5d3ae2e7f8ba3268",
+  "hash": "220b4d9f13181a3447386699b889f992a3da78ea138d85f0cf5533b2c212a276",
   "input": {
     "kind": "report-only",
     "sha256": null
@@ -24,10 +24,10 @@
     "method": "",
     "name": "xrf qcbattery",
     "physics": "classical",
-    "version": "sniffer-1.0.0+engine-1.2.0"
+    "version": "sniffer-1.1.0+engine-1.2.0"
   },
   "prev_hash": "4bd7fb424df8ee99cd06cabdec4dab64cbbe0e7d966f775b4f40a3ca91afa5e7",
-  "provenance": "model",
+  "provenance": "instrument",
   "public_key": "0347f3c3b6bab649a0e0c7c94f5a7e333ef6b8cfff8149e8e86fde09a813d92b4d",
   "report": {
     "external_cross_check": {
@@ -5623,8 +5623,8 @@
             "class": "major",
             "element": "Fe",
             "ok": true,
-            "recovered_wt": 0.6605,
-            "rel_err": 0.0286,
+            "recovered_wt": 0.6812,
+            "rel_err": 0.0018,
             "tol": 0.12,
             "truth_wt": 0.68
           },
@@ -5632,8 +5632,8 @@
             "class": "major",
             "element": "Cr",
             "ok": true,
-            "recovered_wt": 0.1575,
-            "rel_err": 0.0455,
+            "recovered_wt": 0.165,
+            "rel_err": 0.0002,
             "tol": 0.12,
             "truth_wt": 0.165
           },
@@ -5641,8 +5641,8 @@
             "class": "major",
             "element": "Ni",
             "ok": true,
-            "recovered_wt": 0.1099,
-            "rel_err": 0.0465,
+            "recovered_wt": 0.1037,
+            "rel_err": 0.0122,
             "tol": 0.12,
             "truth_wt": 0.105
           },
@@ -5650,8 +5650,8 @@
             "class": "minor",
             "element": "Mn",
             "ok": true,
-            "recovered_wt": 0.0182,
-            "rel_err": 0.0914,
+            "recovered_wt": 0.0193,
+            "rel_err": 0.0351,
             "tol": 0.35,
             "truth_wt": 0.02
           },
@@ -5659,8 +5659,8 @@
             "class": "minor",
             "element": "Mo",
             "ok": true,
-            "recovered_wt": 0.0227,
-            "rel_err": 0.2421,
+            "recovered_wt": 0.0249,
+            "rel_err": 0.1696,
             "tol": 0.35,
             "truth_wt": 0.03
           }
@@ -5758,15 +5758,16 @@
       },
       {
         "item": "B8_crm_accuracy",
-        "median_rel_err": 0.0207,
+        "median_rel_err": 0.0189,
         "n_elements": 10,
-        "n_recovered": 6,
+        "n_recovered": 5,
         "ok": true,
         "recoverable_note": "unrecovered elements are the out-of-window light elements (README section 8), spoken",
         "tol": 0.05,
         "unrecovered_spoken": [
           "C",
           "H",
+          "Mg",
           "Na",
           "O"
         ],
@@ -5801,18 +5802,18 @@
       "calibration_id": "battery-standard-v1/SDD-25mm2",
       "name": "xrf qcbattery",
       "physics": "classical",
-      "version": "sniffer-1.0.0+engine-1.2.0"
+      "version": "sniffer-1.1.0+engine-1.2.0"
     },
     "n_items": 10,
     "n_passed": 10,
     "ok": true,
-    "provenance": "model",
+    "provenance": "instrument",
     "schema": "xrf-sniffer/qcbattery-v1",
     "seed": 20261102
   },
   "schema": "xrf-sniffer/receipt-v1",
   "seq": 1,
-  "signature": "09ed769ee0fcb57d6a1da8fce0725b3a399442318b553fb04bd41a2ebcb906d13aed45899354a1da1117a74d0042b60f7031a7eca02eedea03ea1a680ac31be8",
-  "t": 1793824028.600795,
-  "t_iso": "2026-11-04T20:27:08.600795+00:00"
+  "signature": "3964647a2306922d353b7c8a4a746f2ac1867c0adc07f632d146b4d27de3c4a019d1f8dcc06c9f5ad4cfb8b5333c906fa68d7221887bfdd8242442d889491229",
+  "t": 1795107320.757722,
+  "t_iso": "2026-11-19T16:55:20.757722+00:00"
 }

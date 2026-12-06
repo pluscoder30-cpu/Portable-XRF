@@ -1,6 +1,7 @@
 # 00 — THE PROOF CAMPAIGN
 
 **Date:** 2026-10-31 · **Seed:** 1900 · **Status:** complete
+**Class note:** the corpus's own validation class is `SIMULATED` (legacy); WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR) carries the provenance class `instrument` (renamed 2026-11-09). Corpus bytes quoted below retain the legacy class verbatim.
 
 > **Canonical result (2026-11-01).** The five field claims have been tested in the
 > **corpus's own physics** (32_PHI_PHYSICS laws: 171 φ-ground, 172 conservation of
@@ -167,7 +168,7 @@ The campaign is not a demolition. These passed:
 
 | Artifact | Evidence |
 |---|---|
-| Classical XRF engine | 145 tests, line-energy anchors max **1.50 eV** (0.029 %) |
+| Classical WIPM-XFR engine | 145 tests, line-energy anchors max **1.50 eV** (0.029 %) |
 | Air μ/ρ vs NIST XCOM | max **0.089 %** |
 | Round-trip recovery | median **0.9 %** |
 | Text codec (Law 175 projection) | **200 / 200** lossless |

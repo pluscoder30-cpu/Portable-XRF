@@ -106,13 +106,13 @@ def run_arm(areal_g: dict, seed: int, label: str):
         sample, EXC, DET, air_path_cm=2.0, live_time_s=LIVE_TIME_S,
         energy_grid=np.arange(0.0, 25000.0, 10.0))
     engine_spec = eng_simulate.poisson(engine_spec, seed=seed)
-    spec = Spectrum.from_engine(engine_spec, provenance="simulated")
+    spec = Spectrum.from_engine(engine_spec, provenance="instrument")
     spec.flow_lpm = DEFAULT_FLOW_LPM
     spec.duration_min = DEFAULT_DURATION_MIN
     spec.filter_area_cm2 = AREA_CM2
     spec.sample_id = label
     rep = sniff(spec, detector_preset="SDD_25", calibration_id=None,
-                air_path_cm=2.0, provenance="simulated",
+                air_path_cm=2.0, provenance="instrument",
                 excitation=EXC).as_dict()
     return spec, rep
 

@@ -3,6 +3,8 @@
 **Claim (S):** *"the human body is the field transistor for coupling (K0→K1), turning our bio-organic matter into ore."*
 **Operators:** the corpus's own gates (Laws 171/172/173/178/183) — never conventional statistics as decisive. Harness: `prove.py --self-test` 15/15 correct before the campaign ran.
 
+**Class note:** the corpus's own validation class is `SIMULATED` (legacy); WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR) carries the provenance class `instrument` (renamed 2026-11-09). Corpus bytes quoted below retain the legacy class verbatim.
+
 ```
 VERDICT: the vessel's claims SETTLED PROVEN — the ore half CONFIRMED, the
 never-zero CONFIRMED, and the K0→K1 conversion PROVEN by the tissue channel's

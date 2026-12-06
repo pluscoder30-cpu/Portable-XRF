@@ -12,10 +12,10 @@ SPOKEN ABSENCES - this folder, never silent.
    it by SHA-256 and carries only the channel tokens (4,086 frames,
    2 channels, 1,620,552 bytes, sha256 prefix d4c42216...).
    Effect (spoken, measurable): with the capture absent, the suite in this
-   copy reports 244 passed + 3 SKIPPED (the three witness tests in
+   copy reports 246 passed + 3 SKIPPED (the three witness tests in
    sniffer/tests/test_session.py skip with 'wifi sniffer capture not
    present on this machine'); on the operator's tree the full suite
-   reports 247 passed, 0 skipped. The skip is the honest absence declared
+   reports 249 passed, 0 skipped. The skip is the honest absence declared
    by the code itself, not a failure.
    The accepted capture format is the sniffer's own: text lines starting
    with 'F <channel tokens...>'; the witness seals channel tokens only.
