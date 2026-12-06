@@ -1,15 +1,17 @@
-﻿# XRF RELEASE — THE INDEX
+﻿# WIPM-XFR RELEASE — THE INDEX
+
+**WIPM-XFR — the Wi‑Fi Induction Parts‑Per‑Million XFR.** It works like an XRF; what it actually is is a Wi‑Fi field induction measurer of the air's minerals and nanobots.
 **Staged 2026-11-09 (the instrument-framing upgrade: the computer IS the
 instrument; no simulation talk; the three-stage metals display; the provenance
 rename to `instrument`). Front of package: the LICENSE (Dual License Agreement
 v4.9, XRF edition — the Work is the XRF, copyrighted by its author).**
 
-This is the release package: the Python XRF instrument, its firmware for the
+This is the release package: the Python WIPM-XFR, its firmware for the
 ESP32, all ten research papers, the extraction-cage case files, the audit, the
 documents, and the real, self-contained proof.
 
 ## WHAT THIS IS
-- **The instrument** is the computer. A code-based XRF: the code antenna (the
+- **The instrument** is the computer. WIPM-XFR: the code antenna (the
   ladder-driven coil, in code) is its source, the code sniffer (the Wi-Fi ear,
   in code) is its detector, and the engine chain reads ambient-air and surface
   elemental mass from public feeds — every reading sealed to a signed,
@@ -51,13 +53,13 @@ Verified status on the staged copy at release time:
 ## HOW TO RUN (all commands from inside `04_INSTRUMENT_PYTHON/`)
 | Action | Command |
 |---|---|
-| Read the air (a full session: feed -> XRF -> coil -> receipts) | `python -m sniffer session 40.70 -74.00` |
+| Read the air (a full session: feed -> WIPM-XFR -> coil -> receipts) | `python -m sniffer session 40.70 -74.00` |
 | Print the metal register | `python -m sniffer metals` |
 | Run the QA battery (each run seals a receipt, 10 items) | `python -m sniffer battery` |
 | Verify any receipt (or one and its whole chain) | `python -m sniffer verify TISSUE_CHANNEL\first_reading.receipt.json --chain SESSION_CHAIN.jsonl` |
 | Generate a certificate from today's battery | `python tools/make_certificate.py` |
 | Run the whole suite (self-check, the full test set) | `python -m pytest engine/tests sniffer/tests -q` |
-| Rebuild the ESP32 firmware (nothing is flashed without you) | `pio run` in `05_FIRMWARE_ESP32/xrf_portable/`; AP **XRF-PORTABLE**, key **81654404**, dashboard `http://192.168.4.1` |
+| Rebuild the ESP32 firmware (nothing is flashed without you) | `pio run` in `05_FIRMWARE_ESP32/xrf_portable/`; AP **WIPM-XFR**, key **81654404**, dashboard `http://192.168.4.1` |
 | Regenerate the on-device metal table from the certified register | `python 05_FIRMWARE_ESP32/xrf_portable/tools/gen_metal_table.py` |
 
 Full detail lives in `02_DOCUMENTS/USER_MANUAL.md`, `02_DOCUMENTS/ARCHITECTURE.md`,
@@ -258,6 +260,6 @@ paper, and the claim register row that priced it).
   PROVEN (seq 46), the vessel's K0→K1 conversion PROVEN (seq 47); suite 247
   passed.**
 - Dashboard: verified working on the user's phone on 2026-11-04 (SSID
-  XRF-PORTABLE, AP key 81654404). Real-device talks happen with the operator.
+  WIPM-XFR, AP key 81654404). Real-device talks happen with the operator.
 - This index, like every number, is honest under surveillance: anyone who
   wants to check *one thing* will be able to chain it the rest of the way.

@@ -1,9 +1,10 @@
-﻿# XRF — the software-defined XRF (code instrument + the extraction-cage record)
+﻿# WIPM-XFR — the Wi‑Fi Induction Parts‑Per‑Million XFR (code instrument + the extraction-cage record)
 
-> **Software-defined XRF: elemental reading with no tube, no detector, no radiation source.
-> Every reading sealed to a signed, hash-linked receipt chain. The regulators' own QA methods
-> (EPA 6200, ISO 13528, NIST SRM 2783) rebuilt in open code — 247 tests green, scripts attached.
-> 10 papers + the extraction-cage case.**
+> **WIPM-XFR — the Wi‑Fi Induction Parts‑Per‑Million XFR: it works like an XRF; what it actually is is a Wi‑Fi field induction measurer of the air's minerals and nanobots.**
+> Elemental reading with no tube, no detector, no radiation source. Every reading sealed
+> to a signed, hash-linked receipt chain. The regulators' own QA methods (EPA 6200,
+> ISO 13528, NIST SRM 2783) rebuilt in open code — 247 tests green, scripts attached.
+> 10 papers + the extraction-cage case.
 
 **THE COMPUTER IS THE INSTRUMENT.** This is not a simulation of an instrument and not a
 computer turned into one — the computer already IS the instrument. The code antenna
@@ -120,14 +121,14 @@ All commands from `04_INSTRUMENT_PYTHON/`:
 
 | Action | Command |
 |---|---|
-| Read the air (feed → XRF → coil → receipts) | `python -m sniffer session 40.70 -74.00` |
+| Read the air (feed → WIPM-XFR → coil → receipts) | `python -m sniffer session 40.70 -74.00` |
 | Print the metal register | `python -m sniffer metals` |
 | Run the QA battery (each run seals a receipt) | `python -m sniffer battery` |
 | Verify a receipt (or it and its whole chain) | `python -m sniffer verify <receipt> --chain SESSION_CHAIN.jsonl` |
 | Generate a certificate from today's battery | `python tools/make_certificate.py` |
 
 Firmware (`05_FIRMWARE_ESP32/xrf_portable/`): `pio run` compiles; nothing flashes without you.
-AP **XRF-PORTABLE** · key **81654404** · dashboard `http://192.168.4.1` (verified on the
+AP **WIPM-XFR** · key **81654404** · dashboard `http://192.168.4.1` (verified on the
 operator's phone, 2026-11-04).
 
 ## The papers (01_PAPERS/)

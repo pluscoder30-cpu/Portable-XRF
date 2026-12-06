@@ -1,4 +1,4 @@
-BUILT FIRMWARE - flash-ready artifacts, both PlatformIO environments.
+BUILT FIRMWARE - flash-ready artifacts, both PlatformIO environments. (WIPM-XFR - the Wi‑Fi Induction Parts‑Per‑Million XFR)
 
 Built from: xrf_portable source in this release (platformio.ini envs esp32dev
 and esp32-s3; lib_deps empty - no external libraries; the reading chain is
