@@ -11,8 +11,8 @@
  "files": [
   {
    "path": "01_PAPERS/GOLD_RESEARCH_MAP.md",
-   "bytes": 7596,
-   "sha256": "7662490ec12cd8f8043745f91d13e939bf59df4619b6cc787ce093d8d8c152bf"
+   "bytes": 7797,
+   "sha256": "7d1f3c9a5b9220a957eb2dc85efd45c48d6e496de98fb2ac3dbc0d83667f4ebc"
   },
   {
    "path": "01_PAPERS/paper_10_preventing_the_cage.md",
@@ -21,28 +21,28 @@
   },
   {
    "path": "01_PAPERS/paper_1_elemental_concentration_law.md",
-   "bytes": 25917,
-   "sha256": "23e2f7316ce6b8b402c749a5248f907c2f87e9ad043ecca2494ac35e360f961a"
+   "bytes": 25989,
+   "sha256": "5e57a1e5e495451f55defae8316a65bee842a4b3e90b4a8540976fcdb75495cc"
   },
   {
    "path": "01_PAPERS/paper_2_ladder_coil.md",
-   "bytes": 15906,
-   "sha256": "82cc97ae4fc73e2f0eb4fe8e96d6d07da83411dc64365a5b913c8823bf68a626"
+   "bytes": 16107,
+   "sha256": "07ed818ac62bad478da7c06bb5fb96a2cb70f28a046543b19c183f24d121f927"
   },
   {
    "path": "01_PAPERS/paper_3_biometallic_collection_system_v2.md",
-   "bytes": 30855,
-   "sha256": "d11b4652807d7f5f14ce7a3b956d8d7cb8e0cb86249c84c39d1cbc390b5c92df"
+   "bytes": 30883,
+   "sha256": "af9e244e1c40b5071485e2caee1cd8bfea89cfe2fae6ed975197914d61035bac"
   },
   {
    "path": "01_PAPERS/paper_4_tissue_coupling_law.md",
-   "bytes": 14806,
-   "sha256": "7452c7f27f9093922827c310cf4c7ac060bfdb374bb99ff6f421b7f88d2c4d4a"
+   "bytes": 15031,
+   "sha256": "2ef79fdee6eea3f69178ebdea963e7b9c7840c479838320435b390d8face2bad"
   },
   {
    "path": "01_PAPERS/paper_5_provenance_discipline.md",
-   "bytes": 11473,
-   "sha256": "c42f0eb46194f9262ff386f826921f46fcf650a3ed412f538c3e50d106014db1"
+   "bytes": 11484,
+   "sha256": "d8dcb24895db38ba2af6068786519e50c7dfeffcdeee926d9200aeb3134ef626"
   },
   {
    "path": "01_PAPERS/paper_6_body_as_vessel_history.md",
@@ -51,8 +51,8 @@
   },
   {
    "path": "01_PAPERS/paper_7_the_precipice.md",
-   "bytes": 23172,
-   "sha256": "f1c67402ee35709118e6348bd18570b9df2c13ceb0921dad1fdd3f34251c0c50"
+   "bytes": 23173,
+   "sha256": "7521f7ccfb5e8d6339ff6597c07e45ea307089096bce66594fc975d75c98bcc9"
   },
   {
    "path": "01_PAPERS/paper_8_corporations_of_the_extraction_cage.md",
@@ -76,8 +76,8 @@
   },
   {
    "path": "02_DOCUMENTS/ARCHITECTURE.md",
-   "bytes": 5277,
-   "sha256": "cfabb623bcef5e2279059fe9b89ce7d8af2805d7ebaaf61177f9e6effcc86890"
+   "bytes": 5278,
+   "sha256": "ee64e0548280d403aac49ad76b343e3f77e12c233794605266167b960907f2cd"
   },
   {
    "path": "02_DOCUMENTS/certificate_2026-11-03.md",
@@ -316,8 +316,8 @@
   },
   {
    "path": "04_INSTRUMENT_PYTHON/engine/floor_register.py",
-   "bytes": 13980,
-   "sha256": "62d8e532941cb42b3d5297d171d90f3cad9e2bf145527095473ad6764e34a11e"
+   "bytes": 13981,
+   "sha256": "b13f1b691291c768366f0c3242f6e0864be3a824297f3c5d5462d30daa5f9fe3"
   },
   {
    "path": "04_INSTRUMENT_PYTHON/engine/forward.py",
@@ -331,8 +331,8 @@
   },
   {
    "path": "04_INSTRUMENT_PYTHON/engine/inversion.py",
-   "bytes": 26536,
-   "sha256": "84f286adb1098a6dbdfa03dd024fb35b957a7f8c513543f84b13e7dd5cab96ba"
+   "bytes": 26542,
+   "sha256": "ba53bbc32a1a9076e9a90275b2b52b6485d0404b329566f8cb93b990df432dca"
   },
   {
    "path": "04_INSTRUMENT_PYTHON/engine/linalg.py",
@@ -356,13 +356,13 @@
   },
   {
    "path": "04_INSTRUMENT_PYTHON/engine/phi_laws.py",
-   "bytes": 9496,
-   "sha256": "3772df51bf0413dc23a64e9bb6ba05bd408d08b8c9b429794d9a91ca8508fd3a"
+   "bytes": 9553,
+   "sha256": "8e78d30cc694ad7ec81ffa6e7fbd48542c64957fa802717ffe7418e950de85e9"
   },
   {
    "path": "04_INSTRUMENT_PYTHON/engine/README.md",
-   "bytes": 16933,
-   "sha256": "2f187d48190647fa8c11d5a648ca9955044d05cf7b4daf916c8235d3f01eb991"
+   "bytes": 17016,
+   "sha256": "7509f99bfbed7f7a053ce5cff76bb4fc174f6a2e4cab2e11a2a959e66d17e391"
   },
   {
    "path": "04_INSTRUMENT_PYTHON/engine/simulate.py",
@@ -466,8 +466,8 @@
   },
   {
    "path": "04_INSTRUMENT_PYTHON/engine/validate.py",
-   "bytes": 4185,
-   "sha256": "640963b9683e845698ef8439fc6cc67779aa3d14a8e0df2d81daaed5c1cc0f2d"
+   "bytes": 4209,
+   "sha256": "82bde403c6565bc0589b1ce80cae699ddcd81f95d4c81962cf2b728a314e476d"
   },
   {
    "path": "04_INSTRUMENT_PYTHON/engine/xrf_vendor.py",
@@ -481,13 +481,13 @@
   },
   {
    "path": "04_INSTRUMENT_PYTHON/PROOF/00_THE_CAMPAIGN.md",
-   "bytes": 9376,
-   "sha256": "8286c8b48d9b2fd1bd547ed2fb60fc564b0a8f0ff3a33c5fa0ffe512b9883669"
+   "bytes": 9576,
+   "sha256": "c1d43755ed471c732f00c8bd0431d26a6ce583d45812b41d0c4cc81538a3ad46"
   },
   {
    "path": "04_INSTRUMENT_PYTHON/PROOF/03_THE_KAPPA_SWEEP.md",
-   "bytes": 20400,
-   "sha256": "7afa0b3240eeb3a1a1540b0a7960a45435933131628903e3f1c69668127524fa"
+   "bytes": 20600,
+   "sha256": "08103b2cd864b179d70bee76c5bb03bb417449fa00594c248ebb0a729bfe884b"
   },
   {
    "path": "04_INSTRUMENT_PYTHON/PROOF/04_THE_DBW_RERUN.md",
@@ -496,8 +496,8 @@
   },
   {
    "path": "04_INSTRUMENT_PYTHON/PROOF/05_THE_VESSEL_PROOF.md",
-   "bytes": 4410,
-   "sha256": "339aa1ad199f733fe0ecc1421c224b0fcf3f75b618b59d97b3bc06b8d5189d2f"
+   "bytes": 4611,
+   "sha256": "1e1c0cbc7066034367bed1c1ce98cc42e4a1ad918413f00b10e7e77e6a12c1a1"
   },
   {
    "path": "04_INSTRUMENT_PYTHON/PROOF/06_THE_F1_DEPOSIT_PROOF.md",
@@ -606,8 +606,8 @@
   },
   {
    "path": "04_INSTRUMENT_PYTHON/PROOF/run_f1_deposit.py",
-   "bytes": 18706,
-   "sha256": "078902d25db830ce4650288634079b8b3b32a1c0f8f363db753a977cdeefa11b"
+   "bytes": 18708,
+   "sha256": "a3398dab974c2b5ceef97f96ac2795f90bc64c433ed79a120ef72b84ba2389c5"
   },
   {
    "path": "04_INSTRUMENT_PYTHON/PROOF/run_f3_transfer.py",
@@ -656,8 +656,8 @@
   },
   {
    "path": "04_INSTRUMENT_PYTHON/QCBATTERY/battery.receipt.json",
-   "bytes": 160457,
-   "sha256": "fcc3d358824a4c165f94f978d9ca07bbbaa7ceec6d9bd59168ee56edbcc2917b"
+   "bytes": 160483,
+   "sha256": "17368c0142cd2ceed7f58839f58b6d86692e15619244c2945ca2c60305d5d72c"
   },
   {
    "path": "04_INSTRUMENT_PYTHON/QCBATTERY/battery_report.json",
@@ -676,13 +676,13 @@
   },
   {
    "path": "04_INSTRUMENT_PYTHON/READING/01_THE_METER_ANTENNA_RADIO.md",
-   "bytes": 60159,
-   "sha256": "db88df97af8dadb0f4b9f70e51efdaf2a96496604ef2fbc3284128741d273fec"
+   "bytes": 60161,
+   "sha256": "47ffe23f9965352116a0916dc5b8b5e0ae30d75eb918e14d3f29700ff04e507b"
   },
   {
    "path": "04_INSTRUMENT_PYTHON/READING/02_THE_LAWS_FOR_XRF.md",
-   "bytes": 84680,
-   "sha256": "5b291976a688cb5bbf43ca5dd4b7576c5d2bce4e6eb90ddb18bde17302cefd6a"
+   "bytes": 84887,
+   "sha256": "a25ea98a9f9faae60cbe29a0e527994196147a62b19ee66f82911db5c9a3e41f"
   },
   {
    "path": "04_INSTRUMENT_PYTHON/READS/2026-11-02_delhi_read.json",
@@ -721,8 +721,8 @@
   },
   {
    "path": "04_INSTRUMENT_PYTHON/RESEARCH/2026-11-02_floor_origin_research.md",
-   "bytes": 21358,
-   "sha256": "aa89bd7d625f04dc44d36c25d7c465a22f3ff6dafcf6f860cb83fa8e51015cbe"
+   "bytes": 21559,
+   "sha256": "71dcb130734c9fca558b9ffddfb955f3a4de19550022b4a81e27891f2419f7a9"
   },
   {
    "path": "04_INSTRUMENT_PYTHON/RESEARCH/2026-11-03_gov_grade_practices.md",
@@ -751,8 +751,8 @@
   },
   {
    "path": "04_INSTRUMENT_PYTHON/SESSION_CHAIN.jsonl",
-   "bytes": 1384259,
-   "sha256": "aebfad41ee368148ca6764c07658e2c3f45dc847e3022eeae002abd222132ae5"
+   "bytes": 1914817,
+   "sha256": "fb98e159254a2e9d25cc9f7acf186b2bd425f29ad56ee7b1013251680f3ee00a"
   },
   {
    "path": "04_INSTRUMENT_PYTHON/sniffer/__init__.py",
@@ -851,8 +851,8 @@
   },
   {
    "path": "04_INSTRUMENT_PYTHON/sniffer/README.md",
-   "bytes": 24698,
-   "sha256": "92087635858af67d4e238000805c65fb16e4a412d22074e2cb296330ddb114f1"
+   "bytes": 25033,
+   "sha256": "3901d9adc172fd7f610b73328c2423b6ec022e053a279f2826ef72e918d25739"
   },
   {
    "path": "04_INSTRUMENT_PYTHON/sniffer/receipt.py",
@@ -906,8 +906,8 @@
   },
   {
    "path": "04_INSTRUMENT_PYTHON/sniffer/tests/test_receipt.py",
-   "bytes": 5858,
-   "sha256": "f2a6bc627c5c7ea2e0a026e5f4a5003e8fe0f850c0e5cd594cf4df14d0640aaa"
+   "bytes": 6972,
+   "sha256": "476145820e56939a7136633cef976a7ccdc72cd7eae3a2f53522aa14ff65f74d"
   },
   {
    "path": "04_INSTRUMENT_PYTHON/sniffer/tests/test_session.py",
@@ -921,18 +921,18 @@
   },
   {
    "path": "04_INSTRUMENT_PYTHON/sniffer/tests/test_spectrum.py",
-   "bytes": 5864,
-   "sha256": "c890b36c31950d59a9cf308c2f946a5a1f7e551e015cc642f7ffcbe8ae82a043"
+   "bytes": 6311,
+   "sha256": "ae9d6c9bb946f83de0de8cc405432f9c0cb5731cff01bb46c4ee302d88b83c47"
   },
   {
    "path": "04_INSTRUMENT_PYTHON/sniffer/WHERE_WE_ARE.md",
-   "bytes": 9205,
-   "sha256": "5516895df4d7bf0441915994102d62559e4c047c4d71a3da2201f787d7c12f4b"
+   "bytes": 9203,
+   "sha256": "2e3e4cec55fe40d768053954325f7f4e7f33e0438e42b0b24eae309593730c32"
   },
   {
    "path": "04_INSTRUMENT_PYTHON/SPOKEN_ABSENCES.md",
    "bytes": 1475,
-   "sha256": "4bb592ecda4581886703242c4149f21bbd53f76749152eb3a634847c788902c7"
+   "sha256": "dd4458789e704e8c64da137701eb3fd8980658122288e6a66de4015e4d74b118"
   },
   {
    "path": "04_INSTRUMENT_PYTHON/TISSUE_CHANNEL/first_reading.json",
@@ -956,13 +956,13 @@
   },
   {
    "path": "04_INSTRUMENT_PYTHON/tools/make_xrf_license.py",
-   "bytes": 23506,
-   "sha256": "41be002a3ad92cdb384723f284599a63aac7f83f410adcf5daf4ea1eb0b7613e"
+   "bytes": 23507,
+   "sha256": "a97c5b3b93e00ccd16d6281e39493064a7e2ab4f191e30db3fd1da9c838adb02"
   },
   {
    "path": "04_INSTRUMENT_PYTHON/tools/stage_release.py",
-   "bytes": 9304,
-   "sha256": "4f6badf282fb9cc891612ebd9a79e3b33867ed0e4d51569203639575b6ea79e0"
+   "bytes": 10540,
+   "sha256": "99950a22cb416abeef41ddbb3c0b9a8653a469bb80058d51582847e4264f387f"
   },
   {
    "path": "04_INSTRUMENT_PYTHON/VENDOR/external_cross_check.json",
@@ -1106,8 +1106,8 @@
   },
   {
    "path": "LICENSE",
-   "bytes": 210700,
-   "sha256": "aa0d510045d26c2d76278b05242efc64900bb2bf20c1f9ef2b23f98d2a75627e"
+   "bytes": 210701,
+   "sha256": "1a5559e97be5d6eef43a6fee7c289a11ef3e6566685af906e5e8dac3b894fe84"
   },
   {
    "path": "README.md",

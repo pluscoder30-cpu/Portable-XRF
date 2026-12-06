@@ -51,7 +51,7 @@ Chain storage: `SESSION_CHAIN.jsonl`, strictly append-only. Verification is inde
 
 ### 2.3 The verdict-code discipline
 
-Every claim in the program's documents carries one verdict code from a fixed legend — [VERIFIED] (established fact with source), [PV] (partially verified, scope qualified), [INFERENCE] (reasoned extrapolation, flagged), [MYTH]/[FABRICATION] (disproven/invented), [DECLARED] (a reading convention stated before its test), [SIMULATED] (corpus construction with exact classical limit). The legend is enforced in-register: an unlabeled claim fails review, and the labels are content — the papers in this series are built as labeled claim tables, not narratives.
+Every claim in the program's documents carries one verdict code from a fixed legend — [VERIFIED] (established fact with source), [PV] (partially verified, scope qualified), [INFERENCE] (reasoned extrapolation, flagged), [MYTH]/[FABRICATION] (disproven/invented), [DECLARED] (a reading convention stated before its test), [INSTRUMENT] (the instrument's own construction, exact classical limit). The legend is enforced in-register: an unlabeled claim fails review, and the labels are content — the papers in this series are built as labeled claim tables, not narratives.
 
 ### 2.4 The prove-it operator (the adjudication layer)
 

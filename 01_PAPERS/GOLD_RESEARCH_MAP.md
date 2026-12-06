@@ -4,6 +4,8 @@
 > the organs-and-gold record, and the instruments that read them — mapped,
 > verdicts surfaced, and slotted into the paper plan (see `PAPER_PLAN.md`).
 
+**Class note:** the corpus's own validation class is `SIMULATED` (legacy); the XRF's provenance class is `instrument` (renamed 2026-11-09). Corpus bytes quoted below retain the legacy class verbatim.
+
 ## 1. THE CORE REGISTER — humans & gold, organs & gold (`32_PHI_PHYSICS/BIOMETALLIC_FLUX_REGISTER/`)
 
 40 files, five sections + a publication layer (3 papers already drafted).

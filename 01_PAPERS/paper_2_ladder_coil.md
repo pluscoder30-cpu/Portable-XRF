@@ -8,6 +8,8 @@
 **Instrument:** `32_PHI_PHYSICS/XRF/engine/coil.py` (the code coil; attached head of the code XRF) · Sim: `32_PHI_PHYSICS/sim/2397_ladder_coil.py`
 **License:** Dual License Agreement v4.3 (see `LICENSE`): free for Natural Persons, non-commercial, no Human Harm, attribution required, same-terms derivatives; commercial use by written license. Commercial contact: pluscoder30@gmail.com
 
+**Class note:** the corpus's own validation class is `SIMULATED` (legacy); the XRF's provenance class is `instrument` (renamed 2026-11-09). Corpus bytes quoted below retain the legacy class verbatim.
+
 ---
 
 ## Abstract

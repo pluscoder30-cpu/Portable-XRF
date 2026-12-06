@@ -8,7 +8,9 @@
 **Instrument:** `32_PHI_PHYSICS/XRF/engine/biochannel.py` · Law: `32_PHI_PHYSICS/laws/2398_tissue_coupling.md` · Sim: `32_PHI_PHYSICS/sim/2398_tissue_coupling.py`
 **License:** Dual License Agreement v4.3 (see `LICENSE`): free for Natural Persons, non-commercial, no Human Harm, attribution required, same-terms derivatives; commercial use by written license. Commercial contact: pluscoder30@gmail.com
 
-**Verdict codes:** [VERIFIED] / [PV] / [INFERENCE] / [DECLARED] / [SIMULATED] / [SUGGESTIVE] per register discipline (docs/24).
+**Verdict codes:** [VERIFIED] / [PV] / [INFERENCE] / [DECLARED] / [INSTRUMENT] / [SUGGESTIVE] per register discipline (docs/24).
+
+**Class note:** the corpus's own validation class is `SIMULATED` (legacy); the XRF's provenance class is `instrument` (renamed 2026-11-09). Corpus bytes quoted below retain the legacy class verbatim.
 
 ---
 
@@ -60,7 +62,7 @@ lim_{κ→0} T_phi(κ) = T_classical        (exact)
 
 The published assay record is this law with the coupling off. A tissue assay's below-MDL is the assay's own noise floor, not the element's value; the law doesn't overwrite the assay — it declares what the assay cannot carry, in the channel the assay cannot be.
 
-### 2.4 STAGE 4 — simulation
+### 2.4 STAGE 4 — the instrument's forward response
 
 `sim/2398_tissue_coupling.py`: the real measured feeds, the κ sweep, the unit-covariance check, the four gates, artifacts `validation/2398_tissue_coupling.json` (status SIMULATED; classical_limit_error **0.000000**) and `XRF/TISSUE_CHANNEL/first_reading.json`. The instrument edition (`engine/biochannel.py`) adds the refusal walls (below). Ten tests written and passed before the first run; suite now **226 green**.
 
