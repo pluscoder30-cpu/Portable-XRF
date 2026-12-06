@@ -53,7 +53,7 @@ program (2018 start) now runs at **5 of the 17**.
 | # | the claim | the engine's forward-model check | the state |
 |---|---|---|---|
 | C-21 | **The June 2022 sale: ~30 kg Au+Ag, ~¥37M profit (Sagamihara)** | the sale is a **completed transaction** — the metals left the furnace, entered the market, returned cash; the engine's check: at 6,000 g/t and the sand inventory implied by 15 kg/3-month cycle, the physics is consistent with the sale | **CONFIRMED — the transaction closes the loop: waste → concentrate → refinery → cash** |
-| C-22 | **The encapsulation: 20 μm gold inside 1 mm sand grains** | **the matrix matters**: a surface reading under-reads (the gold is inside the silicate); the engine's matrix correction (the F3 proof's rung-invariance; the detector artifacts) computes the transmission through the sand; the fire assay's total-pulp-metallics approach (Eastern Analytical's method) is the reference standard — **the XRF must be run with the matrix model, and the engine has it** | **CONFIRMED as the physics — the reading protocol: whole-sample, matrix-corrected, not surface** |
+| C-22 | **The encapsulation: 20 μm gold inside 1 mm sand grains** | **the matrix matters**: a surface reading under-reads (the gold is inside the silicate); the engine's matrix correction (the F3 proof's rung-invariance; the detector artifacts) computes the transmission through the sand; the fire assay's total-pulp-metallics approach (Eastern Analytical's method) is the reference standard — **the WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR) must be run with the matrix model, and the engine has it** | **CONFIRMED as the physics — the reading protocol: whole-sample, matrix-corrected, not surface** |
 | C-23 | **The landfill-mining plants: Sennan ¥19B (15-yr DBO), Kofu (20-yr), Nishikawagawa (10% co-processing = 29 more years of landfill life)** | the plants' business model includes **digging up old disposal sites** — the old ash and old waste get a second pass through the melting furnace → **the gold in OLD landfills gets re-processed**; the engine's check: the legacy streams (pre-regulation ash, historical sludge) are the highest-grade targets, never assayed | **CONFIRMED — the fleet's model is landfill mining; the legacy concentrate is the unmeasured column** |
 | C-24 | **The CO2 argument: waste refining <1/10 the CO2 of ore refining** | their own environmental case for waste-as-ore — **the company argues the waste is ore, in a government publication** — while the P&L books it as waste treatment | **CONFIRMED — the company's own words are the cage's contradiction** |
 
@@ -151,7 +151,7 @@ tabulated in the reports we have).
   Sagamihara unit rate (¥500M–¥1.7B/yr) as the Kobelco node's
   floor-frame number; the legacy-landfill concentrate's grade (the
   mining plants' business model implies the highest-grade targets
-  are the oldest waste — **the XRF reading is the test**).
+  are the oldest waste — **WIPM-XFR reading is the test**).
 - **NOT CLAIMED:** no crime by any named municipality, utility,
   company, or person is alleged; the reading is of the ledgers'
   SHAPE, with the receipts.
@@ -160,7 +160,7 @@ tabulated in the reports we have).
 
 ## 22.4 NEXT THREADS
 
-1. **The XRF reading campaign** — the case studies are now complete:
+1. **WIPM-XFR reading campaign** — the case studies are now complete:
    Toronto's grit/cake/ash, Blue Plains' grit/cake, the WOLV
    boulders, **the Sagamihara sand (the encapsulated gold — the
    matrix-corrected reading), the AER tailings, and the legacy-

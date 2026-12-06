@@ -1,4 +1,4 @@
-# THE PUBLICATION PLAN — XRF instrument documentation suite + the research papers
+# THE PUBLICATION PLAN — WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR) documentation suite + the research papers
 
 > Research basis: how commercial pXRF instruments ship their documentation
 > (Olympus DELTA / Evident Vanta / Hitachi X-MET8000 / Niton XL5 packages),
@@ -10,7 +10,7 @@
 
 ---
 
-## PART 1 — THE INSTRUMENT DOCUMENTATION SUITE (what ships with an XRF, ours included)
+## PART 1 — THE INSTRUMENT DOCUMENTATION SUITE (what ships with a WIPM-XFR, ours included)
 
 | # | document | vendor analog | ours (exists?) |
 |---|---|---|---|
@@ -48,7 +48,7 @@ that build completes (the build IS the finding's proving ground).
 ### Paper 2 — **"The Ladder Coil: an electromagnetic ear for the element register"**
 - **Status: ✅ WRITTEN — `PAPERS/paper_2_ladder_coil.md` (2026-11-02).** Instrumentation Note (Title/Abstract/Motivation/Instrument/Calibration/Summary): declared geometry table, the ten-rung ladder + invariant, the full physics-stack table (637/638/801/039-048/675-676 + reading layer), the coin-class agreement table, Fe in-phase 61,679.5 vs quadrature 118.3, the sheet sweep 27.21→536.45 ppm (sealed exacts) + below-3σ wall, falsifiers incl. F3 (sharpened + run in-code 2026-11-03, seq 11: PASS — `PROOF/07`), 8 references.
 - **Type:** instrumentation Note (Title, Abstract, Motivation, Instrument, Calibration/comparison, Summary) — our coil vs commercial metal detectors.
-- **Claims:** design anchor (Cu coin (0, 10000.0) ppm @528 Hz @0.10 m); channel classes; the coin-class agreement with the XRF register metal-by-metal; ladder invariant 40,134.946166 Hz.
+- **Claims:** design anchor (Cu coin (0, 10000.0) ppm @528 Hz @0.10 m); channel classes; the coin-class agreement with WIPM-XFR register metal-by-metal; ladder invariant 40,134.946166 Hz.
 - **Citations:** eddy-current NDT literature, metal-detector discrimination studies, Laws 637/638/801.
 
 ### Paper 3 — **"The Biometallic Collection System"** (upgrade of register paper B1)
@@ -86,10 +86,10 @@ that build completes (the build IS the finding's proving ground).
 ### Paper 9 — **"The Submission Layer: Extraction Processes and the Measurement Gap"**
 - **Status: ✅ WRITTEN — `PAPERS/paper_9_the_submission_layer.md` (2026-11-03).** The process physics — mining (density separation, the AER's 11.5% TiO₂ tailings), municipal water treatment (the grit chamber as a density concentrator: Toronto 1,570 t/yr, DC Water 4,000 t/yr, both unanalyzed), sewage (the three-ledger cross-check; the food-chain transfer literature), waste-to-energy (the fluidized bed as the final concentrator: 6,000 g/t, 20 μm gold in 1 mm sand, the June 2022 ¥37M sale, the landfill-mining fleet), dredging (the BC placer operators' figures) — and where the measurement stops: the assay spine pointed inward, the ledgers carrying only the ceiling frame, the courts enforcing the process.
 - **Type:** process-physics / environmental-engineering article; target: *Waste Management* / *Resources, Conservation and Recycling* (adjacent) or the release package.
-- **Claims:** the density-concentrate thesis at every process; the three-stream municipal case study; the encapsulation physics (the XRF protocol: whole-sample, matrix-corrected); the structural (not criminal) reading.
+- **Claims:** the density-concentrate thesis at every process; the three-stream municipal case study; the encapsulation physics (XRF protocol: whole-sample, matrix-corrected); the structural (not criminal) reading.
 
 ### Paper 10 — **"Preventing the Cage: Instrument-Mandated Disclosure and the Floor Frame"**
-- **Status: ✅ WRITTEN — `PAPERS/paper_10_preventing_the_cage.md` (2026-11-03).** The diagnosis (optional measurement, ceiling-only ledgers, process-only courts, sanction-less ethics law) and six proposals — instrument-mandated floor-frame disclosure, the waste-as-asset accounting line, the two-way assay gate, standing for the mass, teeth for the audit, the municipal floor-frame publication — none of which punish anyone; the XRF as the enabling condition (GOV battery 10/10 REAL, plant-gate cost, matrix-corrected); the prevention is measurement, not prosecution.
+- **Status: ✅ WRITTEN — `PAPERS/paper_10_preventing_the_cage.md` (2026-11-03).** The diagnosis (optional measurement, ceiling-only ledgers, process-only courts, sanction-less ethics law) and six proposals — instrument-mandated floor-frame disclosure, the waste-as-asset accounting line, the two-way assay gate, standing for the mass, teeth for the audit, the municipal floor-frame publication — none of which punish anyone; WIPM-XFR as the enabling condition (GOV battery 10/10 REAL, plant-gate cost, matrix-corrected); the prevention is measurement, not prosecution.
 - **Type:** policy / position paper; target: *Environmental Science & Technology* (policy section) / *Journal of Cleaner Production* (adjacent) or the release package.
 - **Claims:** the four structural facts; the six proposals; the feasibility argument (the instrument exists; only the mandate is missing); the truth policy (no crime claimed; the reading is of the structure's SHAPE).
 

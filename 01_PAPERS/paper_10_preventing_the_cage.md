@@ -3,12 +3,12 @@
 ## that break the measurement gap without punishing anyone — the
 ## prevention is measurement, not prosecution
 
-**XRF Package · PAPERS · paper_10 · 2026-11-03**
+**WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR) Package · PAPERS · paper_10 · 2026-11-03**
 **Sources:** THE_EXTRACTION_CAGE files 01–22; the register
 (DOCUMENTS/the_extraction_cage_register.md); the AG and Ethics
 Commissioner reports (SDTC); the courts' records (the injunction
 register, file 19); the standards (EPA 40 CFR 503, O.Reg 267/03,
-ISO 17025, ISO 13528, NI 43-101); the XRF package (the instrument:
+ISO 17025, ISO 13528, NI 43-101); WIPM-XFR package (the instrument:
 GOV battery 10/10 REAL, engine v1.2.0, the F3 proof).
 
 ---
@@ -23,7 +23,7 @@ disclosure, the waste-as-asset accounting line, the two-way assay
 gate, standing for the mass, teeth for the audit, and the municipal
 floor-frame publication** — none of which punish anyone: they
 require only that the value the physics already sees be written into
-the ledgers that already exist. The XRF (government-graded, 10/10
+the ledgers that already exist. WIPM-XFR (government-graded, 10/10
 REAL, plant-gate cost) makes the mandate feasible; the floor frame
 (element mg/kg × tonnes × spot) is the arithmetic the filings already
 contain. Prevention here is not prosecution — it is **measurement
@@ -71,7 +71,7 @@ stream's contained value, for every element above the instrument's
 detection limit. The compliance frame (the ceilings) stays; the
 floor frame is added beside it.
 
-**Why it is feasible now:** the XRF reads the stream at plant-gate
+**Why it is feasible now:** WIPM-XFR reads the stream at plant-gate
 cost with a government-graded instrument (GOV battery 10/10 REAL:
 SRM 2783 CRM gate, EPA ±20% replicate bands, ISO 13528 scores, the
 F3 proof's 11.27 orders of EM-to-mass margin). The encapsulated
@@ -175,14 +175,14 @@ publication would make the skip visible in the City's own document.
 DC Water's board deck tracks Bloom volume as a monthly goal; the
 floor-frame line would sit beside it.
 
-## 8. The XRF's role in the prevention
+## 8. WIPM-XFR's role in the prevention
 
 The instrument is the enabling condition for all six proposals:
 government-graded (GOV battery 10/10 REAL, 0 SPOKEN), plant-gate
 cost, matrix-corrected for the encapsulated streams, and already
 specified for every case study in the register (the grit, the cake,
 the ash, the boulders, the furnace sand, the tailings, the legacy-
-landfill concentrate). **The XRF does not make the case; it makes
+landfill concentrate). **WIPM-XFR does not make the case; it makes
 the measurement cheap enough to mandate.** The cage breaks when the
 waste gets a ledger line; the instrument writes the line.
 
@@ -212,4 +212,4 @@ omission; it falls by the same mechanism: the number, written down.**
 
 ---
 
-*Receipts: THE_EXTRACTION_CAGE files 01–22; the register; XRF PROOF/07; XRF sniffer/govbattery.py; the AG Report 6 (Jun 4, 2024); the Verschuren/Ouimet reports (Jul 24, 2024); the injunction register (file 19).*
+*Receipts: THE_EXTRACTION_CAGE files 01–22; the register; WIPM-XFR PROOF/07; WIPM-XFR sniffer/govbattery.py; the AG Report 6 (Jun 4, 2024); the Verschuren/Ouimet reports (Jul 24, 2024); the injunction register (file 19).*

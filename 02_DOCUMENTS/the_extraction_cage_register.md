@@ -1,7 +1,7 @@
 # THE EXTRACTION CAGE — THE REGISTER
 ## Tagged wrap-up: every corporation, every pattern, every scientist
 ## and investigator who came close — named, tagged, receipted.
-## Part of the XRF release package ("here's the XRF, here are the lies").
+## Part of WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR) release package ("here's WIPM-XFR, here are the lies").
 
 **Tagging discipline (the confidence ladder, kept):**
 - **CONFIRMED** — the record is in the entity's own filings, the
@@ -17,7 +17,7 @@
   tags are pattern-confidence, not legal verdicts.
 
 **Source:** THE_EXTRACTION_CAGE files 01–22 (the investigation) and
-the XRF package (the instrument: GOV battery 10/10 REAL, engine
+WIPM-XFR package (the instrument: GOV battery 10/10 REAL, engine
 v1.2.0, F3 proof). Every row carries its file.
 
 ---
@@ -201,6 +201,6 @@ verdicts), "no sanction" (the Ethics Commissioner on the SDTC law),
 "not a mineral deposit" (the USGS's own hedge), "no prosecution"
 (Bre-X, the C6 finding), "dismissed" (Site C's challenges), "partial
 revocation" (WOLV's cycle). **The cage's answer to each: measure it,
-publish it, unbook it.** The XRF is the instrument that closes the
+publish it, unbook it.** WIPM-XFR is the instrument that closes the
 loop: the reading entered into evidence is the floor frame the wall
 was built to exclude.

@@ -1,14 +1,14 @@
 # THE EXTRACTION CAGE — 05 — THE RELEASE PLAN
-## how the XRF release meets each node ("here is the XRF; here are the lies")
+## how WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR) release meets each node ("here is WIPM-XFR; here are the lies")
 
-The XRF ships in code, with receipts. The case file gives the release
+WIPM-XFR ships in code, with receipts. The case file gives the release
 the other half: **the reading + the names of the walls it is reading
 through.** For every cage node, the release carries THREE components: a
 READING (an instrument output), a DECLARATION (what the institution
 says is there), and the GAP (measured vs declared, with the arithmetic
 shown).
 
-| cage node | the XRF release confronts it by | the output |
+| cage node | WIPM-XFR release confronts it by | the output |
 |---|---|---|
 | **ACCOUNTING** | reading the same material the books describe, with a receipt chain (seq-sealed) — and reporting the GAP against the declared reserves | "the books say X; the mass-balance says Y; the gap is P percent, quoted in receipts (chain seq N)" |
 | **PERMIT** | reading the LOCAL tailings/ash/effluent directly from the field per Method 6200 + the IO-3.3 program (the GOV battery converted it); "re-mining" needing no permit is the operator's risk, not the reader's | "the re-mine framework sees a NEW mine; we measure WHAT'S THERE — no permit governs a reading" |
@@ -23,7 +23,7 @@ shown).
 
 | tool | status |
 |---|---|
-| the code XRF, the coil, the tissue channel, the portable firmware (flashed + boot-verified, receipt seq 15) | DONE |
+| WIPM-XFR, the coil, the tissue channel, the portable firmware (flashed + boot-verified, receipt seq 15) | DONE |
 | the GOV battery — the government-grade register (EPA 6200, IO-3.3, CFR 50 Q, CFR 63 UUU, HUD PCS, IMPROVE, ISO 13528, ISO Guide 33, NIST SRM 2783 certificate-verified at 12/12) | DONE (ALL GREEN, seq 21) |
 | the cadence instruments (impairment ledger mass-scan probes) | BUILT (this file) |
 | the cage-toolkit (the C4/C12/C6 audit; the confidence ladder; the expansion/consolidation geometry; the singularity test) | DONE (00/02 files) |

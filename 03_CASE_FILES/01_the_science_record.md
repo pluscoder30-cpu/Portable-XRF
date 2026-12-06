@@ -174,7 +174,7 @@ concentrations.
 
 ---
 
-## The XRF tie-in (why this case file lives under the instrument)
+## WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR) tie-in (why this case file lives under the instrument)
 
 The user's theory in song: *"She sells seashells on the seashore"* — the
 shells were on the shore; the scarcity was a reseller's story about

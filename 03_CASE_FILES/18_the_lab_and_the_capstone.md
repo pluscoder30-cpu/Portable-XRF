@@ -55,7 +55,7 @@ grows. The Hook interest remains contingent on a definitive agreement
 with the insiders' company. The 2018 **government-sponsored airborne
 survey** is the public data the story is built on. The $750k private
 placement (CDN $0.025/share) and the $250k Dec 2025 financing are the
-fuel. **The XRF's claim on this node is the same as everywhere else:
+fuel. **the claim of the WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR) on this node is the same as everywhere else:
 read the boulders.** The company's own 2025 release says the samples
 contain "anomalous levels of rare earth elements" — the instrument
 that reads them is sitting in the XRF folder, government-graded and
@@ -84,7 +84,7 @@ booked it in no segment. The researchers saw it first (Suwa 2007,
 Eawag 2017, ASU 2015, USGS 2015) and the verdict was always "not
 economical" — measured, published, unbooked.
 
-**What the XRF is, in one paragraph:** the government-grade
+**What WIPM-XFR is, in one paragraph:** the government-grade
 instrument (the GOV battery: 10/10 REAL, 0 SPOKEN — SRM 2783 CRM
 gate, EPA ±20% replicate bands, ISO 13528 scores, detector artifacts
 as physics) that reads the material the pipeline ignores: the
@@ -115,7 +115,7 @@ marked.
 
 ## 18.4 THE QUEUE (honest, as it stands)
 
-1. **The XRF reading campaign** — the release's demo is fully
+1. **WIPM-XFR reading campaign** — the release's demo is fully
    specified: Toronto's grit (1,570 t/yr, unanalyzed), Blue Plains'
    grit (225 mgd, unanalyzed), both cities' cake/ash, the WOLV
    boulders, the Sagamihara furnace sand, the AER tailings. The

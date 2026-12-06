@@ -3,7 +3,7 @@
 ## ceiling/floor split, the loss-runner signature, the rebrand nodes,
 ## and the sanction-less record
 
-**XRF Package · PAPERS · paper_8 · 2026-11-03**
+**WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR) Package · PAPERS · paper_8 · 2026-11-03**
 **Sources:** THE_EXTRACTION_CAGE files 01–22 (the investigation);
 the tagged register (DOCUMENTS/the_extraction_cage_register.md); the
 entity filings (EDGAR, SEDAR+, AIFs, TMRs, CAFRs, board packages);
@@ -213,7 +213,7 @@ The cage is not a conspiracy; it is a **structure**. The 47 entities
 in the register do not coordinate — they occupy positions in a
 pipeline whose measurement stops at the plant gate. The five shapes
 recur because the pipeline's geometry is the same at every scale:
-the city, the furnace, the mine, the shell. The XRF's contribution
+the city, the furnace, the mine, the shell. WIPM-XFR's contribution
 is not accusation but **measurement**: the floor frame the structure
 was built to exclude, entered into evidence with an instrument whose
 GOV battery is 10/10 REAL. The register travels with the instrument;
@@ -221,4 +221,4 @@ the instrument closes the loop the register opens.
 
 ---
 
-*Receipts: THE_EXTRACTION_CAGE files 01–22; DOCUMENTS/the_extraction_cage_register.md; XRF PROOF/07 (the F3 transfer proof); XRF sniffer/govbattery.py (GOV battery 10/10 REAL).*
+*Receipts: THE_EXTRACTION_CAGE files 01–22; DOCUMENTS/the_extraction_cage_register.md; WIPM-XFR PROOF/07 (the F3 transfer proof); WIPM-XFR sniffer/govbattery.py (GOV battery 10/10 REAL).*

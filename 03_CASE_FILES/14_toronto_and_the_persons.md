@@ -89,7 +89,7 @@ multiplying the same published numbers by the same published tonnages
 — and nobody in the chain has done it. The 43,418 tonnes that went to
 Ontario farmland in 2024 carry the measured metals at 40%/16%/2.4% of
 their regulatory ceilings into the soil; the unmeasured seven elements
-traveled the same route, unpriced. **The XRF is the floor frame.**
+traveled the same route, unpriced. **WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR) is the floor frame.**
 
 ---
 

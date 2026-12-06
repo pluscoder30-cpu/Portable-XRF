@@ -21,7 +21,7 @@ the waste streams (tailings / ash / sewage / furnace-floor / dredge)
 
 **The labs are not the cage.** They do exactly what they are paid to
 do: assay the SUBMITTED sample, ISO 17025, round-robined, umpired.
-**The cage is the SUBMISSION LAYER** — and the XRF is the first
+**The cage is the SUBMISSION LAYER** — and WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR) is the first
 instrument that can be pointed at the WASTE the pipeline ignores.
 
 ---

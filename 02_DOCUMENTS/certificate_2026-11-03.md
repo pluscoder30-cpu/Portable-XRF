@@ -1,6 +1,6 @@
-# XRF-PORTABLE — VERIFICATION CERTIFICATE
+# WIPM-XFR — the Wi‑Fi Induction Parts‑Per‑Million XFR — VERIFICATION CERTIFICATE
 
-**Issued:** 2026-11-03 · **Instrument:** code-based XRF + coil (attached head)
+**Issued:** 2026-11-03 · **Instrument:** WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR) + coil (attached head)
 **Versions:** sniffer-1.0.0 + engine-1.1.0 · **Calibration id:** battery-standard-v1/SDD-25mm2
 **Seed:** 20261102 (logged per item: [('B4', 20261113), ('B5_base', 20261125), ('B6_base', 20261139), ('B7_base', 20261153), ('B8', 20261173)])
 

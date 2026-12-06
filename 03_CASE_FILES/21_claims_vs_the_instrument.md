@@ -4,13 +4,13 @@
 
 **The method (the comparison campaign, added to the queue):** the
 extraction cage's entities publish their claims — concentrations,
-grades, tonnages, contained metals, resource estimates. The XRF does
+grades, tonnages, contained metals, resource estimates. WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR) does
 not need to be in the field to test them: **take their number, run it
 through the engine's physics (forward model: concentration × matrix →
 expected response, with the detector artifacts and the floor proofs),
 and compare.** Where the physics agrees with their claim, the claim is
 validated by an independent instrument model. Where it diverges, the
-divergence is the finding. The XRF doesn't make the case — **it backs
+divergence is the finding. WIPM-XFR doesn't make the case — **it backs
 the data.**
 
 ---
@@ -23,7 +23,7 @@ the data.**
    for water; g/t for ores; kg/yr for flows; % for concentrates).
 3. **FORWARD-MODEL** — the engine (v1.2.0, detector artifacts as
    physics): given the concentration and the matrix, compute what the
-   XRF would read — the expected line intensities, the floor at the
+   WIPM-XFR would read — the expected line intensities, the floor at the
    PM areal (the F3 proof: Cu at 1.049697e6 ppm = **7.823e4× the
    noise**; the invariant dev 3.813e-8 Hz; the floor bitwise
    rung-invariant on 10 rungs).
@@ -89,7 +89,7 @@ the data.**
    own gold line (<1 mg/kg, below their own detection limit), the
    Kobelco fleet's other 12 furnaces (sand content unknown). **The
    instrument's absence is where the case needs the reading — and
-   the XRF is the reading.**
+   WIPM-XFR is the reading.**
 
 4. **The claims that contradict themselves are the filings'.**
    Hudbay's AIF (100 Mt waste beside 100 Mt opportunity); Kobelco's
@@ -99,7 +99,7 @@ the data.**
    anomalous"). **The documents already say it; the physics confirms
    it; the ledgers don't carry it.**
 
-**The verdict of the campaign:** the XRF does not make the case —
+**The verdict of the campaign:** WIPM-XFR does not make the case —
 **the case is already made by their own numbers, their own filings,
 their own courts' records.** What the instrument adds is the
 *independent confirmation*: a physics-based reading that their
@@ -116,7 +116,7 @@ GOV battery is 10/10 REAL.
    claim bound in the case gets the six-step protocol (pull →
    normalize → forward-model → compare → price → state). The register
    above is the seed; it grows with each ribbon.
-2. **The XRF reading campaign** — the field readings (grit, cake,
+2. **WIPM-XFR reading campaign** — the field readings (grit, cake,
    ash, boulders, furnace sand, tailings) that close the "never
    measured" column: the ash, the grit, the fleet's other 12, the
    USGS gold line. The instrument is green; the readings are the

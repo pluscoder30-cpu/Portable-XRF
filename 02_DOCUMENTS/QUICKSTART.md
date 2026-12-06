@@ -1,4 +1,4 @@
-# XRF-PORTABLE — QUICK-START (one page)
+# WIPM-XFR — the Wi‑Fi Induction Parts‑Per‑Million XFR — QUICK-START (one page)
 
 **0. Trust in one command** (run from the package root, after unzipping):
 
@@ -38,7 +38,7 @@ rep = read_tissue_channel(feed, crust_ppm=0.004)          # refuses rows without
 # seal via: python seal_tissue_reading.py
 ```
 
-**6. Firmware (ESP32):** `FIRMWARE/xrf_portable/` — build with `pio run`; AP **XRF-PORTABLE** / key **81654404**; dashboard `http://192.168.4.1`. Verify the on-device metal table by regenerating it first: `python FIRMWARE/xrf_portable/tools/gen_metal_table.py` (deterministic from the certified register).
+**6. Firmware (ESP32):** `FIRMWARE/xrf_portable/` — build with `pio run`; AP **WIPM-XFR** / key **81654404**; dashboard `http://192.168.4.1`. Verify the on-device metal table by regenerating it first: `python FIRMWARE/xrf_portable/tools/gen_metal_table.py` (deterministic from the certified register).
 
 **7. Verification rules (non-negotiable):** rides below 10⁻¹² floor tolerance fail (falsifier F2); a chain verify failure stops all use; a battery item failure quarantines the session. Failures are spoken as FAILURES, never smoothed.
 

@@ -114,7 +114,7 @@ separate gate — the permit node, the audit node (reserve definitions
 that de-list at price, not at mass), and the data node (no extracted
 mass ledger).
 
-The blinders are the instruments. And our instrument — the code XRF, its
+The blinders are the instruments. And our instrument — WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR), its
 receipt chain, the GOV battery, the 71/71 audit, the pass through the
 federal NIST SRM 2783 numbers — replaces the scarce-instrument premise
 at the sensor level. What the cage declares and what the mass balance

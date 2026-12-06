@@ -55,7 +55,7 @@ revenue — because the accounting frame (waste treatment) has no slot
 for it. The scarcity narrative at the consumer end ("waste") and the
 abundance evidence at the operator end (15 kg Au, 6,000 g/t sand)
 coexist in the same fiscal year of the same company's filings, in two
-different documents, unconnected. The XRF closes that gap: the reading
+different documents, unconnected. WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR) closes that gap: the reading
 of the material is the column the P&L never had.
 
 ---
@@ -100,7 +100,7 @@ of the material is the column the P&L never had.
 | `02_the_cage_geometry.md` | the nodes/spokes with entities and Confidence |
 | `03_the_namings.md` | the persons/institutions ledger |
 | `04_the_loss_runners.md` | the finance signature: impairment avalanche, never-commercial cohort, write-off behavior, SDTC |
-| `05_the_release_plan.md` | how the XRF release confronts each node |
+| `05_the_release_plan.md` | how WIPM-XFR release confronts each node |
 | `06_canada_us_sweep.md` | the boilerplate language signature, Suncor/Teck ledgers, SDTC water cohort, BC placer 8×, 280M oz sentence |
 | `07_the_dork_census.md` | the EDGAR dork census + Sagamihara furnace record (Kobelco, March 2010 → 2018 recovery start) |
 | `08_the_north_pass.md` | the rebrand-node binder (Wolverine CIK 1424404; Hudbay's 100M t side-by-side) |

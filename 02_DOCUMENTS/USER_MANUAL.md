@@ -1,4 +1,4 @@
-# XRF-PORTABLE — USER'S MANUAL
+# WIPM-XFR — the Wi‑Fi Induction Parts‑Per‑Million XFR — USER'S MANUAL
 
 sniffer-1.1.0 · engine-1.2.0 · coil-1.0.0 · 2026-11-09 · License: Dual License Agreement v4.9 (XRF edition)
 
@@ -49,7 +49,7 @@ Feeds must be **sourced published assays**; the channel refuses: empty feeds, ne
 
 1. `cd FIRMWARE/xrf_portable && pio run` (compiles: RAM 18% / Flash 74%).
 2. Regenerate the metal table **before** any flash if the register changed: `python tools/gen_metal_table.py` (deterministic from the certified registry — hash-compare if unsure).
-3. Flash (COM7/115200 per your setup), then connect the phone to AP **XRF-PORTABLE** (key **81654404**) → `http://192.168.4.1` for the reading dashboard, battery items, and scan.
+3. Flash (COM7/115200 per your setup), then connect the phone to AP **WIPM-XFR** (key **81654404**) → `http://192.168.4.1` for the reading dashboard, battery items, and scan.
 
 **Idea note — pad-coupled directed scans (a feature for a later firmware; recorded
 here so the path is visible).** The coil already couples through a near-field

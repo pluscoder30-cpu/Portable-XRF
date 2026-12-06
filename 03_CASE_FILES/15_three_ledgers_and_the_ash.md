@@ -77,7 +77,7 @@ measured metals (Cu 672, Zn 670 mg/kg class) go through the
 incinerator, lose ~65%+ of their dry mass, and leave the municipal
 value ledger entirely: **not in Appendix F (a different plant's
 table), not in NPRI (air emissions, not value), not in any asset
-line — hauled as ash slurry to a City landfill.** The XRF's reading
+line — hauled as ash slurry to a City landfill.** the reading of the WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR)
 at the Green Lane gate would price what the truck delivers; nobody's
 ledger has ever priced it.
 
@@ -110,7 +110,7 @@ the documented path. The regulatory frame (O.Reg 267/03) measures soil
 loading against ceilings; **the food-chain transfer of the same metals
 is the unmeasured column** — and the EPA's own risk framework rests
 on uptake coefficients the data show are not constants (Barbarick
-2015). The XRF does not measure transfer; it measures the material at
+2015). WIPM-XFR does not measure transfer; it measures the material at
 the gate — the point where the stream could be priced before it enters
 the food chain.
 

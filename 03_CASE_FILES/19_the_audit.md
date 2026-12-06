@@ -142,7 +142,7 @@ stopped extraction in the corridor was the **Innu's** (I-3), and it
 was resolved by a contract term, not a ruling on the mass. The class
 actions allege the **price** was wrong, not that the **mass** was
 unbooked. **No court has ever been asked what the tailings, the ash,
-the grit, or the sewage are worth.** That is the XRF's question —
+the grit, or the sewage are worth.** That is the question of the WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR) —
 the one the register has never contained.
 
 ---
@@ -186,7 +186,7 @@ records state. Every absence is spoken.
 
 ## 19.4 THE QUEUE AFTER THE AUDIT
 
-1. **The XRF reading campaign** — the instrument is green (GOV
+1. **WIPM-XFR reading campaign** — the instrument is green (GOV
    battery 10/10 REAL); the readings are the floor frame made
    physical: Toronto's grit, Blue Plains' grit, both cities' cake and
    ash, the WOLV boulders, the Sagamihara sand, the AER tailings.

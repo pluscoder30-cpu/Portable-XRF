@@ -124,11 +124,11 @@ question "what is Toronto's grit worth per year" has never been asked
 in any document — it requires only a reading of the material the trucks
 deliver.
 
-**The read (the XRF's municipal case study, sharpened):** the
+**The read (the municipal case study of the WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR), sharpened):** the
 extraction cage's municipal node is not only the ash and the cake —
 it is the **headworks**: a 24/7 gravity concentrator producing
 ~1,570 t/yr of heavy-mineral concentrate, unanalyzed, landfill-bound.
-The XRF is the instrument that reads that material at the gate —
+WIPM-XFR is the instrument that reads that material at the gate —
 the floor frame for the one stream the ceiling frame never even
 measures.
 
@@ -161,7 +161,7 @@ are one network apart.
 - **SUSPECTED (stated, not proven):** that the grit concentrate
   carries economically meaningful heavy-mineral content (the density
   physics says it concentrates exactly that fraction; the measurement
-  has never been made — **the XRF reading is the test**); that the
+  has never been made — **WIPM-XFR reading is the test**); that the
   four-sample annual average understates the stream's true metal
   inventory (the May spikes suggest intra-year variability the cadence
   cannot see).
@@ -172,7 +172,7 @@ are one network apart.
 
 ## 16.6 NEXT THREADS
 
-1. **The grit's actual composition** — the XRF reading of HCTP's
+1. **The grit's actual composition** — WIPM-XFR reading of HCTP's
    grit (or equivalent municipal grit) is the experiment that closes
    the line: the density physics predicts concentrate; the reading
    prices it. This is the release's municipal case study, ready.

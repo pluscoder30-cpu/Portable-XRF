@@ -10,7 +10,7 @@
 
 **Verdict codes:** [VERIFIED] / [PV] / [INFERENCE] / [DECLARED] / [INSTRUMENT] / [SUGGESTIVE] per register discipline (docs/24).
 
-**Class note:** the corpus's own validation class is `SIMULATED` (legacy); the XRF's provenance class is `instrument` (renamed 2026-11-09). Corpus bytes quoted below retain the legacy class verbatim.
+**Class note:** the corpus's own validation class is `SIMULATED` (legacy); WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR) — its provenance class is `instrument` (renamed 2026-11-09). Corpus bytes quoted below retain the legacy class verbatim.
 
 ---
 

@@ -4,7 +4,7 @@
 
 **Author:** Christopher David Ayotte
 **Date:** 2026-11-02
-**Status:** CERTIFIED — evidence sealed on the XRF receipt chain (seq 1–9 at v2 writing 2026-11-02; extended to seq 12 — F1 in-code falsifier seq 10, F3 transfer falsifier seq 11, engineering round 2 seq 12 — 2026-11-03) · 226-test suite green
+**Status:** CERTIFIED — evidence sealed on the WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR) receipt chain (seq 1–9 at v2 writing 2026-11-02; extended to seq 12 — F1 in-code falsifier seq 10, F3 transfer falsifier seq 11, engineering round 2 seq 12 — 2026-11-03) · 226-test suite green
 **Register source:** `32_PHI_PHYSICS/BIOMETALLIC_FLUX_REGISTER/` Sections A, C, E · **Instrument source:** `32_PHI_PHYSICS/XRF/`
 **License:** Dual License Agreement v4.3 (see `LICENSE`): free for Natural Persons, non-commercial, no Human Harm, attribution required, same-terms derivatives; commercial use by written license. Commercial contact: pluscoder30@gmail.com
 
@@ -244,7 +244,7 @@ Carried unchanged from v1 (BR_13–BR_16): the corpus's emergence threshold C_cr
 - 46. Ayotte, C. D. (2026). *The Vessel Proof — falsifiability adjudication.* `XRF/PROOF/05_THE_VESSEL_PROOF.md`; `run_proof_vessel.py`; `proof_vessel_results.json`.
 - 47. Almeida, S. M., Pio, C. A., Freitas, M. C., Reis, M. A., & Trancoso, M. A. (2006). Source apportionment of atmospheric urban aerosol based on hours long PM10 and PM2.5 records. *Chemosphere*, 64, 1193–1208. (The unidentified mass fractions ~17% PM2.5, ~34% PM2.5–10.)
 - 48. Watson, J. G., et al. (2004). Protocol for applying and validating the CMB model for PM2.5 and PM10. *Journal of the Air & Waste Management Association*. (Mass-closure criterion within 100 ± 20%.)
-- 49. Ayotte, C. D. (2026). *The XRF Instrument Package.* `32_PHI_PHYSICS/XRF/` (engine + sniffer + firmware; 71-metal register; QA battery 10/10; per-element audit 71/71; external cross-check 5/5; receipt chain seq 1–12 as of 2026-11-03; suite 226 green).
+- 49. Ayotte, C. D. (2026). *WIPM-XFR Instrument Package.* `32_PHI_PHYSICS/XRF/` (engine + sniffer + firmware; 71-metal register; QA battery 10/10; per-element audit 71/71; external cross-check 5/5; receipt chain seq 1–12 as of 2026-11-03; suite 226 green).
 
 *Every figure in this paper traces to a reference above: the through-flow record to refs [21]–[42]; the reading layer, floor, wall, adjudication, and staircase to refs [43]–[49] plus the receipt chain; the occurrence resolutions to the external numbers of each cited occurrence.*
 

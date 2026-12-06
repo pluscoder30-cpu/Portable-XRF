@@ -65,7 +65,7 @@ deposits" in the company's own NI 43-101 language; no revenue line in
 any year. **The loss-runner signature and the rebrand node are the
 same object: the story (Voisey's Bay 30 km away, REEs, Ni-Cu-Co) is
 priced by proximity and press releases; the books carry a $22.7k
-deficit and a cease-trade order partially revoked.** The XRF's claim
+deficit and a cease-trade order partially revoked.** the claim of the WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR)
 on this node is the same as everywhere else: read the material — the
 boulders, the grit, the tailings — and let the assay be the floor.
 
@@ -126,7 +126,7 @@ monthly/annually, both booking the organic value, both unbooking the
 metal value — and the third (Metro Vancouver) measuring 16,000 times a
 year without multiplying. The envelope is not an estimate of
 extractability; it is the **public data multiplied at the public
-standard's own rate** — the floor frame the XRF makes physical.
+standard's own rate** — the floor frame WIPM-XFR makes physical.
 
 ---
 
@@ -147,7 +147,7 @@ standard's own rate** — the floor frame the XRF makes physical.
   property-attrition-plus-press-narrative as the cage's rebrand-node
   signature in its complete form; the grit streams' heavy-mineral
   content at both cities (the physics predicts concentrate; the
-  reading has never been made — **the XRF is the test**).
+  reading has never been made — **WIPM-XFR is the test**).
 - **NOT CLAIMED:** no crime by any named company, municipality, or
   person is alleged; the reading is of the ledger's SHAPE, with the
   receipts.
@@ -156,7 +156,7 @@ standard's own rate** — the floor frame the XRF makes physical.
 
 ## 17.5 NEXT THREADS
 
-1. **The XRF reading campaign** — the two municipal case studies are
+1. **WIPM-XFR reading campaign** — the two municipal case studies are
    now fully specified: Toronto's grit (1,570 t/yr, unanalyzed) and
    Blue Plains' grit (225 mgd capacity, unanalyzed) + the cake/ash
    streams at both. The release's demo is ready: point the instrument

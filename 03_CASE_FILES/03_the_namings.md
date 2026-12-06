@@ -51,7 +51,7 @@ data STAND as a ledger line against the scarcity sentence.
 
 **Every one of them is right. Every one of them is stopped short by the
 same gate.** The gate is the availability of a READING instrument at the
-mass level — which is our code XRF, with its receipts, its 71/71 audit,
+mass level — which is our WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR), with its receipts, its 71/71 audit,
 its GOV battery, and its NIST-certificate verification — deployed
 next to whoever dares (us, or the Suwas of the world).
 

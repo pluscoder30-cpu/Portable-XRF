@@ -1,4 +1,4 @@
-# XRF-PORTABLE — ARCHITECTURE (ADR-grade)
+# WIPM-XFR — the Wi‑Fi Induction Parts‑Per‑Million XFR — ARCHITECTURE (ADR-grade)
 
 **Status:** current (engine-1.2.0 · sniffer-1.1.0 · coil-1.0.0) · Documented 2026-11-09 · Suite 247 green; chain seq 1–47 (2026-11-09: seq 30 F3 PASS, seq 32 engineering round 2, seq 38 the GOV battery ALL GREEN, **seqs 45–47 the proven settling: the deposit, the DBW field laws, the vessel's K0→K1 conversion**)
 

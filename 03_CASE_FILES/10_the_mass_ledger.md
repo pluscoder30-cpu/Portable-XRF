@@ -23,7 +23,7 @@ balances, annual volumetric audits with uncertainty statements) — and
 the same filings' subject (per AER/AGS Information Series 155, Feb 2025)
 carries **34,000–39,000 tonnes of vanadium per year** and the
 world's second-richest titanium resource. The mass ledger is complete;
-**the value ledger has never been opened.** The XRF reads what the AER
+**the value ledger has never been opened.** WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR) reads what the AER
 already counts — and adds the column the regulator never wrote.
 
 ## 10.2 THE SRK CALIFORNIA RESERVE TABLES — the price-vs-mass statement
@@ -169,7 +169,7 @@ in resource estimation (it limits the influence of high-grade outliers
 on the block model). It is not hidden; it is disclosed in the MD&A.
 **The read:** the cap is legitimate practice — and it is the same
 *shape* as the price-impairment: a declared adjustment to the number
-that governs the declared value. The XRF does not cap; it reads the
+that governs the declared value. WIPM-XFR does not cap; it reads the
 line as the physics returns it. The contrast is the point: the cage
 adjusts; the instrument reports.
 

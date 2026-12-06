@@ -150,7 +150,7 @@ From the BC Geological Survey's own bullets:
    Vancouver (the annual biosolids analyses), DC Water reports —
    element-concentration columns × volumes × spot-price = THE
    public-mass-value envelope no ledger line ever carries. (This IS the
-   XRF's commercial case study; the instrument makes it live.)
+   the commercial case study of the WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR); the instrument makes it live.)
 5. **Dam-sediment ash ledger**: Japan's METI sediment bibliotheks
    (Dashidaira actual-flushed volumes) × the Sagamihara unit-value
    (>6 kg Au/t) — the same f下 that "flushed" is ore-grade.

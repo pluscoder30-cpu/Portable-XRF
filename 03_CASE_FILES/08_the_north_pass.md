@@ -66,7 +66,7 @@ line product is "a tailings facility".
 The WHERE IT LIVES step: **a single filing carries both** a 90-year
 mass-deposit ledger (a mass which the Elemental Concentration Law
 instrument reads at 0.782 µg/cm² on a 11.3 cm² filter TODAY, per
-session seq 6–9) and a declared "opportunity" evaluation. The XRF
+session seq 6–9) and a declared "opportunity" evaluation. The WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR)
 releases both halves of the balance at once: what sits there, what
 it's worth, and NOTHING dROWs from it. That's the re-seen.
 
@@ -77,7 +77,7 @@ The releases we watch break, at minimum:
   $8M Profin "continue to fund" layer) foyer to the press, and the
   reporting chain (the OAG report and the standing committee evidence)
   is THE receipt we quote — not OUR case, THEIR receipts.
-- The XRF releases the aesthetics but never the finances. Our receipts
+- WIPM-XFR releases the aesthetics but never the finances. Our receipts
   read the deposits and DON'T pretend to audit a czar.
 
 ## 8.5 WRAP

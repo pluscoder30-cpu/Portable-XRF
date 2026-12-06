@@ -1,6 +1,6 @@
-# XRF-PORTABLE — DATASHEET (specifications)
+# WIPM-XFR — the Wi‑Fi Induction Parts‑Per‑Million XFR — DATASHEET (specifications)
 
-**Model:** XRF-PORTABLE (code-based XRF + coil, attached head) · **Versions:** sniffer-1.1.0 · engine-1.2.0 · coil-1.0.0 · firmware ESP32 (`FIRMWARE/xrf_portable/`, compiled SUCCESS; flashed seq 15, S3, device battery 9/9)
+**Model:** WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR + coil, attached head) · **Versions:** sniffer-1.1.0 · engine-1.2.0 · coil-1.0.0 · firmware ESP32 (`FIRMWARE/xrf_portable/`, compiled SUCCESS; flashed seq 15, S3, device battery 9/9)
 **Date:** 2026-11-09 (the instrument-framing upgrade: the computer IS the instrument; no simulation talk; the three-stage metals display; the three claims settled PROVEN) · **Register source:** 75-metal certified register (the tabulated data's span — Li 49.4 eV through U; no drop record); receipt chain ES256 seq 1–47 (SOUL_SEED 1900; seq 38 the GOV battery ALL GREEN, seq 45–47 the proven settling: the deposit, the DBW field laws, the vessel's K0→K1 conversion)
 
 ## Analytical performance
@@ -48,7 +48,7 @@
 |---|---|
 | radiation | **none** — no tube, no source, no detector hardware. The computer IS the instrument: the code antenna and the code sniffer are its body; the reading is computed, not emitted. Safety chapter = data handling. |
 | firmware platform | ESP32 (PlatformIO); RAM 18% · Flash 74% (compiled; flashed seq 15, S3, device battery 9/9) |
-| dashboard | Wi-Fi AP **XRF-PORTABLE**, password **81654404**, `http://192.168.4.1` |
+| dashboard | Wi-Fi AP **WIPM-XFR**, password **81654404**, `http://192.168.4.1` |
 | environment dependency | Python ≥3.11; feeds: open-meteo (keyless) for air; published assay tables for tissue |
 
 ## Compliance notes

@@ -138,7 +138,7 @@ contract audit that found 3.2% overweight loads and "needs
 improvement" management, beside three First Nations communities, with
 the gas flared and the metals unweighed. **The City's own waste
 hierarchy has a "metal recovery" step — and the ash skips it.** The
-XRF's municipal case study closes: the grit at the front (1,570 t/yr
+the municipal case study of the WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR) closes: the grit at the front (1,570 t/yr
 Toronto, ~4,000 t/yr DC Water), the cake in the middle (Cu 672/555,
 Zn 670/427 mg/kg), the ash at the back (~45,000 t, landfill-bound) —
 **three streams, one measurement gap, one instrument.**
@@ -168,7 +168,7 @@ Zn 670/427 mg/kg), the ash at the back (~45,000 t, landfill-bound) —
   average is unmeasured (5 of 17 recovering; the other 12's sand
   content unknown); the DC Water/Toronto grit streams' heavy-mineral
   content (the physics predicts concentrate; the reading has never
-  been made — **the XRF is the test**).
+  been made — **WIPM-XFR is the test**).
 - **NOT CLAIMED:** no crime by any named municipality, utility,
   company, or person is alleged; the reading is of the ledgers'
   SHAPE, with the receipts.
@@ -177,7 +177,7 @@ Zn 670/427 mg/kg), the ash at the back (~45,000 t, landfill-bound) —
 
 ## 20.6 NEXT THREADS
 
-1. **The XRF reading campaign** — the three-stream municipal case
+1. **WIPM-XFR reading campaign** — the three-stream municipal case
    study is now fully specified (grit → cake → ash at both cities;
    the WOLV boulders; the Sagamihara sand; the AER tailings). The
    instrument is green; the readings are the floor frame made

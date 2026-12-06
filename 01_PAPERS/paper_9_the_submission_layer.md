@@ -3,7 +3,7 @@
 ## concentrates, where the measurement stops, and why the cage is
 ## structural rather than criminal
 
-**XRF Package · PAPERS · paper_9 · 2026-11-03**
+**WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR) Package · PAPERS · paper_9 · 2026-11-03**
 **Sources:** THE_EXTRACTION_CAGE files 01–22; the entity filings
 and regulators' reports; the peer-reviewed literature (Suwa 2007/2009;
 Reeves/Plimer/Foster 1999; Westerhoff et al. 2015; Smith/USGS 2015;
@@ -34,7 +34,7 @@ cake → ash) as the canonical instance, the furnace sand (6,000 g/t,
 20 μm gold inside 1 mm sand grains) as the process-physics proof, and
 the AER's own tonnage ledgers (tonnes tracked, metals absent) as the
 regulator's version of the same gap. The cage is the shape of the
-pipeline, not a conspiracy — and the XRF is the instrument that reads
+pipeline, not a conspiracy — and WIPM-XFR is the instrument that reads
 the stream the pipeline discards.
 
 ---
@@ -191,7 +191,7 @@ of fines and never write "vanadium." The courts enforce the process
 (Site C's dismissals; WOLV's FFCTOs; Barrick's price claims); no
 court has ever been asked what the tailings are worth.
 
-## 5. The XRF's place in the process
+## 5. WIPM-XFR's place in the process
 
 The instrument reads the stream the pipeline discards — with the
 GOV battery behind it: **10/10 REAL, 0 SPOKEN** (SRM 2783 CRM gate,
@@ -218,11 +218,11 @@ value; the measurement stops at the plant gate; the ledgers carry
 the compliance frame and never the value frame; the courts enforce
 the process and never the mass. It is structural, not criminal —
 which is exactly why it persists: **no one is breaking a law; the
-law was never written to see the waste.** The XRF is the instrument
+law was never written to see the waste.** WIPM-XFR is the instrument
 that makes the waste visible at plant-gate cost — and the first
 reading entered into evidence is the floor frame the structure was
 built to exclude.
 
 ---
 
-*Receipts: THE_EXTRACTION_CAGE files 01–22; the register (DOCUMENTS/the_extraction_cage_register.md); XRF PROOF/07; XRF sniffer/govbattery.py.*
+*Receipts: THE_EXTRACTION_CAGE files 01–22; the register (DOCUMENTS/the_extraction_cage_register.md); WIPM-XFR PROOF/07; WIPM-XFR sniffer/govbattery.py.*
