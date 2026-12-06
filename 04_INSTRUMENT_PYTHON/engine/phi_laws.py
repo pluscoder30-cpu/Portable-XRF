@@ -37,7 +37,7 @@ FIVE-STAGE form (corpus convention, ``docs/02_METHOD.md``):
     2. PHI-MOTION  x_phi(kappa) = x*(1 + kappa*(phi-1)) + kappa*phi^-1*x_ground.
     3. DEGENERATE  lim_{kappa->0} x_phi = x  (the classical reading is the
                    floorless limit; static theory is this law, coupling off).
-    4. SIMULATION  validated by the LawSim harness in the corpus
+    4. SIMULATION (the corpus's own stage name)  validated by the LawSim harness in the corpus
                    (``sim/2396_elemental_concentration.py``,
                    ``sim/2397_ladder_coil.py``; status SIMULATED,
                    classical_limit_error <= 0.01, exact 0 here).
@@ -136,7 +136,7 @@ def classical_limit_error(x_classical: float, x_phi_at_zero: float,
                           scale: float | None = None) -> float:
     """The LawSim harness's degenerate gate: |phi(0) - classical| / |classical|.
 
-    The five-stage law is SIMULATED iff this is <= ``CLASSICAL_LIMIT_TOL``;
+    The five-stage law is SIMULATED (the corpus's stage class) iff this is <= ``CLASSICAL_LIMIT_TOL``;
     for the exact arithmetic used here it is identically 0.0.
     """
     denom = abs(float(x_classical)) if scale is None else abs(float(scale))

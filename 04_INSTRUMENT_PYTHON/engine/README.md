@@ -1,7 +1,6 @@
-# XRF engine — classical X-ray fluorescence, honestly labelled
+# WIPM-XFR engine — the Wi‑Fi Induction Parts‑Per‑Million XFR physics engine — classical X-ray fluorescence, honestly labelled
 
-A pure-Python + numpy physics engine for an X-ray fluorescence instrument that
-measures **elements in air**, then apportions those elements to **minerals**.
+A pure-Python + numpy physics engine for WIPM-XFR — the Wi‑Fi Induction Parts‑Per‑Million XFR. It works like an XRF; what it actually is is a Wi‑Fi field induction measurer of the air's minerals and nanobots. It measures **elements in air**, then apportions those elements to **minerals**.
 
 It implements the whole chain:
 
@@ -48,17 +47,17 @@ python -m engine.validate
 python -m pytest engine/tests -q          # 151 tests
 
 # a synthetic aerosol spectrum and its recovery
-python -m engine.simulate
+python -m engine.forward_response
 ```
 
 ```python
-from engine import air, forward, inversion, simulate
+from engine import air, forward, inversion, forward_response
 
 # 30 ug/m3 of crustal dust on a 47 mm filter, 24 h at 16.7 L/min
-sample = simulate.crustal_dust_sample(30.0)
+sample = forward_response.crustal_dust_sample(30.0)
 
 exc = forward.Excitation.tube(40.0, "Rh", total_flux=1e10)
-spec = simulate.simulate(sample, exc, live_time_s=300.0, seed=20261031)
+spec = forward_response.simulate(sample, exc, live_time_s=300.0, seed=20261031)
 
 peaks = inversion.detect_peaks(spec)                 # fit peaks
 ids   = inversion.identify_all(peaks)                # match to lines
@@ -282,7 +281,7 @@ user can see whether the chosen mineral set explains the elements.
 | `forward.py` | the forward operator: composition → counts per channel |
 | `inversion.py` | SNIP, peak fitting, line ID, calibration + NNLS quantification, MDL |
 | `minerals.py` | mineral library, priors, NNLS unmixing, apportionment |
-| `simulate.py` | synthetic spectra, Poisson noise, recovery benchmark |
+| `forward_response.py` | the instrument's forward response: synthetic spectra, Poisson noise, recovery benchmark |
 | `linalg.py` | Lawson-Hanson NNLS (no scipy) |
 | `validate.py` | one command that prints every validation |
 | `tools/build_reference_data.py` | regenerates `data/` from `xraydb` (dev only) |
@@ -300,7 +299,7 @@ Data files: `data/elements.json` (131 kB), `data/lines.json` (187 kB),
 - **No clocks.** No `time.time()` / `datetime.now()` in any physics module.
 - **No `hash()` on strings.** Enforced by an AST-level test (the existing
   codebase had this bug — `CAV:80,208` uses `hash(name) % 12`).
-- **Explicit seeds.** `simulate.poisson(spec, seed=...)` uses
+- **Explicit seeds.** `forward_response.poisson(spec, seed=...)` uses
   `np.random.default_rng`; no global RNG.
 - **No φ in the physics.** Enforced by `test_no_phi_in_physics`.
 

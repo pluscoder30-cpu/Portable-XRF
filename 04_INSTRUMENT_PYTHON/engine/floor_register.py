@@ -51,7 +51,7 @@ FIELDS AND THEIR KINDS (honesty labels)
     from ``data/elements.json`` / ``data/lines.json`` verbatim.
 ``floor_ppm, ground_ppm``                                 [EXACT]
     phi arithmetic only; degenerate identity holds by construction.
-``scan_mdl_ug_cm2``                                       [MEASURED/simulated]
+``scan_mdl_ug_cm2``                                       [MEASURED/instrument]
     attached per scan when the sniffer computed the element's 3-sigma
     detection limit; absent (never zero) when not computed.
 """

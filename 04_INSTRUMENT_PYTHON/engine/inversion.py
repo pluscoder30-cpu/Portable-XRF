@@ -354,7 +354,7 @@ def detection_limit(spectrum: _forward.Spectrum,
         return float("inf")
     bg = snip_background(spectrum.counts, background_iterations(spectrum, detector))
     background = float(np.sum(bg[lo:hi]))
-    # a zero-count background is possible in a noiseless simulation; floor it
+    # a zero-count background is possible in a noiseless forward response; floor it
     # at one count so the limit stays finite but never claims sub-count power
     return float(sigma * math.sqrt(max(background, 1.0)) / sensitivity * unit_areal)
 

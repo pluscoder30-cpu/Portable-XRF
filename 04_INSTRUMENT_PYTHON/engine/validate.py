@@ -12,7 +12,7 @@ from __future__ import annotations
 import numpy as np
 
 from . import air, attenuation, constants, cross_section, detector
-from . import elements, forward, inversion, lines, minerals, simulate, yields
+from . import elements, forward, forward_response, inversion, lines, minerals, yields
 
 
 def _hdr(title: str) -> None:
@@ -75,8 +75,8 @@ def main() -> int:
           "(vendor-typical ~1 %)")
 
     _hdr("10. FORWARD / INVERSE ROUND TRIP")
-    results = simulate.benchmark(verbose=True)
-    print("\nsummary:", simulate.summary_statistics(results))
+    results = forward_response.benchmark(verbose=True)
+    print("\nsummary:", forward_response.summary_statistics(results))
 
     _hdr("11. MINERALS")
     print("chemistry self-check:", minerals.self_check() or "clean")
