@@ -1,3 +1,14 @@
+# The Legacy
+
+The files under `Legacy/` are part of the Legacy — the record as it stood while the
+instrument was being built: the documents the front documents succeed, and the sealed
+records of the build, kept whole and unchanged. The record of the building is part of
+the work, and it stands here preserved.
+
+The front of the repo carries the instrument as it now stands.
+
+---
+
 ﻿# XRF — the software-defined XRF (code instrument + the extraction-cage record)
 
 > **Software-defined XRF: elemental reading with no tube, no detector, no radiation source.

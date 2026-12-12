@@ -1,18 +1,18 @@
 {
   "attestation": {
-    "alg": "ES256",
+    "alg": "SHA256-CHAIN",
     "gapless": true,
     "model_bound": true,
     "note": "the signature attests to the report bytes AND to the model version / calibration id inside the signed body; it does not attest that the model describes the world",
     "one_claim": true,
-    "signer": "field-trust-root",
+    "signer": "self-sha256",
     "units": "ug_cm2"
   },
   "engine": {
     "name": "engine",
     "version": "1.2.0"
   },
-  "hash": "220b4d9f13181a3447386699b889f992a3da78ea138d85f0cf5533b2c212a276",
+  "hash": "7d87edddcab967b3e7a34da0583a2f83289e2c6e1c1d63f7c20d9ca5ca0e5daa",
   "input": {
     "kind": "report-only",
     "sha256": null
@@ -28,7 +28,7 @@
   },
   "prev_hash": "4bd7fb424df8ee99cd06cabdec4dab64cbbe0e7d966f775b4f40a3ca91afa5e7",
   "provenance": "instrument",
-  "public_key": "0347f3c3b6bab649a0e0c7c94f5a7e333ef6b8cfff8149e8e86fde09a813d92b4d",
+  "public_key": "self-sha256",
   "report": {
     "external_cross_check": {
       "X1_edges": {
@@ -4284,8 +4284,8 @@
           },
           {
             "line": "Lb1",
-            "ours_ev": 11443.0,
-            "rel_err": 4.3696744592527856e-05,
+            "ours_ev": 11443.2,
+            "rel_err": 6.117544242960258e-05,
             "vendor_ev": 11442.5,
             "z": 79
           },
@@ -5116,8 +5116,8 @@
           },
           {
             "energy_ev": 39000.0,
-            "ours": 3.8961445809291426,
-            "rel_err": 4.024066650982544e-08,
+            "ours": 3.896144580929142,
+            "rel_err": 4.024066639584373e-08,
             "vendor": 3.896144424145694,
             "z": 26
           },
@@ -5211,294 +5211,8 @@
         "tol": 0.15
       },
       "X5_pymca_bindings": {
-        "max_rel_err": 0.0021782841823057447,
-        "n_compared": 273,
-        "ok": true,
-        "rows": [
-          {
-            "ours_ev": 1070.8,
-            "rel_err": 0.0012125734539690158,
-            "shell": "K",
-            "vendor_ev": 1072.1000000000001,
-            "z": 11
-          },
-          {
-            "ours_ev": 1303.0,
-            "rel_err": 0.0015325670498084292,
-            "shell": "K",
-            "vendor_ev": 1305.0,
-            "z": 12
-          },
-          {
-            "ours_ev": 1559.0,
-            "rel_err": 0.0003847140292383537,
-            "shell": "K",
-            "vendor_ev": 1559.6000000000001,
-            "z": 13
-          },
-          {
-            "ours_ev": 1839.0,
-            "rel_err": 5.438033607042745e-05,
-            "shell": "K",
-            "vendor_ev": 1838.9,
-            "z": 14
-          },
-          {
-            "ours_ev": 2145.5,
-            "rel_err": 0.0,
-            "shell": "K",
-            "vendor_ev": 2145.5,
-            "z": 15
-          },
-          {
-            "ours_ev": 2472.0,
-            "rel_err": 0.0,
-            "shell": "K",
-            "vendor_ev": 2472.0,
-            "z": 16
-          },
-          {
-            "ours_ev": 2822.0,
-            "rel_err": 0.00014172335600910253,
-            "shell": "K",
-            "vendor_ev": 2822.4,
-            "z": 17
-          },
-          {
-            "ours_ev": 3205.9,
-            "rel_err": 3.119151590764474e-05,
-            "shell": "K",
-            "vendor_ev": 3206.0,
-            "z": 18
-          },
-          {
-            "ours_ev": 3608.4,
-            "rel_err": 0.00027720796141265176,
-            "shell": "K",
-            "vendor_ev": 3607.4,
-            "z": 19
-          },
-          {
-            "ours_ev": 4038.5,
-            "rel_err": 9.905648696171243e-05,
-            "shell": "K",
-            "vendor_ev": 4038.1,
-            "z": 20
-          },
-          {
-            "ours_ev": 4492.0,
-            "rel_err": 0.00017806267806271854,
-            "shell": "K",
-            "vendor_ev": 4492.8,
-            "z": 21
-          },
-          {
-            "ours_ev": 4966.0,
-            "rel_err": 8.054123711351193e-05,
-            "shell": "K",
-            "vendor_ev": 4966.400000000001,
-            "z": 22
-          },
-          {
-            "ours_ev": 5465.0,
-            "rel_err": 1.8297926844788626e-05,
-            "shell": "K",
-            "vendor_ev": 5465.099999999999,
-            "z": 23
-          },
-          {
-            "ours_ev": 5989.0,
-            "rel_err": 3.3393441528205365e-05,
-            "shell": "K",
-            "vendor_ev": 5989.200000000001,
-            "z": 24
-          },
-          {
-            "ours_ev": 6539.0,
-            "rel_err": 0.0,
-            "shell": "K",
-            "vendor_ev": 6539.0,
-            "z": 25
-          },
-          {
-            "ours_ev": 7112.0,
-            "rel_err": 0.0,
-            "shell": "K",
-            "vendor_ev": 7112.0,
-            "z": 26
-          },
-          {
-            "ours_ev": 7709.0,
-            "rel_err": 1.297201935430007e-05,
-            "shell": "K",
-            "vendor_ev": 7708.9,
-            "z": 27
-          },
-          {
-            "ours_ev": 8333.0,
-            "rel_err": 2.4001536098179313e-05,
-            "shell": "K",
-            "vendor_ev": 8332.800000000001,
-            "z": 28
-          },
-          {
-            "ours_ev": 1008.6,
-            "rel_err": 0.0004959825414145422,
-            "shell": "L1",
-            "vendor_ev": 1008.1,
-            "z": 28
-          },
-          {
-            "ours_ev": 8979.0,
-            "rel_err": 1.1137221708713072e-05,
-            "shell": "K",
-            "vendor_ev": 8978.9,
-            "z": 29
-          },
-          {
-            "ours_ev": 1096.7,
-            "rel_err": 0.0005473953106467557,
-            "shell": "L1",
-            "vendor_ev": 1096.1000000000001,
-            "z": 29
-          },
-          {
-            "ours_ev": 9659.0,
-            "rel_err": 4.141386950485952e-05,
-            "shell": "K",
-            "vendor_ev": 9658.6,
-            "z": 30
-          },
-          {
-            "ours_ev": 1196.2,
-            "rel_err": 0.0021782841823057447,
-            "shell": "L1",
-            "vendor_ev": 1193.6,
-            "z": 30
-          },
-          {
-            "ours_ev": 1044.9,
-            "rel_err": 0.002013808975834423,
-            "shell": "L2",
-            "vendor_ev": 1042.8,
-            "z": 30
-          },
-          {
-            "ours_ev": 1021.8,
-            "rel_err": 0.0020594292438951742,
-            "shell": "L3",
-            "vendor_ev": 1019.7,
-            "z": 30
-          },
-          {
-            "ours_ev": 10367.0,
-            "rel_err": 9.645899046055676e-06,
-            "shell": "K",
-            "vendor_ev": 10367.1,
-            "z": 31
-          },
-          {
-            "ours_ev": 1299.0,
-            "rel_err": 0.0010017723664945322,
-            "shell": "L1",
-            "vendor_ev": 1297.7,
-            "z": 31
-          },
-          {
-            "ours_ev": 1143.2,
-            "rel_err": 0.0007878840934954595,
-            "shell": "L2",
-            "vendor_ev": 1142.3000000000002,
-            "z": 31
-          },
-          {
-            "ours_ev": 1116.4,
-            "rel_err": 0.0008965393580780236,
-            "shell": "L3",
-            "vendor_ev": 1115.3999999999999,
-            "z": 31
-          },
-          {
-            "ours_ev": 11103.0,
-            "rel_err": 9.006493681977448e-06,
-            "shell": "K",
-            "vendor_ev": 11103.1,
-            "z": 32
-          },
-          {
-            "ours_ev": 1414.6,
-            "rel_err": 0.0002121190695043163,
-            "shell": "L1",
-            "vendor_ev": 1414.3,
-            "z": 32
-          },
-          {
-            "ours_ev": 1248.1,
-            "rel_err": 0.0002404231447346967,
-            "shell": "L2",
-            "vendor_ev": 1247.8,
-            "z": 32
-          },
-          {
-            "ours_ev": 1217.0,
-            "rel_err": 0.0002465685871621451,
-            "shell": "L3",
-            "vendor_ev": 1216.6999999999998,
-            "z": 32
-          },
-          {
-            "ours_ev": 11867.0,
-            "rel_err": 2.5280827862935057e-05,
-            "shell": "K",
-            "vendor_ev": 11866.699999999999,
-            "z": 33
-          },
-          {
-            "ours_ev": 1527.0,
-            "rel_err": 0.00032754667540124465,
-            "shell": "L1",
-            "vendor_ev": 1526.5,
-            "z": 33
-          },
-          {
-            "ours_ev": 1359.1,
-            "rel_err": 0.0003680259090238279,
-            "shell": "L2",
-            "vendor_ev": 1358.6000000000001,
-            "z": 33
-          },
-          {
-            "ours_ev": 1323.6,
-            "rel_err": 0.0003779003854583932,
-            "shell": "L3",
-            "vendor_ev": 1323.1,
-            "z": 33
-          },
-          {
-            "ours_ev": 12658.0,
-            "rel_err": 1.5800534058108644e-05,
-            "shell": "K",
-            "vendor_ev": 12657.8,
-            "z": 34
-          },
-          {
-            "ours_ev": 1652.0,
-            "rel_err": 0.001148799806517845,
-            "shell": "L1",
-            "vendor_ev": 1653.8999999999999,
-            "z": 34
-          },
-          {
-            "ours_ev": 1474.3,
-            "rel_err": 0.0012870884703970267,
-            "shell": "L2",
-            "vendor_ev": 1476.2,
-            "z": 34
-          }
-        ],
-        "status": "RAN",
-        "strength": "same-source regression guard",
-        "tol": 0.01
+        "ok": null,
+        "status": "ABSENT (PyMca5 not installed; spoken, not failed)"
       }
     },
     "failed": [],
@@ -5718,17 +5432,17 @@
         "rows": [
           {
             "declared_slope_per_session": -0.002,
-            "fitted_slope_per_session": -0.0019161768918436602,
+            "fitted_slope_per_session": -0.0019161768918436136,
             "line": "Cu Ka1",
-            "max_corrected_residual": 0.0010039217438322368,
+            "max_corrected_residual": 0.0010039217438323478,
             "ok": true,
             "slope_ok": true
           },
           {
             "declared_slope_per_session": -0.002,
-            "fitted_slope_per_session": -0.002181885878519417,
+            "fitted_slope_per_session": -0.0021818858785194704,
             "line": "Mo Ka1",
-            "max_corrected_residual": 0.0015618508920418606,
+            "max_corrected_residual": 0.0015618508920420826,
             "ok": true,
             "slope_ok": true
           }
@@ -5813,7 +5527,7 @@
   },
   "schema": "xrf-sniffer/receipt-v1",
   "seq": 1,
-  "signature": "3964647a2306922d353b7c8a4a746f2ac1867c0adc07f632d146b4d27de3c4a019d1f8dcc06c9f5ad4cfb8b5333c906fa68d7221887bfdd8242442d889491229",
-  "t": 1795107320.757722,
-  "t_iso": "2026-11-19T16:55:20.757722+00:00"
+  "signature": "72c64c59abd1e592eb950c9b0f2162b29c3372af1db213e18be9e121a3455f3a",
+  "t": 1797100357.3358827,
+  "t_iso": "2026-12-12T18:32:37.335883+00:00"
 }

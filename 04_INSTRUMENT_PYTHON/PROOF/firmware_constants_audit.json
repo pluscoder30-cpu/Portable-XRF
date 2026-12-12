@@ -11,9 +11,9 @@
    "method": "header literal/product evaluation under IEEE-754 double semantics vs the certified engine, bit-level (float.hex) comparison; formula identity check over a probe grid; usage scan"
   },
   "provenance": "model",
-  "timestamp": "2026-11-09T03:24:50Z",
+  "timestamp": "2026-12-12T18:35:57Z",
   "chain_note": "a prior seal of this same audit landed as seq 13 but its artifact write crashed (missing import); this receipt is the complete record of the same audit content; seq 13's payload is recoverable from the chain line itself",
-  "header": "FIRMWARE\\xrf_portable\\include\\law2396.h",
+  "header": "../05_FIRMWARE_ESP32/xrf_portable/include/law2396.h",
   "checks": [
    {
     "id": "A1_PHI",
@@ -83,7 +83,7 @@
     "id": "A9_LADDER_USAGE",
     "statement": "where LADDER_INVARIANT_HZ enters the firmware",
     "expected": "no compute-path usage (the reading chain never consumes it)",
-    "observed": "1 reference(s): include\\law2396.h:17: constexpr double LADDER_INVARIANT_HZ = BASE_FREQUENCY * PHI_P9;",
+    "observed": "1 reference(s): include/law2396.h:17: constexpr double LADDER_INVARIANT_HZ = BASE_FREQUENCY * PHI_P9;",
     "pass": true,
     "class": "REAL"
    }
@@ -96,9 +96,9 @@
  },
  "receipt": {
   "schema": "xrf-sniffer/receipt-v1",
-  "seq": 34,
-  "t": 1794194690.7137353,
-  "t_iso": "2026-11-09T03:24:50.713735+00:00",
+  "seq": 51,
+  "t": 1797100557.1487155,
+  "t_iso": "2026-12-12T18:35:57.148715+00:00",
   "instrument": "xrf-sniffer",
   "provenance": "model",
   "report": {
@@ -113,9 +113,9 @@
     "method": "header literal/product evaluation under IEEE-754 double semantics vs the certified engine, bit-level (float.hex) comparison; formula identity check over a probe grid; usage scan"
    },
    "provenance": "model",
-   "timestamp": "2026-11-09T03:24:50Z",
+   "timestamp": "2026-12-12T18:35:57Z",
    "chain_note": "a prior seal of this same audit landed as seq 13 but its artifact write crashed (missing import); this receipt is the complete record of the same audit content; seq 13's payload is recoverable from the chain line itself",
-   "header": "FIRMWARE\\xrf_portable\\include\\law2396.h",
+   "header": "../05_FIRMWARE_ESP32/xrf_portable/include/law2396.h",
    "checks": [
     {
      "id": "A1_PHI",
@@ -185,7 +185,7 @@
      "id": "A9_LADDER_USAGE",
      "statement": "where LADDER_INVARIANT_HZ enters the firmware",
      "expected": "no compute-path usage (the reading chain never consumes it)",
-     "observed": "1 reference(s): include\\law2396.h:17: constexpr double LADDER_INVARIANT_HZ = BASE_FREQUENCY * PHI_P9;",
+     "observed": "1 reference(s): include/law2396.h:17: constexpr double LADDER_INVARIANT_HZ = BASE_FREQUENCY * PHI_P9;",
      "pass": true,
      "class": "REAL"
     }
@@ -212,18 +212,18 @@
    "kind": "report-only",
    "sha256": null
   },
-  "prev_hash": "02ee40cf917cfbf8f394f313e2d1eadd92ed7972b70e9694b7901515a6c0ad13",
+  "prev_hash": "2e1581752fe6f4a486e3dfcd6ed1e1cb0d36d77489602622d473d1718f4da340",
   "attestation": {
-   "alg": "ES256",
-   "signer": "field-trust-root",
+   "alg": "SHA256-CHAIN",
+   "signer": "self-sha256",
    "units": "ug_cm2",
    "one_claim": true,
    "gapless": true,
    "model_bound": true,
    "note": "the signature attests to the report bytes AND to the model version / calibration id inside the signed body; it does not attest that the model describes the world"
   },
-  "hash": "e77106819261bb0216463133e13b865d76ff51973b823453a31c3b10aea47ecd",
-  "signature": "b7e1059a6c768669da26d4e1852f7b94ff1dbb7a7ee0036419f7e18bea20d6e23b68eeddf96b1e4207c1f3261afe1363f417b547d57fb61c0e2ef96ecbef78b7",
-  "public_key": "0347f3c3b6bab649a0e0c7c94f5a7e333ef6b8cfff8149e8e86fde09a813d92b4d"
+  "hash": "663b1da2f734d49edacd79353bbdd38acef0c3b0156f59d4b106bfba087605c9",
+  "signature": "bac27f815b137f1233908584017225a687bdda2d674a033d0891f6f852d25dd6",
+  "public_key": "self-sha256"
  }
 }

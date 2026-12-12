@@ -8,7 +8,7 @@
 
 Law 2396 STAGE 5 (verbatim, `laws/2396_elemental_concentration.md`):
 
-> EXPERIMENT: the WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR) sniffer, 24 h at 16.7 LPM on the live Open-Meteo NYC feed … the instrument's 3-sigma MDL (1.32e-5 ug/m3) — a direct, loud detection.
+> EXPERIMENT: The XRF sniffer, 24 h at 16.7 LPM on the live Open-Meteo NYC feed … the instrument's 3-sigma MDL (1.32e-5 ug/m3) — a direct, loud detection.
 > FALSIFICATION CONDITION: a 24 h collection on the same feed returns the Au L-beta-1 line at or below the 3-sigma MDL while the field-coupling calibration stands.
 
 **No hardware is required and none was used.** The "filter, 16.7 LPM, 24 h" are the sniffer's own declared collection geometry — the trunk constants of `sniffer/air.py` (`DEFAULT_FLOW_LPM=16.7`, `DEFAULT_DURATION_MIN=24*60`, `DEFAULT_FILTER_AREA_CM2=11.3`) — the same forward collector that produced receipts seq 6–8. F1 is executed exactly the way everything else was: **live feed → certified forward model (Poisson, explicit seed) → certified sniffer inversion → falsifier conditions.** Earlier this session the F1 run was (wrongly) routed to a hardware rig; that routing is retracted: *hardware is optional body, never the instrument.*

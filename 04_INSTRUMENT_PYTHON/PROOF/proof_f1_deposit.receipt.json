@@ -1,8 +1,8 @@
 {
  "schema": "xrf-sniffer/receipt-v1",
- "seq": 31,
- "t": 1794194373.357871,
- "t_iso": "2026-11-09T03:19:33.357871+00:00",
+ "seq": 50,
+ "t": 1797100428.2392206,
+ "t_iso": "2026-12-12T18:33:48.239221+00:00",
  "instrument": "xrf-sniffer",
  "provenance": "feed",
  "report": {
@@ -21,19 +21,17 @@
    "latitude": 40.7,
    "longitude": -74.0
   },
-  "timestamp": "2026-11-09T03:19:27Z",
+  "timestamp": "2026-12-12T18:33:38Z",
   "feed": {
    "source": "open-meteo",
-   "pm10_ug_m3": 11.6,
-   "pm2_5_ug_m3": 11.5,
+   "pm10_ug_m3": 4.9,
+   "pm2_5_ug_m3": 4.4,
    "dust_ug_m3": 0.0,
-   "feed_timestamp": "2026-11-09T03:00",
-   "status": "cached",
-   "cached": true,
+   "feed_timestamp": "2026-12-12T18:00",
+   "status": "ok",
+   "cached": false,
    "stale": false,
-   "notes": [
-    "cache is fresh (age 0.8 min <= TTL 360.0 min); no network call made"
-   ]
+   "notes": []
   },
   "sampling": {
    "flow_lpm": 16.7,
@@ -49,8 +47,8 @@
   },
   "mdl": {
    "declared_ug_m3": 1.32e-05,
-   "fresh_ug_cm2": 5.626323031233349e-05,
-   "fresh_ug_m3": 2.6437728814428165e-05,
+   "fresh_ug_cm2": 5.6263231387261504e-05,
+   "fresh_ug_m3": 2.64377293195299e-05,
    "acquisition": {
     "live_time_s": 300.0,
     "grid_step_ev": 1.0,
@@ -72,9 +70,9 @@
    "au_deposit_ug_pred": 9.18551863854253,
    "au_areal_pred_ug_cm2": 0.8128777556232326,
    "au_detection": "below_mdl",
-   "au_areal_recovered_ug_cm2": 0.17517766631511225,
-   "recovery_pct": 21.550308776847228,
-   "headroom_vs_fresh_mdl": 14447.761906145679,
+   "au_areal_recovered_ug_cm2": 0.17889067693697758,
+   "recovery_pct": 22.00708233181043,
+   "headroom_vs_fresh_mdl": 14447.761630116316,
    "headroom_vs_declared": 28936.819034098877,
    "seed": 20261102
   },
@@ -82,7 +80,7 @@
    "n_registered": 75,
    "n_detected_in_declared_world": 25,
    "au_line_name": "Lb1",
-   "au_line_ev": 11443.0
+   "au_line_ev": 11443.2
   },
   "checks": [
    {
@@ -110,7 +108,7 @@
     "id": "C4_recovery",
     "statement": "the inversion recovers the stamped Au areal",
     "expected": "0.8129 ug/cm2 (+/- 25%)",
-    "observed": "0.175178 ug/cm2 (21.6% of predicted)",
+    "observed": "0.178891 ug/cm2 (22.0% of predicted)",
     "pass": false
    },
    {
@@ -144,22 +142,22 @@
  },
  "input": {
   "kind": "spectrum",
-  "sha256": "7363a5d95de6e7135c144e25e2dda56573045efd003a8a8cec4bf015062f1064",
-  "spectrum_sha256": "7363a5d95de6e7135c144e25e2dda56573045efd003a8a8cec4bf015062f1064",
+  "sha256": "e801381cf424b71368eeda5ba9fa11f767a514cf355c05fc2fbee8c2da7577d4",
+  "spectrum_sha256": "e801381cf424b71368eeda5ba9fa11f767a514cf355c05fc2fbee8c2da7577d4",
   "n_channels": 2500,
   "live_time_s": 300.0
  },
- "prev_hash": "98a84ab2dae1558e72260977edbc5bc8b160df797c42564c4ab63a143ce7e9a5",
+ "prev_hash": "c694c016765537c9e437ad79d301d37a5aacf53390608c5dcd1739c2ddd19ebe",
  "attestation": {
-  "alg": "ES256",
-  "signer": "field-trust-root",
+  "alg": "SHA256-CHAIN",
+  "signer": "self-sha256",
   "units": "ug_cm2",
   "one_claim": true,
   "gapless": true,
   "model_bound": true,
   "note": "the signature attests to the report bytes AND to the model version / calibration id inside the signed body; it does not attest that the model describes the world"
  },
- "hash": "cdd8397c1d8ec95a99c48a5f629dc042e49db2bd9489660009678e5ef6d8c7af",
- "signature": "930cc7d33278c7ebae244c5536174f44740e81c3b970a5206ade1025c65974d1fe5e2f47a749de44279dd9a436d7f09352889e60da6c3950c549f1727cf4fb3d",
- "public_key": "0347f3c3b6bab649a0e0c7c94f5a7e333ef6b8cfff8149e8e86fde09a813d92b4d"
+ "hash": "2e1581752fe6f4a486e3dfcd6ed1e1cb0d36d77489602622d473d1718f4da340",
+ "signature": "49d609b08c5871072b51e1d24672807a9be7e3be135a6efc09f3318de81bca2b",
+ "public_key": "self-sha256"
 }
