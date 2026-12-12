@@ -19,7 +19,7 @@ feed  →  classical chain  →  REGISTER  →  reading layer (Law 2396/2397/239
 | R2 | **Refusal walls**: sources required; negative concentrations refused; register drops spoken (never silent); coil readings state their column | no invented numbers, structurally |
 | R3 | **Receipts around everything**: report + input hash + ES256 → append-only JSONL (`SESSION_CHAIN.jsonl`); independent verify command | binding, tamper-evidence, time |
 | R4 | **Falsifiers registered with the feature** (F1–F6), never after a result | a test that cannot fail is not a test |
-| R5 | **Additive growth; version bump on landing**; verdict codes on every claim ([VERIFIED]/[PV]/[INFERENCE]/[DECLARED]/[INSTRUMENT]) | honest ledger discipline |
+| R5 | **Additive growth; version bump on landing**; verdict codes on every claim ([VERIFIED]/[PV]/[INFERENCE]/[DECLARED]/[RUN]) | honest ledger discipline |
 
 ## 3. Module map
 

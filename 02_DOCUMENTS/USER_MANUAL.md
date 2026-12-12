@@ -15,7 +15,7 @@ A code-based element reader: **the computer IS the instrument** — the code ant
 Requirements: Python ≥ 3.11. Unzip the package and, from its root:
 
 ```
-python -m pytest engine/tests sniffer/tests -q        # expect 246 passed
+python -m pytest engine/tests sniffer/tests -q        # expect 247 passed
 ```
 
 No network is required for battery/reading tests; the air feed uses open-meteo (keyless, public); cross-check pulls grab xraylib/PyMca reference data when you choose to run them (network needed only then).
@@ -49,7 +49,7 @@ Feeds must be **sourced published assays**; the channel refuses: empty feeds, ne
 
 1. `cd FIRMWARE/xrf_portable && pio run` (compiles: RAM 18% / Flash 74%).
 2. Regenerate the metal table **before** any flash if the register changed: `python tools/gen_metal_table.py` (deterministic from the certified registry — hash-compare if unsure).
-3. Flash (COM7/115200 per your setup), then connect the phone to AP **WIPM-XFR** (key **81654404**) → `http://192.168.4.1` for the reading dashboard, battery items, and scan.
+3. Flash (COM7/115200 per your setup), then connect the phone to AP **XRF-PORTABLE** (key **81654404**) → `http://192.168.4.1` for the reading dashboard, battery items, and scan.
 
 **Idea note — pad-coupled directed scans (a feature for a later firmware; recorded
 here so the path is visible).** The coil already couples through a near-field
@@ -77,7 +77,7 @@ the idea is recorded, not hedged.
 
 | id | statement | standing |
 |---|---|---|
-| F1 | 24 h air deposit, Au Lβ₁ (engine line table 11,443.0 eV; law-record label 11,443.2 eV) at 2.89×10⁴ MDL headroom | **run in-code (seq 10), PASS with spoken deviation** — classical arm blind, declared arm detected at 2.894×10⁴× vs declared MDL; `PROOF/06`; physical body optional |
+| F1 | 24 h air deposit, Au Lβ₁ (11,443.2 eV, the law's value) at 2.89×10⁴ MDL headroom | **run in-code (seq 10), PASS with spoken deviation** — classical arm blind, declared arm detected at 2.894×10⁴× vs declared MDL; `PROOF/06`; physical body optional |
 | F2 | floor invariance ≤10⁻¹² across reads | standing, enforced at every read |
 | F3 | coherent EM transfer at 40,134.946166 Hz | **run in-code — PASS (seq 11, `PROOF/07`)**: ground bitwise rung-invariant (φ⁻² on all ten rungs); rung-9 crossings are registered areals; EM-sustaining floor-as-mass 11.3 orders short; physical rig remains the optional body |
 | F6 | integer-φ staircase on clean tissue stages (10% kill) | **runnable** (`engine/biochannel.py` G3) |

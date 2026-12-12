@@ -1646,7 +1646,7 @@
      "ok": true,
      "detail": {
       "inphase_ppm": 0.0,
-      "quadrature_ppm": 576.6358144088725,
+      "quadrature_ppm": 576.6358144088726,
       "ferrous": false
      }
     },
@@ -1806,7 +1806,7 @@
      "ok": true,
      "detail": {
       "inphase_ppm": 0.0,
-      "quadrature_ppm": 1205.4545984044232,
+      "quadrature_ppm": 1205.454598404423,
       "ferrous": false
      }
     },
@@ -3095,7 +3095,7 @@
      "ok": true,
      "detail": {
       "inphase_ppm": 0.0,
-      "quadrature_ppm": 1632.6488375797885,
+      "quadrature_ppm": 1632.648837579789,
       "ferrous": false
      }
     },
@@ -4063,7 +4063,7 @@
      "ok": true,
      "detail": {
       "inphase_ppm": 0.0,
-      "quadrature_ppm": 569.379656868056,
+      "quadrature_ppm": 569.3796568680561,
       "ferrous": false
      }
     },
@@ -4385,7 +4385,7 @@
      "ok": true,
      "detail": {
       "inphase_ppm": 0.0,
-      "quadrature_ppm": 4309.558459081082,
+      "quadrature_ppm": 4309.558459081081,
       "ferrous": false
      }
     },
@@ -5035,7 +5035,7 @@
      "ok": true,
      "detail": {
       "inphase_ppm": 0.0,
-      "quadrature_ppm": 2300.395455385612,
+      "quadrature_ppm": 2300.3954553856124,
       "ferrous": false
      }
     },
@@ -6604,7 +6604,7 @@
     "K5_range_honesty": {
      "ok": true,
      "detail": {
-      "range_m": 0.9940286874672538,
+      "range_m": 0.9940286874672539,
       "weak_conductor": false,
       "note": "range is the falloff-limited stack of rungs; a weak conductor honestly clears nothing (0.0)"
      }
@@ -8241,7 +8241,7 @@
      "ok": true,
      "detail": {
       "inphase_ppm": 0.0,
-      "quadrature_ppm": 387.83857621741663,
+      "quadrature_ppm": 387.8385762174166,
       "ferrous": false
      }
     },
@@ -11248,7 +11248,7 @@
      "ok": true,
      "detail": {
       "inphase_ppm": 0.0,
-      "quadrature_ppm": 1573.2392706445353,
+      "quadrature_ppm": 1573.2392706445355,
       "ferrous": false
      }
     },

@@ -1,0 +1,71 @@
+{
+ "channel": "TISSUE (kappa_bio=1)",
+ "law": 2398,
+ "status": "RUN",
+ "canonical_unit": "ppm of tissue",
+ "classical_limit_error": 0.0,
+ "readings": [
+  {
+   "tissue": "newborn liver",
+   "element": "Au",
+   "classical_ppm": 0.12,
+   "clean": true,
+   "source": "Alexiou 1977, NAA, n=6",
+   "kappa1_reading_ppm": 0.5761300899000926,
+   "enrichment_over_crust": 30.0,
+   "rungs": 7.067983795370945,
+   "nearest_integer_rung": 7
+  },
+  {
+   "tissue": "placenta",
+   "element": "Au",
+   "classical_ppm": 0.31,
+   "clean": true,
+   "source": "Alexiou 1977, NAA, n=18",
+   "kappa1_reading_ppm": 0.8835565477625726,
+   "enrichment_over_crust": 77.5,
+   "rungs": 9.040255683285569,
+   "nearest_integer_rung": 9
+  },
+  {
+   "tissue": "hair",
+   "element": "Au",
+   "classical_ppm": 0.0528,
+   "clean": true,
+   "source": "PLoS ONE 2010, ICP-MS (ppb 52.8)",
+   "kappa1_reading_ppm": 0.46739820585609965,
+   "enrichment_over_crust": 13.2,
+   "rungs": 5.361914847526318,
+   "nearest_integer_rung": 5
+  },
+  {
+   "tissue": "urine",
+   "element": "Au",
+   "classical_ppm": 0.0005,
+   "clean": true,
+   "source": "Perrelli & Piolatto 1992 ref <=0.5 ug/L",
+   "kappa1_reading_ppm": 0.3827750282444802,
+   "enrichment_over_crust": 0.125,
+   "rungs": -4.321260271237668,
+   "nearest_integer_rung": -4
+  }
+ ],
+ "G1_never_zero": true,
+ "G2_retention_over_crust": false,
+ "G3_staircase": {
+  "declared": "integer phi-rungs per clean stage (>10%% off fails)",
+  "off_by_percent": {
+   "newborn liver": 3.33,
+   "placenta": 1.96,
+   "hair": 19.02
+  },
+  "verdict": "FAILED \u2014 exit off a rung"
+ },
+ "G4_adjacent_class": {
+  "pair": "newborn liver / placenta",
+  "ratio": 0.3871,
+  "phi_squared": 2.618033988749895,
+  "dev_percent": -85.21,
+  "verdict": "SUGGESTIVE [DECLARED extension of Law 2590]"
+ }
+}

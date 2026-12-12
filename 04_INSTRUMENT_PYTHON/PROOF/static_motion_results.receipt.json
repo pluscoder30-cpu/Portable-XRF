@@ -1,0 +1,172 @@
+{
+ "schema": "xrf-sniffer/receipt-v1",
+ "seq": 53,
+ "t": 1797101326.5845582,
+ "t_iso": "2026-12-12T18:48:46.584558+00:00",
+ "instrument": "xrf-sniffer",
+ "provenance": "instrument (standing feeds only; the crustal example set is test-side and labelled)",
+ "report": {
+  "schema": "xrf-proof/static-motion-v1",
+  "model": {
+   "name": "static-motion-comparison",
+   "version": "sniffer receipt-seal + engine reading layer",
+   "calibration_id": "P4-static-motion-v1/SDD-25mm2",
+   "physics": "classical",
+   "method": "the standing feeds carried through the session path's register, the coil sweep, and the tissue channel at kappa=0 (the floorless static limit) and at kappa=1 (the reading law), graded against the bar stated in advance"
+  },
+  "instrument": "WIPM-XFR \u2014 Wi-Fi Induced Parts Per Million XFR",
+  "provenance": "instrument (standing feeds only; the crustal example set is test-side and labelled)",
+  "timestamp": "2026-12-12T18:48:46Z",
+  "bar_stated_in_advance": [
+   "1. every compared reading differs by exactly the law's motion (reading(1) = phi*reading(0) + phi^-2): bitwise for the coil floor column, 1e-12 for floor identity, exact algebra elsewhere",
+   "2. form-independent quantities identical: the ladder and its invariant (0.001 Hz), the register's drop record, the detection-flag pattern except law-moved crossings, itemized",
+   "3. gate verdicts named as agreeing agree; G1's designed disagreement appears exactly on classical-nothing rows and nowhere else",
+   "any other difference is a named failure, counted and located"
+  ],
+  "boundary": "internal coherence only: the two named forms differ by the law and by nothing else, on the instrument's own standing feeds. Nothing about the world; F4 not exercised; no battery re-graded.",
+  "legs": {
+   "elemental": {
+    "reads": {
+     "2026-11-02_delhi_read.json": {
+      "n_rows": 71,
+      "n_rows_in_current_register": 75,
+      "register_growth_since_the_read": 4,
+      "n_quantified": 5,
+      "n_field_carried": 70,
+      "max_deviation_from_law": 0.0,
+      "drop_record_identical": true,
+      "flag_pattern_identical": true,
+      "law_moved_crossings": 70,
+      "crossing_arithmetic": "every field-carried element: static reads 0 (nothing, below any detection floor); motion reads phi^-2 = 0.3819660112501 \u2014 the law's own movement, itemized here in count"
+     },
+     "2026-11-02_element_read.json": {
+      "n_rows": 71,
+      "n_rows_in_current_register": 75,
+      "register_growth_since_the_read": 4,
+      "n_quantified": 4,
+      "n_field_carried": 71,
+      "max_deviation_from_law": 0.0,
+      "drop_record_identical": true,
+      "flag_pattern_identical": true,
+      "law_moved_crossings": 71,
+      "crossing_arithmetic": "every field-carried element: static reads 0 (nothing, below any detection floor); motion reads phi^-2 = 0.3819660112501 \u2014 the law's own movement, itemized here in count"
+     },
+     "2026-11-02_tokyo_read.json": {
+      "n_rows": 71,
+      "n_rows_in_current_register": 75,
+      "register_growth_since_the_read": 4,
+      "n_quantified": 5,
+      "n_field_carried": 70,
+      "max_deviation_from_law": 0.0,
+      "drop_record_identical": true,
+      "flag_pattern_identical": true,
+      "law_moved_crossings": 70,
+      "crossing_arithmetic": "every field-carried element: static reads 0 (nothing, below any detection floor); motion reads phi^-2 = 0.3819660112501 \u2014 the law's own movement, itemized here in count"
+     }
+    },
+    "crustal_test_side": {
+     "provenance": "test-side (the sniffer's example set)",
+     "n_elements": 16,
+     "max_deviation_from_law": 0.0,
+     "drop_record_identical": true
+    }
+   },
+   "coil": {
+    "ladder": {
+     "n_rungs": 10,
+     "invariant_hz": 40134.94616603813,
+     "identical_across_forms": true
+    },
+    "floor_column": {
+     "motion_form": "bitwise phi^-2 on all ten rungs",
+     "static_form": "no floor column stands (all 0.0) \u2014 the static form's defining mark, recorded",
+     "values": [
+      0.3819660112501052,
+      0.3819660112501052,
+      0.3819660112501052,
+      0.3819660112501052,
+      0.3819660112501052,
+      0.3819660112501052,
+      0.3819660112501052,
+      0.3819660112501052,
+      0.3819660112501052,
+      0.3819660112501052
+     ]
+    },
+    "sweeps": {
+     "Cu": {
+      "n_rungs": 10,
+      "max_deviation_from_law": 0.0
+     },
+     "Fe": {
+      "n_rungs": 10,
+      "max_deviation_from_law": 0.0
+     }
+    }
+   },
+   "tissue": {
+    "n_rows": 4,
+    "G1_never_zero": {
+     "static": true,
+     "motion": true,
+     "classical_nothing_rows_here": 0,
+     "designed_disagreement": "exhibited on the elemental leg: every field-carried row reads 0 in the static form and phi^-2 in the motion form \u2014 the law, not a defect"
+    },
+    "G2_retention": {
+     "channel_verdict": false,
+     "ordering_agrees": true
+    },
+    "G3_staircase": {
+     "declared": "integer phi-rungs per clean stage (>10%% off fails)",
+     "off_by_percent": {
+      "newborn liver": 3.33,
+      "placenta": 1.96,
+      "hair": 19.02
+     },
+     "verdict": "FAILED \u2014 exit off a rung"
+    },
+    "G4_adjacent_class": {
+     "standing_form": {
+      "pair": "newborn liver / placenta",
+      "ratio": 0.3871,
+      "phi_squared": 2.618033988749895,
+      "dev_percent": -85.21,
+      "verdict": "SUGGESTIVE [DECLARED extension of Law 2590]"
+     },
+     "carried_as": "suggestive only in both forms"
+    }
+   }
+  },
+  "failures": [],
+  "verdict": "PASS"
+ },
+ "model": {
+  "name": "static-motion-comparison",
+  "version": "sniffer receipt-seal + engine reading layer",
+  "calibration_id": "P4-static-motion-v1/SDD-25mm2",
+  "physics": "classical",
+  "label": "[MODEL]",
+  "method": "the standing feeds carried through the session path's register, the coil sweep, and the tissue channel at kappa=0 (the floorless static limit) and at kappa=1 (the reading law), graded against the bar stated in advance"
+ },
+ "engine": {
+  "name": "engine",
+  "version": "1.2.0"
+ },
+ "input": {
+  "kind": "report-only",
+  "sha256": null
+ },
+ "prev_hash": "110608cdafd6b9ada0347ca1f73ab26dba2fb3635fc0276948093fe8854a12fc",
+ "attestation": {
+  "alg": "SHA256-CHAIN",
+  "signer": "self-sha256",
+  "units": "ug_cm2",
+  "one_claim": true,
+  "gapless": true,
+  "model_bound": true,
+  "note": "the signature attests to the report bytes AND to the model version / calibration id inside the signed body; it does not attest that the model describes the world"
+ },
+ "hash": "130d1a3c4778c6e4f6932d979de4a97e68c6d5259fbe33f1bcac97fb8f16d12f",
+ "signature": "e4f3720d6c03ae2b1118ecef77d3f83d86f12a3883677684cae9ba05858b56c9",
+ "public_key": "self-sha256"
+}

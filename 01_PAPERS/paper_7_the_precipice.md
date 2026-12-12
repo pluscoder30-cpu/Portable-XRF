@@ -6,7 +6,7 @@
 **Date:** 2026-11-02
 **Status:** 17 figures source-verified this session (`PRECIPICE_LOOKUP.md`; Reith/Popp/Danscher citations live-verified) · every resolution below is labeled per the series verdict code
 **License:** Dual License Agreement v4.3 (see `LICENSE`): free for Natural Persons, non-commercial, no Human Harm, attribution required, same-terms derivatives; commercial use by written license. Commercial contact: pluscoder30@gmail.com
-**Verdict-code legend:** [VERIFIED] / [PV] / [INFERENCE] / [DECLARED] / [INSTRUMENT] / [SUGGESTIVE] as throughout the series
+**Verdict-code legend:** [VERIFIED] / [PV] / [INFERENCE] / [DECLARED] / [RUN] / [SUGGESTIVE] as throughout the series
 
 ---
 

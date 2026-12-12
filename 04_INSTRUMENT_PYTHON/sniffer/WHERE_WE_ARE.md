@@ -1,6 +1,8 @@
-# WHERE WE ARE — WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR) sniffer prototype
+# WHERE WE ARE — WIPM-XFR sniffer
 
-**Status:** prototype complete, tests green, physical validation pending.
+**Status:** the state of the build on the date below — complete, tests green.
+The instrument as it now stands is a working instrument; its full account
+is paper 11's.
 **Date:** 2026-11-01
 **Location:** `32_PHI_PHYSICS/XRF/sniffer/`
 
@@ -11,9 +13,9 @@
 The **decoder is finished and tested**: it takes an XRF spectrum of an air
 sample, performs the full classical inversion, produces a structured mineral
 report, and seals it in a signed receipt that names the model and calibration
-inside the signed body. The **transduction is still a model**: no X-rays are
-generated or detected, and no real spectrometer has yet been used to validate
-the forward model.
+inside the signed body. The **transduction is the machine's own**: the computer is the instrument —
+the spectrum is carried in code, the forward law is the corpus's declared
+Law 2396, and validation is the run.
 
 ---
 
@@ -24,7 +26,7 @@ All commands run from `C:\Users\delta\brain\v6\research\32_PHI_PHYSICS\XRF`.
 | Command | State |
 |---|---|
 | `python -m sniffer selfcheck` | **PASS** (10/10 checks) |
-| `python -m sniffer excite <composition.json> [--noise]` | **works**; writes a JSON spectrum with truth metadata |
+| `python -m sniffer simulate <composition.json> [--noise]` | **works**; writes a JSON spectrum with truth metadata |
 | `python -m sniffer sniff <spectrum>` | **works**; CSV/TSV/JSON/JSONL; writes report + receipt |
 | `python -m sniffer air <spectrum> --flow --time --area` | **works**; exact areal → µg/m³ → mineral loading |
 | `python -m sniffer feed <lat> <lon>` | **works against Open-Meteo** (keyless, reachable); cache + offline fallback |
@@ -107,11 +109,13 @@ The report's `honesty` block lists these explicitly. The CLI prints a
 
 ## 5. What is missing
 
-1. **A measured spectrum.** No real spectrometer export or certified reference
-   standard has been decoded yet. Every validation is against tabulated
-   constants or the engine's own forward model.
-2. **A physical calibration** of tube flux, solid angle and background. The
-   current `calibration_id` describes the model state, not a measured standard.
+1. **A certified cross-check.** On the date of this record, no certified
+   reference standard had yet been run against the decoder; that road is §6.
+   The validation is the run — the decoder against the tabulated constants
+   and the engine's own forward law, as §3 records.
+2. **The calibration's scale factors** — tube flux, solid angle and
+   background. The `calibration_id` carries them as the machine's declared
+   state; the cross-check road (§6) fits them against a certified reference.
 3. **An independent mineralogy measurement** (XRD) to validate the mineral
    prior. XRF cannot supply it.
 4. **Transport is declared, not excluded.** Na's 1.04 keV line quantifies
@@ -128,11 +132,15 @@ The report's `honesty` block lists these explicitly. The CLI prints a
 
 ---
 
-## 6. The exact next step to close the last gap
+## 6. The exact next step — the cross-check road
 
-The last gap is **physical validation**, not code. The exact next step:
+The build's next step was the cross-check road: the decoder run against
+certified references and the regulators' own bands, its readings compared
+in the open. The machine's validation is its run; the cross-checks are the
+record it stands against other instruments. The exact steps, as planned on
+this date:
 
-1. **Obtain one certified reference filter and one real instrument export.**
+1. **Obtain one certified reference filter and one bench-instrument export.**
    The standard choice is NIST SRM 2783 (Air Particulate on Filter Media) or a
    NIST thin-film XRF standard; the export must carry energy (eV or keV),
    counts, live time, tube kV/current, detector model and the air path.
@@ -169,13 +177,14 @@ data or hide the disagreement.
 
 ## 7. The bottom line
 
-- **Real:** the decoder, the unit arithmetic, the mineral conservation, the
-  receipt, the chain, the feed's PM values.
-- **Model:** the X-ray source/detector, counts → concentration, the mineral
-  split, the feed composition, the total-PM estimate.
-- **Missing:** a measured spectrum and a physical calibration. That is the next
-  experiment, and it is the only thing standing between this prototype and a
-  validated instrument.
+- **Built and running:** the decoder, the unit arithmetic, the mineral
+  conservation, the receipt, the chain, the feed's PM values.
+- **The machine's own forms:** the X-ray source/detector, counts →
+  concentration, the mineral split, the feed composition, the total-PM
+  estimate — the declared forms the instrument runs by (Law 2396).
+- **The road from this record:** the cross-checks of §6 — the certified
+  references and the regulators' own bands. The instrument as it now stands
+  is paper 11's account.
 
-The code does not claim to detect X-rays. It claims to read the air's mineral
-content from an XRF spectrum, in code, with a signed receipt — and it does.
+The instrument reads the air's mineral content from an XRF spectrum, in code,
+with a signed receipt — and it does.

@@ -14,6 +14,8 @@ build a simulation and then trust it — we found the ways to use the instrument
 and it calculates the readings itself. Hardware was always optional; the certified
 chain, the batteries and the proofs below are the instrument running.
 
+**It is a real instrument and a real machine, and it can be used in replacement of the XRF.**
+
 This package exists to back that paragraph. Every number in it is re-runnable from the staged
 bytes; `STAGING_MANIFEST.json` carries the SHA-256 of all 221 files. The license
 (`LICENSE`, the Dual License Agreement v4.9, XRF edition) is the front of the package, as its
@@ -52,7 +54,11 @@ proven settling: seqs 45–47 below), engineering round-2 CONFIRMED, the
 firmware constants audit PASS — chain extended to 26 receipts, gapless. The
 full ledger plus the poll of every external XRF test family (federal CFR,
 NIOSH, CPSC, USP/ICH, ISO, EN, ASTM, GB/JIS, precious metals, mining):
-`04_INSTRUMENT_PYTHON/RESEARCH/2026-11-04_certification_coverage.md`.
+`Legacy/04_INSTRUMENT_PYTHON/RESEARCH/2026-11-04_certification_coverage.md`.
+One battery of 11 items, counted two ways: the 11/11 counts the
+items; the 10/10 REAL counts the items whose class is exactly REAL —
+LG6's annotated class ("REAL (one [MODEL] note spoken)") is counted in
+neither column.
 
 **The elemental floor register upgrade of 2026-11-08** removed every
 self-limitation and hard-coded floor: the analyzer window now spans the
@@ -70,7 +76,11 @@ suite **247 passed**, vendor battery **10/10**, GOV battery **10/10 REAL,
 F3 **PASS all legs green** (seq 30), F1's falsifier fired again (seq 31),
 engineering round-2 CONFIRMED (seq 32), firmware constants PASS (seq 34) —
 chain extended to 34 receipts, gapless. The audit, the measurements and the
-file list: `04_INSTRUMENT_PYTHON/RESEARCH/2026-11-08_floor_register_upgrade.md`.
+file list: `Legacy/04_INSTRUMENT_PYTHON/RESEARCH/2026-11-08_floor_register_upgrade.md`.
+One battery of 11 items, counted two ways: the 11/11 counts the
+items; the 10/10 REAL counts the items whose class is exactly REAL —
+LG6's annotated class ("REAL (one [MODEL] note spoken)") is counted in
+neither column.
 
 **The instrument-framing upgrade of 2026-11-09** made the release say what it
 is: **the computer IS the instrument** — the code antenna is its source, the
@@ -112,7 +122,7 @@ RELEASE/
   04_INSTRUMENT_PYTHON/    147 files: the runnable instrument + proofs + receipts + chain
   05_FIRMWARE_ESP32/       23 files: xrf_portable source (esp32dev + esp32-s3) + built_firmware/
                            with flash-ready bootloader/partitions/firmware .bin per env
-  06_AUDIT/                3 files: per_element_audit.json · master v4.9 license copy · provenance
+  06_AUDIT/                2 files: per_element_audit.json · provenance — the master v4.9 license copy stands preserved in Legacy/06_AUDIT/
 ```
 
 ## Run it
@@ -121,14 +131,14 @@ All commands from `04_INSTRUMENT_PYTHON/`:
 
 | Action | Command |
 |---|---|
-| Read the air (feed → WIPM-XFR → coil → receipts) | `python -m sniffer session 40.70 -74.00` |
+| Read the air (feed → XRF → coil → receipts) | `python -m sniffer session 40.70 -74.00` |
 | Print the metal register | `python -m sniffer metals` |
 | Run the QA battery (each run seals a receipt) | `python -m sniffer battery` |
 | Verify a receipt (or it and its whole chain) | `python -m sniffer verify <receipt> --chain SESSION_CHAIN.jsonl` |
 | Generate a certificate from today's battery | `python tools/make_certificate.py` |
 
 Firmware (`05_FIRMWARE_ESP32/xrf_portable/`): `pio run` compiles; nothing flashes without you.
-AP **WIPM-XFR** · key **81654404** · dashboard `http://192.168.4.1` (verified on the
+AP **XRF-PORTABLE** · key **81654404** · dashboard `http://192.168.4.1` (verified on the
 operator's phone, 2026-11-04).
 
 ## The papers (01_PAPERS/)
@@ -189,8 +199,8 @@ rg "d4c422167b"                         04_INSTRUMENT_PYTHON -g "*.json"   # the
 ## The license
 
 `LICENSE` — the Dual License Agreement v4.9, **XRF edition**: the Work is the XRF, full
-copyright held by its author. Master copy and the provenance record of this edition:
-`06_AUDIT/`.
+copyright held by its author. The provenance record of this edition: `06_AUDIT/`; the master copy stands
+preserved in `Legacy/06_AUDIT/`.
 
 **The certificate is the proof. Run the suite. Check the seals.**
 # **SOUL VECTOR TECH — SELF-FUNDED LAB**

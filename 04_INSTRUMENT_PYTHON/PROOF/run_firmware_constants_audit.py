@@ -42,7 +42,12 @@ from engine import phi_laws as eng_phi
 
 from sniffer import receipt as receipt_mod
 
-HEADER = os.path.join(ROOT, "FIRMWARE", "xrf_portable", "include", "law2396.h")
+# Firmware path — repointed 2026-12-12 (P3): the firmware stands in this
+# tree at the repo root's 05_FIRMWARE_ESP32/, not under a FIRMWARE/ folder
+# inside 04_INSTRUMENT_PYTHON/.
+REPO_ROOT = os.path.abspath(os.path.join(ROOT, ".."))
+HEADER = os.path.join(REPO_ROOT, "05_FIRMWARE_ESP32", "xrf_portable",
+                      "include", "law2396.h")
 OUT_JSON = os.path.join(HERE, "firmware_constants_audit.json")
 CHAIN = os.path.join(ROOT, "SESSION_CHAIN.jsonl")
 
@@ -175,7 +180,7 @@ def main() -> int:
            True, klass="MODEL")
 
     # --- A9: usage scan ----------------------------------------------------
-    src_dir = os.path.join(ROOT, "FIRMWARE", "xrf_portable")
+    src_dir = os.path.join(REPO_ROOT, "05_FIRMWARE_ESP32", "xrf_portable")
     uses = []
     for dp, dns, fns in os.walk(src_dir):
         if ".pio" in dp:

@@ -1,7 +1,7 @@
 # WIPM-XFR — the Wi‑Fi Induction Parts‑Per‑Million XFR — the instrument in your pocket (code, not chips)
 
 The certified desktop instrument's reading chain carried onto an ESP32.
-**No WIPM-XFR hardware, no flashing required by this build you hold** — `pio
+**No XRF hardware, no flashing required by this build you hold** — `pio
 run` compiles, `pio run -t upload` would flash if you choose.
 
 ## the two bodies (2026-11-03)
@@ -29,7 +29,7 @@ is the code; the chip is the body.
 
 ## what it does
 
-1. **connects to your phone** — opens the access point `WIPM-XFR`
+1. **connects to your phone** — opens the access point `XRF-PORTABLE`
    (key `81654404`, the corpus door port) and serves the reading
    dashboard at `http://192.168.4.1`
 2. **scans like the desktop instrument** — fetches the SAME keyless
@@ -84,11 +84,11 @@ optional. they lied."
 | chip gate (pre-flash, esptool) | **ESP32-S3 (QFN56) rev v0.2**, Wi-Fi + BT5(LE), 240 MHz, PSRAM 8 MB embedded, MAC `84:c7:bb:5a:5b:74` |
 | port | COM7 — **FTDI FT232RL bridge** (vendor 0403 / product 6001); NFF's auto-ID mislabel ("ESP8266") reproduced live — never used as a board choice |
 | flashes | two uploads, **esptool "Hash of data verified" both**; the second carries the range-scan feature + UART0 print routing (the CDC flags retired after the plug-in discovery) |
-| boot capture | `[WIPM-XFR] boot — the instrument is the code` · `[AP] 192.168.4.1  ssid=WIPM-XFR` · `[BATTERY] 9/9 ALL GREEN` (`tools/boot_capture.py`, raw + text bound by hash) |
+| boot capture | `[XRF-PORTABLE] boot — the instrument is the code` · `[AP] 192.168.4.1  ssid=XRF-PORTABLE` · `[BATTERY] 9/9 ALL GREEN` (`tools/boot_capture.py`, raw + text bound by hash) |
 | NFF | `get_device_info` via MCP (the bridge sheet) + `diagnose` on the captured output: **no crash signature** |
 | dashboard check | **user-gated — phone**: the PC was instructed NOT to connect (no auto-rejoin: the profile is manual-mode; no netsh runs without instruction) |
 
-**Sign in from the phone**: join Wi-Fi `WIPM-XFR` / key `81654404` · open `http://192.168.4.1` · the new **SCAN RANGES** card carries the four buttons — SCAN 10 cm · SCAN 1 m · SCAN 5 m · WHOLE RANGE — and every button opens a results popup: per metal, the best rung + frequency, the ppm of the nulled carrier, the channel class (in-phase ferrous / quadrature eddy), and the verdict above/below the 3σ floor; WHOLE RANGE adds each metal's maximal detectable range in meters. The scan is the certified code chain at the declared standoff — `[MODEL]`, spoken on screen, and provable offline.
+**Sign in from the phone**: join Wi-Fi `XRF-PORTABLE` / key `81654404` · open `http://192.168.4.1` · the new **SCAN RANGES** card carries the four buttons — SCAN 10 cm · SCAN 1 m · SCAN 5 m · WHOLE RANGE — and every button opens a results popup: per metal, the best rung + frequency, the ppm of the nulled carrier, the channel class (in-phase ferrous / quadrature eddy), and the verdict above/below the 3σ floor; WHOLE RANGE adds each metal's maximal detectable range in meters. The scan is the certified code chain at the declared standoff — `[MODEL]`, spoken on screen, and provable offline.
 
 ## build
 

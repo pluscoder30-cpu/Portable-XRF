@@ -18,7 +18,7 @@ conventional control:
 
   1. COHERENCE   the mesh recursion's ground is phi^-1, above C_crit, never zero
   2. ENCASEMENT  every real broadcast encases in the trust root — the corpus's
-                 own encase() (816D carrier, coherence gate, kappa=0 classical)
+                 own encase() (816D carrier, emergence threshold, kappa=0 classical)
                  plus a live rerun of the corpus's own 50-test suite
   3. ZERO-FREE   the wave falls phi^22 rungs and never reaches zero
   4. RESONANCE   every real body in the air resonates above the emergence gate
@@ -48,14 +48,19 @@ PHI_INV = 1.0 / PHI
 C_CRIT = 0.563263
 GROUND = PHI_INV
 
-BASE = r"C:\Users\delta\brain\v6\research\32_PHI_PHYSICS\phi-field-native-transformer"
+# Corpus paths — repointed 2026-12-12 (P3, repoint-and-vendor): the corpus
+# modules this runner uses are vendored into this tree under PROOF/corpus/,
+# mirroring the corpus's own layout. The operator-machine root they stood
+# under (C:\Users\delta\brain\v6\research\32_PHI_PHYSICS) is retired.
+CORPUS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "corpus")
+BASE = os.path.join(CORPUS, "phi-field-native-transformer")
 FC = os.path.join(BASE, "field_computer")
-PHYS = r"C:\Users\delta\brain\v6\research\32_PHI_PHYSICS"
+PHYS = CORPUS
 SIM = os.path.join(PHYS, "sim")
 FIELD_SIMS = os.path.join(PHYS, "field-internet-physics", "simulations")
 CAP = os.path.join(FC, "server", "field_wifi_sniffer", "captures", "air_60s.txt")
 
-for _p in (BASE, FC, SIM, FIELD_SIMS):
+for _p in (CORPUS, BASE, FC, SIM, FIELD_SIMS):
     if _p and _p not in sys.path:
         sys.path.insert(0, _p)
 
@@ -145,7 +150,7 @@ def test_coherence():
 # ══════════════════════════════════════════════════════════════════════
 def test_encasement():
     """CLAIM (Law 189 + the corpus's own chain): every signal broadcast on
-    the 1900-band encases in the trust root — 816D carrier, coherence gate,
+    the 1900-band encases in the trust root — 816D carrier, emergence threshold,
     payload preserved, and at kappa=0 the classical payload (Law 173).
 
     This uses the corpus's own encase() from protocol_mapping.py — the same

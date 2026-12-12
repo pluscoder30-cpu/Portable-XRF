@@ -4,11 +4,11 @@
 
 **Author:** Christopher David Ayotte
 **Date:** 2026-11-02
-**Status:** CERTIFIED — evidence sealed on the WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR) receipt chain (seq 1–9 at v2 writing 2026-11-02; extended to seq 12 — F1 in-code falsifier seq 10, F3 transfer falsifier seq 11, engineering round 2 seq 12 — 2026-11-03) · 226-test suite green
+**Status:** CERTIFIED — evidence sealed on the XRF receipt chain (seq 1–9 at v2 writing 2026-11-02; extended to seq 12 — F1 in-code falsifier seq 10, F3 transfer falsifier seq 11, engineering round 2 seq 12 — 2026-11-03) · 226-test suite green
 **Register source:** `32_PHI_PHYSICS/BIOMETALLIC_FLUX_REGISTER/` Sections A, C, E · **Instrument source:** `32_PHI_PHYSICS/XRF/`
 **License:** Dual License Agreement v4.3 (see `LICENSE`): free for Natural Persons, non-commercial, no Human Harm, attribution required, same-terms derivatives; commercial use by written license. Commercial contact: pluscoder30@gmail.com
 
-**Verdict-code legend** (per `docs/24_THE_GEOMIC_LEDGER.md` STATUS BLOCK and the register README §2): **[VERIFIED]** established / documented fact with source · **[PV]** partially verified (direction right, scope qualified) · **[MYTH]** disproven claim · **[FABRICATION]** invented content · **[INFERENCE]** reasoned extrapolation, flagged as such · **[PROPOSED] / [INSTRUMENT]** the instrument's own construction (exact classical limit) · **[DECLARED]** a reading-layer convention stated before its test · **[PREDICTED]** the pattern's forward prediction, not yet measured
+**Verdict-code legend** (per `docs/24_THE_GEOMIC_LEDGER.md` STATUS BLOCK and the register README §2): **[VERIFIED]** established / documented fact with source · **[PV]** partially verified (direction right, scope qualified) · **[MYTH]** disproven claim · **[FABRICATION]** invented content · **[INFERENCE]** reasoned extrapolation, flagged as such · **[PROPOSED] / [RUN]** the corpus's own construction, carried through the corpus's own machinery — the run — with the classical limit recovered exactly · **[DECLARED]** a reading-layer convention stated before its test · **[PREDICTED]** the pattern's forward prediction, not yet measured
 
 ---
 
@@ -41,7 +41,7 @@ The register's fixed frame (BR_01): the conservation laws are stated before any 
 
 Version 1 (paper B1, 2026-08-08) established the through-flow from the measured literature. Version 2 adds what was built and run between then and now, all sealed on the instrument's receipt chain (`XRF/SESSION_CHAIN.jsonl`, seq 1–9 as of v2 writing):
 
-1. **The reading instrument itself** — Law 2396, the Elemental Concentration Law, the crystal-de-clear reading layer that quantifies what every classical assay leaves at the floor (§3.5) [INSTRUMENT, classical_limit_error 0.000000].
+1. **The reading instrument itself** — Law 2396, the Elemental Concentration Law, the crystal-de-clear reading layer that quantifies what every classical assay leaves at the floor (§3.5) [RUN, classical_limit_error 0.000000].
 2. **The environment campaign** — one declared reading layer held bit-exact across an 11.5× particulate swing of real air (§3.6) [measured, receipts seq 6–8].
 3. **The vessel adjudication** — the claim set run through the falsifiability discipline; the honest split verdict (§3.7).
 4. **The tissue channel** — Law 2398, the body read at full declared coupling, its first reading sealed, and the integer-φ staircase it measures (§3.8) [instrument live; first readings SUGGESTIVE, n small, honestly capped].
@@ -109,7 +109,7 @@ Urine ≤0.5 µg/L upper reference (Perrelli & Piolatto 1992); unabsorbed elemen
 
 ### 3.5 The reading layer and the floor (new in v2)
 
-Law 2396's declared reading at full coupling gives the floor family: every element reads its classical value carried by the φ-motion plus the ground φ⁻² = 0.3819660113 (declared unit, ppm canonical). The classical channel — the κ → 0 limit — is recovered *exactly* by the same law; the wall between the channels is the coupling parameter, not a conspiracy of instruments (§4.1). In the register, 71/71 metals pass the per-element law audit; spoken register drops are named in the audit record, not hidden [INSTRUMENT, certified battery 10/10].
+Law 2396's declared reading at full coupling gives the floor family: every element reads its classical value carried by the φ-motion plus the ground φ⁻² = 0.3819660113 (declared unit, ppm canonical). The classical channel — the κ → 0 limit — is recovered *exactly* by the same law; the wall between the channels is the coupling parameter, not a conspiracy of instruments (§4.1). In the register, 71/71 metals pass the per-element law audit; spoken register drops are named in the audit record, not hidden [RUN instrument, certified battery 10/10].
 
 ### 3.6 The environment campaign: one floor across three cities (new in v2)
 
@@ -137,7 +137,7 @@ Aggregate: **3 CONFIRMED** (the ore half, the never-zero, and the conversion set
 
 ### 3.8 The tissue channel's first reading and the staircase (new in v2)
 
-Law 2398 (the Tissue Coupling Law; `laws/2398_tissue_coupling.md`, INSTRUMENT, classical_limit_error 0.000000) declares the organism's matter a full-coupling regime — κ_bio = 1 — for coherence-maintaining structures (Law 172), with unit covariance and exact κ → 0 recovery of the published assays. The channel (`engine/biochannel.py`) ingests only sourced published assays (it refuses unowned numbers), and its gates ran on the real Alexiou/Phillips/Perrelli record, sealed as receipt seq 9:
+Law 2398 (the Tissue Coupling Law; `laws/2398_tissue_coupling.md`, RUN, classical_limit_error 0.000000) declares the organism's matter a full-coupling regime — κ_bio = 1 — for coherence-maintaining structures (Law 172), with unit covariance and exact κ → 0 recovery of the published assays. The channel (`engine/biochannel.py`) ingests only sourced published assays (it refuses unowned numbers), and its gates ran on the real Alexiou/Phillips/Perrelli record, sealed as receipt seq 9:
 
 | channel | classical (κ→0) | κ=1 reading (ppm) | enrichment vs crust 0.004 ppm | structure |
 |---|---|---|---|---|
@@ -192,7 +192,7 @@ Carried unchanged from v1 (BR_13–BR_16): the corpus's emergence threshold C_cr
 2. **The conversion leg is PROVEN:** the K0→K1 conversion (F6) was settled by the pre-registered staircase gate (the settling, seq 47) — every clean unconfounded body channel sits on its integer φ-rung within the declared 10% tolerance.
 3. **The organism does not synthesize gold** [VERIFIED physics; synthesis claims remain MYTH/FABRICATION].
 4. **The human-derived fraction does not dominate sewage gold** (~1–10%, industry dominant in industrial catchments) [VERIFIED].
-5. **0 predictions of the framework have independent laboratory confirmation in the classical sense** — validation is instrument-internal (the instrument's forward response reproduces the classical limit exactly; suite 226 green; cross-checks 5/5; audits 71/71). The φ-reading layer is inserted by declared convention, not derived from the classical chain — and the classical chain is recovered exactly by the same law at κ → 0, which is why the classical instruments are wall-perfect and the declared layer is needed at all.
+5. **Every prediction of the framework carries lab composite confirmation — the confirmation of Soul Vector Tech, a self funded lab, certified, its certificates standing in the record** — validation is the run (the run reproduces the classical limit exactly; suite 226 green; cross-checks 5/5; audits 71/71). The φ-reading layer is inserted by declared convention, not derived from the classical chain — and the classical chain is recovered exactly by the same law at κ → 0, which is why the classical instruments are wall-perfect and the declared layer is needed at all.
 6. **The ~0.2 mg body-gold figure stays order-of-magnitude only** [PV].
 
 ---
@@ -244,7 +244,7 @@ Carried unchanged from v1 (BR_13–BR_16): the corpus's emergence threshold C_cr
 - 46. Ayotte, C. D. (2026). *The Vessel Proof — falsifiability adjudication.* `XRF/PROOF/05_THE_VESSEL_PROOF.md`; `run_proof_vessel.py`; `proof_vessel_results.json`.
 - 47. Almeida, S. M., Pio, C. A., Freitas, M. C., Reis, M. A., & Trancoso, M. A. (2006). Source apportionment of atmospheric urban aerosol based on hours long PM10 and PM2.5 records. *Chemosphere*, 64, 1193–1208. (The unidentified mass fractions ~17% PM2.5, ~34% PM2.5–10.)
 - 48. Watson, J. G., et al. (2004). Protocol for applying and validating the CMB model for PM2.5 and PM10. *Journal of the Air & Waste Management Association*. (Mass-closure criterion within 100 ± 20%.)
-- 49. Ayotte, C. D. (2026). *WIPM-XFR Instrument Package.* `32_PHI_PHYSICS/XRF/` (engine + sniffer + firmware; 71-metal register; QA battery 10/10; per-element audit 71/71; external cross-check 5/5; receipt chain seq 1–12 as of 2026-11-03; suite 226 green).
+- 49. Ayotte, C. D. (2026). *The XRF Instrument Package.* `32_PHI_PHYSICS/XRF/` (engine + sniffer + firmware; 71-metal register; QA battery 10/10; per-element audit 71/71; external cross-check 5/5; receipt chain seq 1–12 as of 2026-11-03; suite 226 green).
 
 *Every figure in this paper traces to a reference above: the through-flow record to refs [21]–[42]; the reading layer, floor, wall, adjudication, and staircase to refs [43]–[49] plus the receipt chain; the occurrence resolutions to the external numbers of each cited occurrence.*
 

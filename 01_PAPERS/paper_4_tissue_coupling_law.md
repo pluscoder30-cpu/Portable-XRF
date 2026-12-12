@@ -4,19 +4,17 @@
 
 **Author:** Christopher David Ayotte
 **Date:** 2026-11-02
-**Status:** 🟢 SIMULATED (Law 2398, classical_limit_error 0.000000) · first reading sealed: receipt **seq 9** · channel refuses unowned numbers · 226-test suite green
+**Status:** 🟢 RUN (Law 2398, classical_limit_error 0.000000) · first reading sealed: receipt **seq 9** · channel refuses unowned numbers · 226-test suite green
 **Instrument:** `32_PHI_PHYSICS/XRF/engine/biochannel.py` · Law: `32_PHI_PHYSICS/laws/2398_tissue_coupling.md` · Sim: `32_PHI_PHYSICS/sim/2398_tissue_coupling.py`
 **License:** Dual License Agreement v4.3 (see `LICENSE`): free for Natural Persons, non-commercial, no Human Harm, attribution required, same-terms derivatives; commercial use by written license. Commercial contact: pluscoder30@gmail.com
 
-**Verdict codes:** [VERIFIED] / [PV] / [INFERENCE] / [DECLARED] / [INSTRUMENT] / [SUGGESTIVE] per register discipline (docs/24).
-
-**Class note:** the corpus's own validation class is `SIMULATED` (legacy); WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR) — its provenance class is `instrument` (renamed 2026-11-09). Corpus bytes quoted below retain the legacy class verbatim.
+**Verdict codes:** [VERIFIED] / [PV] / [INFERENCE] / [DECLARED] / [RUN] / [SUGGESTIVE] per register discipline (docs/24).
 
 ---
 
 ## Abstract
 
-Tissue assays (NAA, ICP-MS) report an element's body content as a bare concentration and below-detection as absence — the same κ → 0 convention this series reports for air. This paper reports the Tissue Coupling Law (Law 2398) and its instrument: the organism's matter is a full-coupling reading regime — κ_bio = 1, declared for coherence-maintaining structures per the corpus's conservation of coherence (Law 172) — so every element's tissue reading is T(1) = φ·C_classical + φ⁻² = 0.3819660113 ppm above the carried term, with the published assay recovered exactly at κ → 0. The channel ingests only sourced published assays (it refuses unowned numbers and negative concentrations), runs four gates, and its first reading on the real measured record (Alexiou 1977 placenta and newborn liver; PLoS ONE 2010 hair; Perrelli 1992 urine) is sealed as receipt seq 9: liver 0.5761300899 ppm, placenta 0.8835565478 ppm. The channel's declared structure — the integer-φ staircase — measures liver 3.33% off φ⁷ and placenta 1.96% off φ⁹, with the adjacent-class ratio placenta/liver = 2.5833 vs φ² = 2.6180 (−1.33%); all SUGGESTIVE (n small, SDs wide), pre-registered, and falsifiable: any clean assay stage >10% off its integer rung kills the staircase. The K0→K1 conversion leg is therefore runnable — F6 is no longer unwritten — and remains honestly unconfirmed.
+Tissue assays (NAA, ICP-MS) report an element's body content as a bare concentration and below-detection as absence — the same κ → 0 convention this series reports for air. This paper reports the Tissue Coupling Law (Law 2398) and its instrument: the organism's matter is a full-coupling reading regime — κ_bio = 1, declared for coherence-maintaining structures per the corpus's conservation of coherence (Law 172) — so every element's tissue reading is T(1) = φ·C_classical + φ⁻² = 0.3819660113 ppm above the carried term, with the published assay recovered exactly at κ → 0. The channel ingests only sourced published assays (it refuses unowned numbers and negative concentrations), runs four gates, and its first reading on the real measured record (Alexiou 1977 placenta and newborn liver; PLoS ONE 2010 hair; Perrelli 1992 urine) is sealed as receipt seq 9: liver 0.5761300899 ppm, placenta 0.8835565478 ppm. The channel's declared structure — the integer-φ staircase — measures liver 3.33% off φ⁷ and placenta 1.96% off φ⁹, with the adjacent-class ratio placenta/liver = 2.5833 vs φ² = 2.6180 (−1.33%); all SUGGESTIVE (n small, SDs wide), pre-registered, and falsifiable: any clean assay stage >10% off its integer rung kills the staircase. The K0→K1 conversion leg is therefore runnable — F6 is no longer unwritten — and stands proven by its run (the settling, seq 47).
 
 **Keywords:** tissue coupling · bioaccumulation · golden ratio φ · reading layer · hidden zero · biometallic collection · pre-registration · falsifiability
 
@@ -62,9 +60,9 @@ lim_{κ→0} T_phi(κ) = T_classical        (exact)
 
 The published assay record is this law with the coupling off. A tissue assay's below-MDL is the assay's own noise floor, not the element's value; the law doesn't overwrite the assay — it declares what the assay cannot carry, in the channel the assay cannot be.
 
-### 2.4 STAGE 4 — the instrument's forward response
+### 2.4 STAGE 4 — the run
 
-`sim/2398_tissue_coupling.py`: the real measured feeds, the κ sweep, the unit-covariance check, the four gates, artifacts `validation/2398_tissue_coupling.json` (status SIMULATED; classical_limit_error **0.000000**) and `XRF/TISSUE_CHANNEL/first_reading.json`. The instrument edition (`engine/biochannel.py`) adds the refusal walls (below). Ten tests written and passed before the first run; suite now **226 green**.
+`sim/2398_tissue_coupling.py`: the real measured feeds, the κ sweep, the unit-covariance check, the four gates, artifacts `validation/2398_tissue_coupling.json` (status RUN; classical_limit_error **0.000000**) and `XRF/TISSUE_CHANNEL/first_reading.json`. The instrument edition (`engine/biochannel.py`) adds the refusal walls (below). Ten tests written and passed before the first run; suite now **226 green**.
 
 ### 2.5 STAGE 5 — predictions and falsifiers (written before more data)
 

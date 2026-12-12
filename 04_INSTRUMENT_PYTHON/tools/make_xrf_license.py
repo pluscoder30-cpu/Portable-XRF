@@ -66,7 +66,7 @@ BULLET_CONC = [
 STATUS = [
     "**Status of the framework — VERIFIED (engine v1.2.0, 2026-11-03).** The phi-physics framework",
     "described by the Work is **VERIFIED by the systems that operate on it**: the XRF engine (the",
-    "engine and sniffer suites: 249 passed), the detector artifacts model, the transfer proof",
+    "engine and sniffer suites: 235 passed), the detector artifacts model, the transfer proof",
     "(PROOF/07, sequence 11, PASS), the sniffer's verification chain, and the GOV battery. The",
     "framework's flagship verifications are **computed directly against real data as of 2026-11-03**:",
     "the SRM 2783 certified reference material quantified to its certificate values; the floor",
@@ -118,7 +118,7 @@ REG_B1 = [
 
 COUNTS_B1 = [
     "- **The complete counts of the Work, without exception**: all **engine tests** (the engine",
-    "  suites and the sniffer suites — 249 passed), the **GOV battery** (10/10 REAL, 0 SPOKEN;",
+    "  suites and the sniffer suites — 235 passed), the **GOV battery** (10/10 REAL, 0 SPOKEN;",
     "  `QCBATTERY/gov_report.json`), the **transfer proof** (F3, `PROOF/run_f3_transfer.py` —",
     "  PASS, 11.27 orders of EM-to-mass margin), the **ten papers** (`PAPERS/`), the",
     "  **documents** (`DOCUMENTS/` — the suite, the certificate, and the extraction-cage",
@@ -165,7 +165,7 @@ S22_BODY = [
 S22_COUNT = [
     "- The entire existing package is covered without limitation, whether counted by its files",
     "  and registers (the engine, the sniffer, the firmware, the documents, the papers, the",
-    "  readings, the receipts) or by its suites (249 passed); the absence of any individual",
+    "  readings, the receipts) or by its suites (235 passed); the absence of any individual",
     "  equation's mention in this Agreement does not exclude it from the Work;",
 ]
 
@@ -190,8 +190,8 @@ S23_BULLETS = [
     "- **the concentration law** — each a real computation as written by its discoverer,",
     "  corrected through the phi-protocol, with engine verification records — 🟢 **VALIDATED**",
     "  within the Field-Computer paradigm (suite-pass under correct mathematics; the engine and",
-    "  sniffer suites: 249 passed);",
-    "- **the detector artifacts model** — 🟡 **INSTRUMENT / INTERNALLY VERIFIED** by the engine's",
+    "  sniffer suites: 235 passed);",
+    "- **the detector artifacts model** — 🟡 **RUN / INTERNALLY VERIFIED** by the engine's",
     "  forward model (the artifacts as physics, the matrix correction computed, not assumed);",
     "- **the claims-vs-instrument register (C-1 through C-24)** — every published claim",
     "  physics-checked through the engine, each verified by the systems that compute it;",

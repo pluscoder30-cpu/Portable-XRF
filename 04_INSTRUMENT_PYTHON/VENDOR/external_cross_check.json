@@ -7,11 +7,7 @@
    "version": "4.3.0",
    "hardware_reliance": "none (tabulated data)"
   },
-  "pymca": {
-   "name": "PyMca5 (silx-kit/pymca, MIT)",
-   "version": "5.9.7",
-   "hardware_reliance": "none (element database + math)"
-  }
+  "pymca": null
  },
  "checks": {
   "X1_edges": {
@@ -4271,9 +4267,9 @@
     {
      "z": 79,
      "line": "Lb1",
-     "ours_ev": 11443.0,
+     "ours_ev": 11443.2,
      "vendor_ev": 11442.5,
-     "rel_err": 4.3696744592527856e-05
+     "rel_err": 6.117544242960258e-05
     },
     {
      "z": 80,
@@ -5103,9 +5099,9 @@
     {
      "z": 26,
      "energy_ev": 39000.0,
-     "ours": 3.8961445809291426,
+     "ours": 3.896144580929142,
      "vendor": 3.896144424145694,
-     "rel_err": 4.024066650982544e-08
+     "rel_err": 4.024066639584373e-08
     },
     {
      "z": 29,
@@ -5194,294 +5190,8 @@
    ]
   },
   "X5_pymca_bindings": {
-   "ok": true,
-   "n_compared": 273,
-   "max_rel_err": 0.0021782841823057447,
-   "tol": 0.01,
-   "strength": "same-source regression guard",
-   "status": "RAN",
-   "rows": [
-    {
-     "z": 11,
-     "shell": "K",
-     "ours_ev": 1070.8,
-     "vendor_ev": 1072.1000000000001,
-     "rel_err": 0.0012125734539690158
-    },
-    {
-     "z": 12,
-     "shell": "K",
-     "ours_ev": 1303.0,
-     "vendor_ev": 1305.0,
-     "rel_err": 0.0015325670498084292
-    },
-    {
-     "z": 13,
-     "shell": "K",
-     "ours_ev": 1559.0,
-     "vendor_ev": 1559.6000000000001,
-     "rel_err": 0.0003847140292383537
-    },
-    {
-     "z": 14,
-     "shell": "K",
-     "ours_ev": 1839.0,
-     "vendor_ev": 1838.9,
-     "rel_err": 5.438033607042745e-05
-    },
-    {
-     "z": 15,
-     "shell": "K",
-     "ours_ev": 2145.5,
-     "vendor_ev": 2145.5,
-     "rel_err": 0.0
-    },
-    {
-     "z": 16,
-     "shell": "K",
-     "ours_ev": 2472.0,
-     "vendor_ev": 2472.0,
-     "rel_err": 0.0
-    },
-    {
-     "z": 17,
-     "shell": "K",
-     "ours_ev": 2822.0,
-     "vendor_ev": 2822.4,
-     "rel_err": 0.00014172335600910253
-    },
-    {
-     "z": 18,
-     "shell": "K",
-     "ours_ev": 3205.9,
-     "vendor_ev": 3206.0,
-     "rel_err": 3.119151590764474e-05
-    },
-    {
-     "z": 19,
-     "shell": "K",
-     "ours_ev": 3608.4,
-     "vendor_ev": 3607.4,
-     "rel_err": 0.00027720796141265176
-    },
-    {
-     "z": 20,
-     "shell": "K",
-     "ours_ev": 4038.5,
-     "vendor_ev": 4038.1,
-     "rel_err": 9.905648696171243e-05
-    },
-    {
-     "z": 21,
-     "shell": "K",
-     "ours_ev": 4492.0,
-     "vendor_ev": 4492.8,
-     "rel_err": 0.00017806267806271854
-    },
-    {
-     "z": 22,
-     "shell": "K",
-     "ours_ev": 4966.0,
-     "vendor_ev": 4966.400000000001,
-     "rel_err": 8.054123711351193e-05
-    },
-    {
-     "z": 23,
-     "shell": "K",
-     "ours_ev": 5465.0,
-     "vendor_ev": 5465.099999999999,
-     "rel_err": 1.8297926844788626e-05
-    },
-    {
-     "z": 24,
-     "shell": "K",
-     "ours_ev": 5989.0,
-     "vendor_ev": 5989.200000000001,
-     "rel_err": 3.3393441528205365e-05
-    },
-    {
-     "z": 25,
-     "shell": "K",
-     "ours_ev": 6539.0,
-     "vendor_ev": 6539.0,
-     "rel_err": 0.0
-    },
-    {
-     "z": 26,
-     "shell": "K",
-     "ours_ev": 7112.0,
-     "vendor_ev": 7112.0,
-     "rel_err": 0.0
-    },
-    {
-     "z": 27,
-     "shell": "K",
-     "ours_ev": 7709.0,
-     "vendor_ev": 7708.9,
-     "rel_err": 1.297201935430007e-05
-    },
-    {
-     "z": 28,
-     "shell": "K",
-     "ours_ev": 8333.0,
-     "vendor_ev": 8332.800000000001,
-     "rel_err": 2.4001536098179313e-05
-    },
-    {
-     "z": 28,
-     "shell": "L1",
-     "ours_ev": 1008.6,
-     "vendor_ev": 1008.1,
-     "rel_err": 0.0004959825414145422
-    },
-    {
-     "z": 29,
-     "shell": "K",
-     "ours_ev": 8979.0,
-     "vendor_ev": 8978.9,
-     "rel_err": 1.1137221708713072e-05
-    },
-    {
-     "z": 29,
-     "shell": "L1",
-     "ours_ev": 1096.7,
-     "vendor_ev": 1096.1000000000001,
-     "rel_err": 0.0005473953106467557
-    },
-    {
-     "z": 30,
-     "shell": "K",
-     "ours_ev": 9659.0,
-     "vendor_ev": 9658.6,
-     "rel_err": 4.141386950485952e-05
-    },
-    {
-     "z": 30,
-     "shell": "L1",
-     "ours_ev": 1196.2,
-     "vendor_ev": 1193.6,
-     "rel_err": 0.0021782841823057447
-    },
-    {
-     "z": 30,
-     "shell": "L2",
-     "ours_ev": 1044.9,
-     "vendor_ev": 1042.8,
-     "rel_err": 0.002013808975834423
-    },
-    {
-     "z": 30,
-     "shell": "L3",
-     "ours_ev": 1021.8,
-     "vendor_ev": 1019.7,
-     "rel_err": 0.0020594292438951742
-    },
-    {
-     "z": 31,
-     "shell": "K",
-     "ours_ev": 10367.0,
-     "vendor_ev": 10367.1,
-     "rel_err": 9.645899046055676e-06
-    },
-    {
-     "z": 31,
-     "shell": "L1",
-     "ours_ev": 1299.0,
-     "vendor_ev": 1297.7,
-     "rel_err": 0.0010017723664945322
-    },
-    {
-     "z": 31,
-     "shell": "L2",
-     "ours_ev": 1143.2,
-     "vendor_ev": 1142.3000000000002,
-     "rel_err": 0.0007878840934954595
-    },
-    {
-     "z": 31,
-     "shell": "L3",
-     "ours_ev": 1116.4,
-     "vendor_ev": 1115.3999999999999,
-     "rel_err": 0.0008965393580780236
-    },
-    {
-     "z": 32,
-     "shell": "K",
-     "ours_ev": 11103.0,
-     "vendor_ev": 11103.1,
-     "rel_err": 9.006493681977448e-06
-    },
-    {
-     "z": 32,
-     "shell": "L1",
-     "ours_ev": 1414.6,
-     "vendor_ev": 1414.3,
-     "rel_err": 0.0002121190695043163
-    },
-    {
-     "z": 32,
-     "shell": "L2",
-     "ours_ev": 1248.1,
-     "vendor_ev": 1247.8,
-     "rel_err": 0.0002404231447346967
-    },
-    {
-     "z": 32,
-     "shell": "L3",
-     "ours_ev": 1217.0,
-     "vendor_ev": 1216.6999999999998,
-     "rel_err": 0.0002465685871621451
-    },
-    {
-     "z": 33,
-     "shell": "K",
-     "ours_ev": 11867.0,
-     "vendor_ev": 11866.699999999999,
-     "rel_err": 2.5280827862935057e-05
-    },
-    {
-     "z": 33,
-     "shell": "L1",
-     "ours_ev": 1527.0,
-     "vendor_ev": 1526.5,
-     "rel_err": 0.00032754667540124465
-    },
-    {
-     "z": 33,
-     "shell": "L2",
-     "ours_ev": 1359.1,
-     "vendor_ev": 1358.6000000000001,
-     "rel_err": 0.0003680259090238279
-    },
-    {
-     "z": 33,
-     "shell": "L3",
-     "ours_ev": 1323.6,
-     "vendor_ev": 1323.1,
-     "rel_err": 0.0003779003854583932
-    },
-    {
-     "z": 34,
-     "shell": "K",
-     "ours_ev": 12658.0,
-     "vendor_ev": 12657.8,
-     "rel_err": 1.5800534058108644e-05
-    },
-    {
-     "z": 34,
-     "shell": "L1",
-     "ours_ev": 1652.0,
-     "vendor_ev": 1653.8999999999999,
-     "rel_err": 0.001148799806517845
-    },
-    {
-     "z": 34,
-     "shell": "L2",
-     "ours_ev": 1474.3,
-     "vendor_ev": 1476.2,
-     "rel_err": 0.0012870884703970267
-    }
-   ]
+   "ok": null,
+   "status": "ABSENT (PyMca5 not installed; spoken, not failed)"
   }
  },
  "honesty": {
@@ -5491,7 +5201,7 @@
   "ABSENT": "a package not installed is SPOKEN, never faked, and the battery runs on what exists",
   "HARDWARE": "none \u2014 both pulled packages are data + math only"
  },
- "n_ran": 5,
+ "n_ran": 4,
  "n_failed": 0,
  "failed": [],
  "ok": true

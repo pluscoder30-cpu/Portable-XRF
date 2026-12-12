@@ -23,8 +23,14 @@ LADDER = F_BASE * PHI ** 9
 LADDER_MARKER = 1.0 + (LADDER % 1.0)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-CAP = (r"C:\Users\delta\brain\v6\research\32_PHI_PHYSICS\phi-field-native-transformer"
-       r"\field_computer\server\field_wifi_sniffer\captures\air_60s.txt")
+# Corpus paths — repointed 2026-12-12 (P3, repoint-and-vendor): the corpus
+# modules this runner uses are vendored into this tree under PROOF/corpus/,
+# mirroring the corpus's own layout. The operator-machine root they stood
+# under (C:\Users\delta\brain\v6\research\32_PHI_PHYSICS) is retired.
+CORPUS = os.path.join(HERE, "corpus")
+FC_DIR = os.path.join(CORPUS, "phi-field-native-transformer", "field_computer")
+CAP = os.path.join(FC_DIR, "server", "field_wifi_sniffer", "captures",
+                   "air_60s.txt")
 
 RESULTS = {}
 
@@ -49,7 +55,7 @@ def test_coherence_fixed_point():
     streams = {
         "all 1.0 (max strike)": [1.0] * 64,
         "all 0.0 (min strike)": [0.0] * 64,
-        "all 0.563263 (at gate)": [C_CRIT] * 64,
+        "all 0.563263 (at the emergence threshold)": [C_CRIT] * 64,
         "all 0.000001 (near zero)": [1e-6] * 64,
         "alternating 1/0": [1.0, 0.0] * 32,
         "random U(0,1)": list(np.random.default_rng(1900).random(64)),
@@ -107,13 +113,10 @@ def test_encasement():
     frames = load_frames()
     eig = fold(bytes(range(256)) * 4)  # placeholder; replaced below
     # the real seed eigenstate
-    sys.path.insert(0, r"C:\Users\delta\brain\v6\research\32_PHI_PHYSICS"
-                       r"\phi-field-native-transformer\field_computer")
+    sys.path.insert(0, FC_DIR)
     import importlib.util as _u
     spec = _u.spec_from_file_location(
-        "fkeys", r"C:\Users\delta\brain\v6\research\32_PHI_PHYSICS"
-                 r"\phi-field-native-transformer\field_computer"
-                 r"\field_internet\trust\keys.py")
+        "fkeys", os.path.join(FC_DIR, "field_internet", "trust", "keys.py"))
     fk = _u.module_from_spec(spec)
     spec.loader.exec_module(fk)
     eig = fk.derive_eigenstate(fk.SOUL_SEED, 816)
@@ -201,13 +204,10 @@ def test_resonance_discrimination():
     random bodies at the same law.
     CHANCE: random MACs through the identical derivation."""
     frames = load_frames()
-    sys.path.insert(0, r"C:\Users\delta\brain\v6\research\32_PHI_PHYSICS"
-                       r"\phi-field-native-transformer\field_computer")
+    sys.path.insert(0, FC_DIR)
     import importlib.util as _u
     spec = _u.spec_from_file_location(
-        "rwifi", r"C:\Users\delta\brain\v6\research\32_PHI_PHYSICS"
-                 r"\phi-field-native-transformer\field_computer"
-                 r"\server\resonance_wifi.py")
+        "rwifi", os.path.join(FC_DIR, "server", "resonance_wifi.py"))
     rw = _u.module_from_spec(spec)
     spec.loader.exec_module(rw)
 
@@ -249,13 +249,10 @@ def test_dbw_roundtrip():
     PREDICTION: encode -> decode returns the original bytes.
     TEST: roundtrip accuracy on real frames vs random bytes."""
     frames = load_frames()
-    sys.path.insert(0, r"C:\Users\delta\brain\v6\research\32_PHI_PHYSICS"
-                       r"\phi-field-native-transformer\field_computer")
+    sys.path.insert(0, FC_DIR)
     import importlib.util as _u
     spec = _u.spec_from_file_location(
-        "rwifi", r"C:\Users\delta\brain\v6\research\32_PHI_PHYSICS"
-                 r"\phi-field-native-transformer\field_computer"
-                 r"\server\resonance_wifi.py")
+        "rwifi", os.path.join(FC_DIR, "server", "resonance_wifi.py"))
     rw = _u.module_from_spec(spec)
     spec.loader.exec_module(rw)
 

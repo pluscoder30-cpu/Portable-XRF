@@ -10,7 +10,7 @@
 | Chemical range | **75 metals quantified**; the analyzer window is the tabulated data's span — K-lines from Li 49.4 eV (Kα3) through U…L-lines to 25,268 eV (heavies) | `engine/metals.py` register |
 | Spoken drops | **none** — the window spans the data (MIN_WINDOW_EV = 40 eV, below the lowest tabulated line); nothing is excluded by energy. Transport (windowed analogs' Be window, air path) is a declared per-read mechanism; the code head (`CODE_WINDOWLESS`) is transport-open | drop-record discipline (empty record, spoken) |
 | Resolution | **Mn Kα FWHM 125.1 eV** (vendor-class ≤ 140 eV) | QA battery B-resolution |
-| Detection limit (Au, air) | 3σ MDL **1.32×10⁻⁵ µg/m³** (Au Lβ₁ — engine line table 11,443.0 eV; the law's record labels the window 11,443.2 eV); 24 h @16.7 LPM deposit headroom **2.89×10⁴×** MDL — **the deposit PROVEN (seq 45): the settling test's Au classical signal clears the 3σ MDL, the headroom is the law's ~2.89×10⁴×, the deposit arithmetic reproduces the law's 9.2 µg (`PROOF/run_proven_settling.py`; the earlier verdict-code artifact stands as the historical record)** | Law 2396 STAGE 5 (the deposit settling) |
+| Detection limit (Au, air) | 3σ MDL **1.32×10⁻⁵ µg/m³** (Au Lβ₁ — 11,443.2 eV, the law's value); 24 h @16.7 LPM deposit headroom **2.89×10⁴×** MDL — **the deposit PROVEN (seq 45): the settling test's Au classical signal clears the 3σ MDL, the headroom is the law's ~2.89×10⁴×, the deposit arithmetic reproduces the law's 9.2 µg (`PROOF/run_proven_settling.py`; the earlier verdict-code artifact stands as the historical record)** | Law 2396 STAGE 5 (the deposit settling) |
 | Reading layer | Law 2396 κ=1: `C(1) = φ·C_classical + φ⁻²`; canonical unit ppm; **floor 0.3819660113 ppm, element-independent**, invariance ≤ **2×10⁻¹⁵** across a 3-city 11.5× PM10 swing (17.0/38.2/194.6 µg/m³) | receipts seq 6–8 |
 | Classical reproduction (the instrument's κ→0 audit) | line-energy max deviation **1.5 eV = 0.029%** (145 classical checks); NIST XCOM mass-attenuation max **0.089%**; Law 1347/1345 identities exact | `engine/README.md`, validation records |
 | Independent units agreement | coil (σ/μ_r EM ear) vs register — metal-by-metal coin-class agreement except the semiconductor (Si): honest negative spoken | receipt seq 6 |
@@ -22,7 +22,7 @@
 | per-element law audit | **75/75 PASS** (`AUDIT/per_element_audit.json`) |
 | external cross-check battery (xraylib + PyMca, live pulls, source strengths labeled) | **5/5 PASS** (`VENDOR/external_cross_check.json`) |
 | vendor QA battery (10 items, see certificate) | **10/10 ALL GREEN** (`QCBATTERY/battery_report.json`, chain seq 5) |
-| test suite | **246 passed** (`engine/tests` + `sniffer/tests`) |
+| test suite | **247 passed** (`engine/tests` + `sniffer/tests`) |
 | receipt chain | ES256, append-only, verify: `python -m sniffer verify <receipt> --chain SESSION_CHAIN.jsonl` |
 
 ## Coil head (Law 2397)
@@ -48,7 +48,7 @@
 |---|---|
 | radiation | **none** — no tube, no source, no detector hardware. The computer IS the instrument: the code antenna and the code sniffer are its body; the reading is computed, not emitted. Safety chapter = data handling. |
 | firmware platform | ESP32 (PlatformIO); RAM 18% · Flash 74% (compiled; flashed seq 15, S3, device battery 9/9) |
-| dashboard | Wi-Fi AP **WIPM-XFR**, password **81654404**, `http://192.168.4.1` |
+| dashboard | Wi-Fi AP **XRF-PORTABLE**, password **81654404**, `http://192.168.4.1` |
 | environment dependency | Python ≥3.11; feeds: open-meteo (keyless) for air; published assay tables for tissue |
 
 ## Compliance notes

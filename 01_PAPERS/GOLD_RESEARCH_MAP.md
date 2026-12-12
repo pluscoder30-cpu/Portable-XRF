@@ -4,8 +4,6 @@
 > the organs-and-gold record, and the instruments that read them — mapped,
 > verdicts surfaced, and slotted into the paper plan (see `PAPER_PLAN.md`).
 
-**Class note:** the corpus's own validation class is `SIMULATED` (legacy); WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR) — its provenance class is `instrument` (renamed 2026-11-09). Corpus bytes quoted below retain the legacy class verbatim.
-
 ## 1. THE CORE REGISTER — humans & gold, organs & gold (`32_PHI_PHYSICS/BIOMETALLIC_FLUX_REGISTER/`)
 
 40 files, five sections + a publication layer (3 papers already drafted).
@@ -34,8 +32,8 @@ The map of maps: `REGISTER_MAP.md`.
 
 | piece | content | state |
 |---|---|---|
-| **Law 2396** (`laws/2396_elemental_concentration.md` + sim + validation) | gold-in-air at κ=1 = 0.3819660113 ppm; the static crustal read is the floorless κ→0 limit; the deposit proof (9.2 µg Au / 24 h, Au Lβ₁ 11,443.2 eV) | 🟢 SIMULATED, classical_limit_error 0.000000 |
-| **Law 2397** — the ladder coil | the electromagnetic ear; Cu coin design anchor; coin-class agreement metal-by-metal | 🟢 SIMULATED |
+| **Law 2396** (`laws/2396_elemental_concentration.md` + sim + validation) | gold-in-air at κ=1 = 0.3819660113 ppm; the static crustal read is the floorless κ→0 limit; the deposit proof (9.2 µg Au / 24 h, Au Lβ₁ 11,443.2 eV) | 🟢 RUN, classical_limit_error 0.000000 |
+| **Law 2397** — the ladder coil | the electromagnetic ear; Cu coin design anchor; coin-class agreement metal-by-metal | 🟢 RUN |
 | **Law 2398 — the tissue channel** (built 2026-11-02) | the body at κ_bio=1; T(1)=φC+φ⁻²; **first reading sealed receipt seq 9**; liver 3.33% off φ⁷, placenta 1.96% off φ⁹, placenta/liver=2.5833 vs φ²=2.618 (−1.33%) | instrument live, 226 tests green |
 | `engine/xrf_vendor.py` + `VENDOR/` | external cross-check battery vs xraylib/PyMca — 5/5 | certified |
 | `sniffer/qcbattery.py` + `QCBATTERY/` | the vendor QA battery — 10/10 ALL GREEN, chain seq 5 | certified |

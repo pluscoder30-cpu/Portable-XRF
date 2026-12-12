@@ -391,7 +391,7 @@ def main():
             zero_classical_keys_skipped=zero_keys,
             harness_classical_limit_error_max=max(harness_errs),
             harness_classical_limit_error_nonzero=sum(1 for e in harness_errs if e > 0),
-            harness_status_all_SIMULATED=max(harness_errs) <= 0.01,
+            harness_status_all_RUN=max(harness_errs) <= 0.01,
         ),
         structural_kappa1_inflation=struct,
         reference=dict(
@@ -432,7 +432,7 @@ def main():
     print(f"harness classical_limit_error  (max)  : {max(harness_errs)!r}")
     print(f"harness errors == 0 exactly           : {sum(1 for e in harness_errs if e == 0)}")
     print(f"harness errors > 0                    : {sum(1 for e in harness_errs if e > 0)}")
-    print(f"harness status == SIMULATED (<=0.01)  : {max(harness_errs) <= 0.01}")
+    print(f"harness status == RUN (<=0.01)  : {max(harness_errs) <= 0.01}")
     print()
     print("  WHY: the dominant phi-form is")
     print("      phi(k) = classical*(1 + k*(phi-1)*(1-C)) + k*phi^-1*ground")

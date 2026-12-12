@@ -6,12 +6,12 @@ instrument; no simulation talk; the three-stage metals display; the provenance
 rename to `instrument`). Front of package: the LICENSE (Dual License Agreement
 v4.9, XRF edition — the Work is the XRF, copyrighted by its author).**
 
-This is the release package: the Python WIPM-XFR, its firmware for the
+This is the release package: the Python XRF instrument, its firmware for the
 ESP32, all ten research papers, the extraction-cage case files, the audit, the
 documents, and the real, self-contained proof.
 
 ## WHAT THIS IS
-- **The instrument** is the computer. WIPM-XFR: the code antenna (the
+- **The instrument** is the computer. A code-based XRF: the code antenna (the
   ladder-driven coil, in code) is its source, the code sniffer (the Wi-Fi ear,
   in code) is its detector, and the engine chain reads ambient-air and surface
   elemental mass from public feeds — every reading sealed to a signed,
@@ -53,13 +53,13 @@ Verified status on the staged copy at release time:
 ## HOW TO RUN (all commands from inside `04_INSTRUMENT_PYTHON/`)
 | Action | Command |
 |---|---|
-| Read the air (a full session: feed -> WIPM-XFR -> coil -> receipts) | `python -m sniffer session 40.70 -74.00` |
+| Read the air (a full session: feed -> XRF -> coil -> receipts) | `python -m sniffer session 40.70 -74.00` |
 | Print the metal register | `python -m sniffer metals` |
 | Run the QA battery (each run seals a receipt, 10 items) | `python -m sniffer battery` |
 | Verify any receipt (or one and its whole chain) | `python -m sniffer verify TISSUE_CHANNEL\first_reading.receipt.json --chain SESSION_CHAIN.jsonl` |
 | Generate a certificate from today's battery | `python tools/make_certificate.py` |
 | Run the whole suite (self-check, the full test set) | `python -m pytest engine/tests sniffer/tests -q` |
-| Rebuild the ESP32 firmware (nothing is flashed without you) | `pio run` in `05_FIRMWARE_ESP32/xrf_portable/`; AP **WIPM-XFR**, key **81654404**, dashboard `http://192.168.4.1` |
+| Rebuild the ESP32 firmware (nothing is flashed without you) | `pio run` in `05_FIRMWARE_ESP32/xrf_portable/`; AP **XRF-PORTABLE**, key **81654404**, dashboard `http://192.168.4.1` |
 | Regenerate the on-device metal table from the certified register | `python 05_FIRMWARE_ESP32/xrf_portable/tools/gen_metal_table.py` |
 
 Full detail lives in `02_DOCUMENTS/USER_MANUAL.md`, `02_DOCUMENTS/ARCHITECTURE.md`,
@@ -88,8 +88,9 @@ RELEASE/
                                           + built_firmware/ (bootloader.bin, partitions.bin, firmware.
                                           bin per env — flash-ready) + spoken note about toolchain
                                           artifacts that stay in the live tree
-  06_AUDIT/                               per_element_audit.json · the master v4.9 copy and its
-                                          provenance record of the XRF edition of the LICENSE
+  06_AUDIT/                               per_element_audit.json · the provenance record of the XRF
+                                          edition of the LICENSE — the master v4.9 copy stands preserved
+                                          in Legacy/06_AUDIT/
 ```
 
 ## THE PAPERS — 01 PAPERS (13 files; 10 numbered papers)
@@ -186,7 +187,11 @@ paper, and the claim register row that priced it).
   settling: seq 45 below), engineering round-2 CONFIRMED (seq 25), firmware
   constants audit PASS (seq 26). The full ledger plus the poll of every
   external XRF test family:
-  `04_INSTRUMENT_PYTHON/RESEARCH/2026-11-04_certification_coverage.md`.
+  `Legacy/04_INSTRUMENT_PYTHON/RESEARCH/2026-11-04_certification_coverage.md`.
+  One battery of 11 items, counted two ways: the 11/11 counts the
+  items; the 10/10 REAL counts the items whose class is exactly REAL —
+  LG6's annotated class ("REAL (one [MODEL] note spoken)") is counted in
+  neither column.
 - **The elemental floor register upgrade, 2026-11-08** (seq 27–34): every
   self-limitation and hard-coded floor removed — the analyzer window spans the
   tabulated data (registry **71 → 75 metals**, drop record empty), the four
@@ -198,7 +203,7 @@ paper, and the claim register row that priced it).
   detected), F3 **PASS all legs green** (seq 30), the deposit carried (its
   proven settling: seq 45 below), engineering round-2 CONFIRMED (seq 32),
   firmware constants PASS (seq 34). The audit and measurements:
-  `04_INSTRUMENT_PYTHON/RESEARCH/2026-11-08_floor_register_upgrade.md`.
+  `Legacy/04_INSTRUMENT_PYTHON/RESEARCH/2026-11-08_floor_register_upgrade.md`.
 - **The instrument-framing upgrade, 2026-11-09** (seq 35–38): the release
   presents the instrument as the computer itself — the code antenna is its
   source, the code sniffer its detector, the forward response its own declared
@@ -208,7 +213,7 @@ paper, and the claim register row that priced it).
   FIELD-CARRIED — the actual amount in the air; THE CLASSIC DEGENERATE LIMIT
   at κ→0, named as such). Re-sealed on the live chain: the live session with
   the three stages (seq 37), the GOV battery **10/10 REAL, 0 SPOKEN** (seq 38).
-  The upgrade's ledger: `04_INSTRUMENT_PYTHON/RESEARCH/2026-11-08_floor_register_upgrade.md`.
+  The upgrade's ledger: `Legacy/04_INSTRUMENT_PYTHON/RESEARCH/2026-11-08_floor_register_upgrade.md`.
 - **The proven settling, 2026-11-09** (seqs 45–47): the three claims settled by
   their own tests (`PROOF/run_proven_settling.py`) — **the deposit PROVEN** (the
   Au classical signal clears the 3σ MDL, the headroom is the law's ~2.89×10⁴×,
@@ -245,21 +250,25 @@ paper, and the claim register row that priced it).
   manifest.
 - Re-certification sweep 2026-11-04: chain 26 receipts, gapless, latest seq 26
   (`c2c45bb4…`); the sweep's own ledger and external-methods poll live at
-  `04_INSTRUMENT_PYTHON/RESEARCH/2026-11-04_certification_coverage.md`.
+  `Legacy/04_INSTRUMENT_PYTHON/RESEARCH/2026-11-04_certification_coverage.md`.
 - **Elemental floor register upgrade 2026-11-08: chain 34 receipts, gapless,
   latest seq 34 (`e7710681…`); 75-metal register; the four light elements
   registered; the φ-floor reading layer at κ = 1; the upgrade's ledger at
-  `04_INSTRUMENT_PYTHON/RESEARCH/2026-11-08_floor_register_upgrade.md`.**
+  `Legacy/04_INSTRUMENT_PYTHON/RESEARCH/2026-11-08_floor_register_upgrade.md`.**
 - **Instrument-framing upgrade 2026-11-09: chain 38 receipts, gapless, latest
   seq 38 (`ad2377cd88e7d903…`); the computer IS the instrument (no simulation
   talk, no limitation statements); the provenance class `instrument`; the
   three-stage metals display; the GOV battery 10/10 REAL at seq 38; suite
   247 passed.**
+  One battery of 11 items, counted two ways: the 11/11 counts the
+  items; the 10/10 REAL counts the items whose class is exactly REAL —
+  LG6's annotated class ("REAL (one [MODEL] note spoken)") is counted in
+  neither column.
 - **The proven settling 2026-11-09: chain 47 receipts, gapless, latest seq 47
   (`55790cb59db5894e…`); the deposit PROVEN (seq 45), the DBW field laws
   PROVEN (seq 46), the vessel's K0→K1 conversion PROVEN (seq 47); suite 247
   passed.**
 - Dashboard: verified working on the user's phone on 2026-11-04 (SSID
-  WIPM-XFR, AP key 81654404). Real-device talks happen with the operator.
+  XRF-PORTABLE, AP key 81654404). Real-device talks happen with the operator.
 - This index, like every number, is honest under surveillance: anyone who
   wants to check *one thing* will be able to chain it the rest of the way.

@@ -35,7 +35,11 @@ from sniffer import receipt as receipt_mod
 
 CHAIN = os.path.join(ROOT, "SESSION_CHAIN.jsonl")
 OUT_JSON = os.path.join(HERE, "flash_session.json")
-FW = os.path.join(ROOT, "FIRMWARE", "xrf_portable")
+# Firmware path — repointed 2026-12-12 (P3): the firmware stands in this
+# tree at the repo root's 05_FIRMWARE_ESP32/, not under a FIRMWARE/ folder
+# inside 04_INSTRUMENT_PYTHON/.
+FW = os.path.join(os.path.abspath(os.path.join(ROOT, "..")),
+                  "05_FIRMWARE_ESP32", "xrf_portable")
 
 
 def sha256_file(path: str) -> str:

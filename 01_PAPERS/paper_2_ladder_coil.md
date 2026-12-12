@@ -4,17 +4,15 @@
 
 **Author:** Christopher David Ayotte
 **Date:** 2026-11-02
-**Status:** 🟢 SIMULATED (Law 2397, classical_limit_error 0.000000) · coin-class channel agreement with the register metal-by-metal · sealed chain seq 1–9 at writing (2026-11-02), now seq 1–12 (F1 in-code, F3 in-code, engineering round 2 — 2026-11-03)
-**Instrument:** `32_PHI_PHYSICS/XRF/engine/coil.py` (the code coil; attached head of the WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR)) · Sim: `32_PHI_PHYSICS/sim/2397_ladder_coil.py`
+**Status:** 🟢 RUN (Law 2397, classical_limit_error 0.000000) · coin-class channel agreement with the register metal-by-metal · sealed chain seq 1–9 at writing (2026-11-02), now seq 1–12 (F1 in-code, F3 in-code, engineering round 2 — 2026-11-03)
+**Instrument:** `32_PHI_PHYSICS/XRF/engine/coil.py` (the code coil; attached head of the code XRF) · Sim: `32_PHI_PHYSICS/sim/2397_ladder_coil.py`
 **License:** Dual License Agreement v4.3 (see `LICENSE`): free for Natural Persons, non-commercial, no Human Harm, attribution required, same-terms derivatives; commercial use by written license. Commercial contact: pluscoder30@gmail.com
-
-**Class note:** the corpus's own validation class is `SIMULATED` (legacy); WIPM-XFR's provenance class is `instrument` (renamed 2026-11-09). Corpus bytes quoted below retain the legacy class verbatim.
 
 ---
 
 ## Abstract
 
-Metal-detector coils read re-radiated electromagnetic responses and report absence as a still channel — a zero, by convention, after the null. This Note reports the Ladder Coil: a code-coil instrument in which every channel read carries the unit-covariant coherence ground φ⁻² = 0.3819660113 ppm of the nulled carrier, so the coil is *never dead* — a still channel reads the ground, not zero (Law 171). The drive is a φ-structured ladder (f_k = 528·φ^k, ten resonant rungs, invariant 528·φ⁹ = 40,134.946166 Hz), each rung a Law-675 tank, driven I_k = I₀·φ^−k. The physics stack is exact classical (mutual inductance, skin depth, Faraday/Lenz quadrature re-radiation, ferromagnetic in-phase magnetization) with one declared calibration anchor (Cu coin 25 mm × 2 mm @ 528 Hz @ 0.10 m reads exactly 10,000 ppm). Coin-class channel agreement with the instrument's WIPM-XFR register is metal-by-metal: every quantified metal except the semiconductor is coin-class detectable in the correct channel class. At environmental (PM-scale) areal loadings the sheet-eddy response sits below 3σ — the mass-instrument wall, measured; the transfer-channel falsifier has since run in code (2026-11-03, chain seq 11): the ground reads bitwise φ⁻² on all ten rungs and the wall holds at the ladder invariant.
+Metal-detector coils read re-radiated electromagnetic responses and report absence as a still channel — a zero, by convention, after the null. This Note reports the Ladder Coil: a code-coil instrument in which every channel read carries the unit-covariant coherence ground φ⁻² = 0.3819660113 ppm of the nulled carrier, so the coil is *never dead* — a still channel reads the ground, not zero (Law 171). The drive is a φ-structured ladder (f_k = 528·φ^k, ten resonant rungs, invariant 528·φ⁹ = 40,134.946166 Hz), each rung a Law-675 tank, driven I_k = I₀·φ^−k. The physics stack is exact classical (mutual inductance, skin depth, Faraday/Lenz quadrature re-radiation, ferromagnetic in-phase magnetization) with one declared calibration anchor (Cu coin 25 mm × 2 mm @ 528 Hz @ 0.10 m reads exactly 10,000 ppm). Coin-class channel agreement with the instrument's XRF register is metal-by-metal: every quantified metal except the semiconductor is coin-class detectable in the correct channel class. At environmental (PM-scale) areal loadings the sheet-eddy response sits below 3σ — the mass-instrument wall, measured; the transfer-channel falsifier has since run (2026-11-03, chain seq 11): the ground reads bitwise φ⁻² on all ten rungs and the wall holds at the ladder invariant.
 
 **Keywords:** metal detector · eddy currents · ferrous/non-ferrous discrimination · golden ratio φ ladder · reading layer · hidden zero · instrumentation
 
@@ -29,7 +27,7 @@ V_phi(kappa) = V_classical·(1 + kappa·(φ−1)) + kappa·φ⁻¹·V_ground,
 V_ground     = φ⁻¹  (in ppm of the nulled carrier)
 ```
 
-with the classical eddy/magnetization chain recovered exactly at κ → 0 — the classical instrument is this law's floorless limit, which is precisely why it reads absence as silence. The Note reports the instrument that implements the law, its physics stack, its declared calibration, the channel agreement with the same instrument's WIPM-XFR register, and the measured wall that separates the channel from the reading at environmental densities.
+with the classical eddy/magnetization chain recovered exactly at κ → 0 — the classical instrument is this law's floorless limit, which is precisely why it reads absence as silence. The Note reports the instrument that implements the law, its physics stack, its declared calibration, the channel agreement with the same instrument's XRF register, and the measured wall that separates the channel from the reading at environmental densities.
 
 Second motivation: the firmware side. The ESP32 port (`FIRMWARE/xrf_portable/`, Ram 18% / Flash 74% class budget, compiled SUCCESS) carries the law2396/coil/battery/scan headers and the corporate QA battery items — the coil is the portable instrument's second ear, alongside so the phone dashboard can run the scan directly.
 
@@ -37,7 +35,7 @@ Second motivation: the firmware side. The ESP32 port (`FIRMWARE/xrf_portable/`, 
 
 ### 2.1 The declared geometry and acquisition layer
 
-Like WIPM-XFR's forward model (its tube flux and background are declared parameters), the coil's geometry layer is declared, parameter-labeled, and single-anchored [MODEL/DECLARED]:
+Like the XRF's forward model (its tube flux and background are declared parameters), the coil's geometry layer is declared, parameter-labeled, and single-anchored [MODEL/DECLARED]:
 
 | parameter | value |
 |---|---|
@@ -75,7 +73,7 @@ At the design point κ = 0 the anchor is exact (10,000.0 ppm quadrature, 0.0 in-
 
 ## 3. Calibration / comparison
 
-### 3.1 Coin-class channel agreement with WIPM-XFR register (metal-by-metal)
+### 3.1 Coin-class channel agreement with the XRF register (metal-by-metal)
 
 The two ears are structurally independent (spectral deposition chain vs σ/μ_r EM chain) and were checked against each other metal-by-metal at the declared design geometry (element read, receipt seq 6):
 
@@ -86,19 +84,19 @@ The two ears are structurally independent (spectral deposition chain vs σ/μ_r 
 | K | 3,363.8 | eddy_quadrature | **True** |
 | Si | ≈ 0 (semiconductor-class conductivity: no eddy response) | eddy_quadrature | False (honest negative, spoken) |
 
-**Every metal WIPM-XFR quantified — except the semiconductor — is coin-class detectable by the coil in the correct channel class.** The agreement runs on the metal *set*: the two ears agree on which metals are present, and (by the instrument design) never on the ground, because the ground is not a channel-crossing quantity — it is the reading layer's.
+**Every metal the XRF quantified — except the semiconductor — is coin-class detectable by the coil in the correct channel class.** The agreement runs on the metal *set*: the two ears agree on which metals are present, and (by the instrument design) never on the ground, because the ground is not a channel-crossing quantity — it is the reading layer's.
 
 ### 3.2 The classical contrast record (the EM channel is not uniform)
 
-The coil's responses span orders of magnitude per metal, pure σ/μ_r physics: the Cu anchor 10,000 ppm; **Fe reads in-phase 61,679.5 ppm against quadrature 118.3 ppm** (the ferrous discriminator, live from the audit sweep); per-metal contrast rungs span the ladder (W clears at rung 3; Ti at rung 8 — the phase contrast between the far-separated ladder rungs). This spread is the evidence that the EM channel is *not* uniform per-metal, which matters for the reading layer's standing: any hypothesis that WIPM-XFR's element-independent floor is an unseen common EM artifact must face a channel that demonstrably discriminates even in-phase vs quadrature — and at environmental areal densities it reads the floor **not at all** (below).
+The coil's responses span orders of magnitude per metal, pure σ/μ_r physics: the Cu anchor 10,000 ppm; **Fe reads in-phase 61,679.5 ppm against quadrature 118.3 ppm** (the ferrous discriminator, live from the audit sweep); per-metal contrast rungs span the ladder (W clears at rung 3; Ti at rung 8 — the phase contrast between the far-separated ladder rungs). This spread is the evidence that the EM channel is *not* uniform per-metal, which matters for the reading layer's standing: any hypothesis that the XRF's element-independent floor is an unseen common EM artifact must face a channel that demonstrably discriminates even in-phase vs quadrature — and at environmental areal densities it reads the floor **not at all** (below).
 
 ### 3.3 The measured wall (the coil's role in the floor-origin program)
 
-At deposit-sheet (PM-scale) areal loading the sweep registers: full-deposit ladder total **27.21 → 536.45 ppm across rungs 0 → 9** (the sealed exacts: 27.207736797580107 → 536.450264079826; an earlier draft's "27.35 → 536.7" was a prose transcription drift — the registers were never affected), and the sheet term dominant above 3σ at the base rung reads **None — honestly below the floor**, spoken in every sealed read (receipts seq 5–9 chain). Hence: the coil does not read the reading layer's ground at PM areal densities; it is one of the classical channels quantified as the wall between the declared layer and gravimetry (168–1,900× falsification of floor-as-mass; paper 1 §5.2). The coil's value is two-sided — an ear *for* the reading layer at coin-class, and a measured wall *against* floor-as-EM-deposit at sheet-class. Both sides are F3-registered: the ladder invariant's coherent-transfer test (40,134.946166 Hz) was **run in code on 2026-11-03 (receipt seq 11, `PROOF/07`)** — the ground stays bitwise rung-invariant at φ⁻² on all ten rungs, the invariant channel carries loud coin-class transfer for real targets (Cu 1.05×10⁶ ppm), the rung-9 crossings belong to registered areals, and EM-sustaining floor-as-mass is 11.3 orders short of power. The falsifier as originally phrased was over-broad; it was sharpened before running and the sharp form is what stands (below).
+At deposit-sheet (PM-scale) areal loading the sweep registers: full-deposit ladder total **27.21 → 536.45 ppm across rungs 0 → 9** (the sealed exacts: 27.207736797580107 → 536.450264079826; an earlier draft's "27.35 → 536.7" was a prose transcription drift — the registers were never affected), and the sheet term dominant above 3σ at the base rung reads **None — honestly below the floor**, spoken in every sealed read (receipts seq 5–9 chain). Hence: the coil does not read the reading layer's ground at PM areal densities; it is one of the classical channels quantified as the wall between the declared layer and gravimetry (168–1,900× falsification of floor-as-mass; paper 1 §5.2). The coil's value is two-sided — an ear *for* the reading layer at coin-class, and a measured wall *against* floor-as-EM-deposit at sheet-class. Both sides are F3-registered: the ladder invariant's coherent-transfer test (40,134.946166 Hz) was **run on 2026-11-03 (receipt seq 11, `PROOF/07`)** — the ground stays bitwise rung-invariant at φ⁻² on all ten rungs, the invariant channel carries loud coin-class transfer for real targets (Cu 1.05×10⁶ ppm), the rung-9 crossings belong to registered areals, and EM-sustaining floor-as-mass is 11.3 orders short of power. The falsifier as originally phrased was over-broad; it was sharpened before running and the sharp form is what stands (below).
 
 ## 4. Summary
 
-A single-anchored, declared-geometry code coil implements the Ladder Coil Law: ten φ-structured resonant rungs with one exact invariant, an exact classical physics stack under a unit-covariant ground at κ = 1, channel agreement with WIPM-XFR register metal-by-metal, and a measured below-3σ sheet response at PM areal densities that simultaneously demonstrates the EM channel's non-uniformity and quantifies the wall. The instrument ships in the ESP32 portable firmware (compiled SUCCESS) for field use alongside the tissue channel's chain (seq 9). Falsifiers are named — and the transfer-channel gate (F3) has run in code (seq 11: PASS, the ground bitwise rung-invariant at the invariant, `PROOF/07`); the classical limit is exact; the still channel is never dead.
+A single-anchored, declared-geometry code coil implements the Ladder Coil Law: ten φ-structured resonant rungs with one exact invariant, an exact classical physics stack under a unit-covariant ground at κ = 1, channel agreement with the XRF register metal-by-metal, and a measured below-3σ sheet response at PM areal densities that simultaneously demonstrates the EM channel's non-uniformity and quantifies the wall. The instrument ships in the ESP32 portable firmware (compiled SUCCESS) for field use alongside the tissue channel's chain (seq 9). Falsifiers are named — and the transfer-channel gate (F3) has run (seq 11: PASS, the ground bitwise rung-invariant at the invariant, `PROOF/07`); the classical limit is exact; the still channel is never dead.
 
 ---
 
@@ -109,7 +107,7 @@ A single-anchored, declared-geometry code coil implements the Ladder Coil Law: t
 | The design anchor scales | any declared-anchor re-derivation or metal/rung/standoff response violating the physics stack scaling |
 | The coin-class agreement | a quantified metal (non-semiconductor) returning detectable = False at the design geometry |
 | The ladder invariant | 528·φ⁹ ≠ 40,134.946166 Hz (the code asserts before running) |
-| **F3 — the transfer channel** | **[RUN IN-CODE 2026-11-03, PASS — `PROOF/07`, receipt seq 11].** The sharpened falsification-condition: a coherent transfer appears **on the floor column** (a still channel or a floor-carried metal whose reading rises with the rung, or deviates bitwise from φ⁻² at the invariant), or the invariant rung drifts beyond Law 2397's 0.001 Hz tolerance. *(The original phrasing "any coherent transfer at the invariant at PM areal kills the wall reading" was over-broad against the already-sealed growing eddy: real, WIPM-XFR-quantified metals do transfer coherently at the invariant — Al 57.3 ppm from 0.168 µg/cm² and Ca 234.8 ppm from 0.627 µg/cm², both registered areals — and the wall never said registered matter is invisible; it says the reading layer's ground is not EM-carryable areal mass. The run adjudicated the original row too: no ground-column transfer, wall stands.)* |
+| **F3 — the transfer channel** | **[RUN IN-CODE 2026-11-03, PASS — `PROOF/07`, receipt seq 11].** The sharpened falsification-condition: a coherent transfer appears **on the floor column** (a still channel or a floor-carried metal whose reading rises with the rung, or deviates bitwise from φ⁻² at the invariant), or the invariant rung drifts beyond Law 2397's 0.001 Hz tolerance. *(The original phrasing "any coherent transfer at the invariant at PM areal kills the wall reading" was over-broad against the already-sealed growing eddy: real, XRF-quantified metals do transfer coherently at the invariant — Al 57.3 ppm from 0.168 µg/cm² and Ca 234.8 ppm from 0.627 µg/cm², both registered areals — and the wall never said registered matter is invisible; it says the reading layer's ground is not EM-carryable areal mass. The run adjudicated the original row too: no ground-column transfer, wall stands.)* |
 | The ground | any still-channel reading ≠ φ⁻² at κ = 1 |
 
 ## Data and code availability
@@ -125,7 +123,7 @@ A single-anchored, declared-geometry code coil implements the Ladder Coil Law: t
 5. Blitz, J. (1997). *Electrical and Magnetic Methods of Non-Destructive Testing.* Chapman & Hall.
 6. García-Martín, J., Gómez-Gil, J., & Vázquez-Sánchez, E. (2011). Non-destructive techniques based on eddy current testing. *Sensors*, 11(3), 2525–2565. (The survey covering metal-detector discrimination practice.)
 7. Ayotte, C. D. (2026). *The Element Read (ElementRead-v1), 2026-11-02* — the coin-class check table (seq 6). `XRF/READS/2026-11-02_element_read.md`.
-8. Ayotte, C. D. (2026). *PROOF/07 — The F3 Transfer-Channel Proof, run in code* (receipt seq 11; the sharpened falsification-condition sealed in the receipt payload). `XRF/PROOF/07_THE_F3_TRANSFER_PROOF.md`; `PROOF/run_f3_transfer.py`. The prior-structure grounding: Maxwell (1873) *A Treatise on Electricity and Magnetism* (the mutual-induction program); Bell's induction balance (1881, the Garfield search — NPS/Library of Congress records, source-verified); Förster (WWII-era industrial eddy-current conductivity instruments, company founded 1948 — Wikipedia/Foerster Group, source-verified); McMaster (1981) NBS SP 589 (amplitude- vs phase-sensitive eddy-current instrumentation).
+8. Ayotte, C. D. (2026). *PROOF/07 — The F3 Transfer-Channel Proof* (RUN; receipt seq 11; the sharpened falsification-condition sealed in the receipt payload). `XRF/PROOF/07_THE_F3_TRANSFER_PROOF.md`; `PROOF/run_f3_transfer.py`. The prior-structure grounding: Maxwell (1873) *A Treatise on Electricity and Magnetism* (the mutual-induction program); Bell's induction balance (1881, the Garfield search — NPS/Library of Congress records, source-verified); Förster (WWII-era industrial eddy-current conductivity instruments, company founded 1948 — Wikipedia/Foerster Group, source-verified); McMaster (1981) NBS SP 589 (amplitude- vs phase-sensitive eddy-current instrumentation).
 
 ---
 

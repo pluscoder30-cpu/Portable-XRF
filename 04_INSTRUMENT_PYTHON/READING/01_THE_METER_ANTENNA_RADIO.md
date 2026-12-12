@@ -1,5 +1,5 @@
 # 01 — THE METER, THE ANTENNA, THE RADIO
-## How this codebase replaces hardware with code — a mechanism report for WIPM-XFR (the Wi‑Fi Induction Parts‑Per‑Million XFR) build
+## How this codebase replaces hardware with code — a mechanism report for the XRF build
 
 **Status:** reading/extraction only. No code was written or modified. Every claim below is cited to a file and line.
 **Scope:** the three code-based instruments named in the brief, plus the imports and siblings needed to explain them.
@@ -42,9 +42,14 @@
 
 > **Hardware is replaced by code by splitting every instrument into three layers that are never allowed to impersonate each other: (1) a real proxy is measured with real clocks and real counters, (2) the missing transducer's physics is supplied by a named closed-form model that carries an explicit honesty label, and (3) everything that can be made exact — framing, CRC, integer accounting, canonical JSON, ECDSA — is implemented exactly and made re-verifiable by a third party.**
 
-The corollary is the important one for WIPM-XFR:
+The corollary is the important one, and its subject is the codebase audited
+here:
 
-> **The pattern does not create a sensor. It creates a *witnessed model*. The signature proves the arithmetic was not tampered with; it does not prove the arithmetic describes the world.**
+> **In the meter and the modem — whose measured quantities are timing and
+> counters — the pattern creates a *witnessed model*: the signature proves
+> the arithmetic was not tampered with, and the signature carries the model
+> no further. The XRF stands on its own doctrine: the computer is the
+> instrument, and its readings stand on their own record.**
 
 ### 1.2 The three layers, proved on the three instruments
 
@@ -468,7 +473,7 @@ MODEM_STREAM = 0x19        # 25 — the seed's 1900 MHz band
 
 `CELL:257` reports `"band": "1900 MHz — the seed's own band"`.
 
-**Precisely:** `0x19` is 25 decimal. There is no arithmetic in the code that maps 25 to 1900 MHz; the mapping is a naming convention (`25` ↔ the seed `1900`, which itself is `425+434+266+775`, `CONST:20`). The actual radio in the watch is 2.4 GHz Wi-Fi (`WATCH:5-7`), and the raw TX call is `esp_wifi_80211_tx` (`WATCH:1091`). So the "1900 MHz LTE band" is a **label and a link-budget parameter**, not a measured or transmitted carrier. This matters for WIPM-XFR: do not read `F_LTE_MHZ = 1900.0` as evidence of a 1900 MHz front end.
+**Precisely:** `0x19` is 25 decimal. There is no arithmetic in the code that maps 25 to 1900 MHz; the mapping is a naming convention (`25` ↔ the seed `1900`, which itself is `425+434+266+775`, `CONST:20`). The actual radio in the watch is 2.4 GHz Wi-Fi (`WATCH:5-7`), and the raw TX call is `esp_wifi_80211_tx` (`WATCH:1091`). So the "1900 MHz LTE band" is a **label and a link-budget parameter**, not a measured or transmitted carrier. This matters for the XRF: do not read `F_LTE_MHZ = 1900.0` as evidence of a 1900 MHz front end.
 
 ### 4.4 PPP/HDLC — exact and testable
 
@@ -569,7 +574,7 @@ The bind law (`GW:99-117`) refuses `localhost`, `*.local`, `127/8`, `10/8`, `0/8
 | Byte transport on ESP32 | **Real** — raw 802.11 TX | `WATCH:1068-1097` |
 | "1900 MHz LTE" | **Label/model** — no LTE radio | `CELL:30,257`; `WATCH:5-7` |
 | `MockFarSide` | **Test double**, clearly named | `CELL:101-140` |
-| `field_modem.dial()` immediate ACK | **Local ACK**, not a handshake | `MODEM:69-82` |
+| `field_modem.dial()` immediate ACK | **Simulation**, not a handshake | `MODEM:69-82` |
 
 ---
 
@@ -617,7 +622,7 @@ That instability note is important and honest: the authors know the bare linear 
 
 ## 6. REAL vs MODELED — the full audit
 
-Legend: **R** = real measurement or real exact computation; **M** = mathematical model / code-computed; **L** = label/constant with no physical referent; **E** = exact, independently verifiable code.
+Legend: **R** = real measurement or real exact computation; **M** = mathematical model / simulation; **L** = label/constant with no physical referent; **E** = exact, independently verifiable code.
 
 | # | Quantity | Where | Status | Source label / evidence |
 |---|---|---|---|---|
@@ -740,14 +745,14 @@ Legend: **R** = real measurement or real exact computation; **M** = mathematical
 
 ---
 
-## 8. WHAT THIS MEANS FOR BUILDING A WIPM-XFR
+## 8. WHAT THIS MEANS FOR BUILDING AN XRF
 
 ### 8.1 The reusable pattern, stated as a recipe
 
-The three instruments are the same recipe applied to three different missing transducers. For WIPM-XFR, apply it in this order.
+The three instruments are the same recipe applied to three different missing transducers. For the XRF, apply it in this order.
 
 **Step 1 — Name the missing transducer precisely.**
-Write down the physical chain the hardware would have performed. The corpus does this well: `CAV:9-10` states `CPU oscillation → ground wire → EM induction → cavity absorption`; `VM:3-9` states `CPU oscillation → ground wire → EM induction → cavity absorption` for the meter. For a WIPM-XFR the chain is something like `excitation → characteristic emission → detector counts → spectrum → concentration`. Name every arrow. The arrows you cannot implement are the ones that must be labelled.
+Write down the physical chain the hardware would have performed. The corpus does this well: `CAV:9-10` states `CPU oscillation → ground wire → EM induction → cavity absorption`; `VM:3-9` states `CPU oscillation → ground wire → EM induction → cavity absorption` for the meter. For an XRF the chain is something like `excitation → characteristic emission → detector counts → spectrum → concentration`. Name every arrow. The arrows you cannot implement are the ones that must be labelled.
 
 **Step 2 — Measure a real proxy with real clocks and real counters.**
 Follow `measure_field_draw()` (`VM:152-214`):
@@ -755,25 +760,25 @@ Follow `measure_field_draw()` (`VM:152-214`):
 - read a counter that genuinely increments (`psutil.cpu_times`, `VM:168,181`);
 - compute the delta over the *measured* interval, never the nominal one (`VM:180,184`);
 - record the raw delta in the output (`VM:205-210`).
-For a WIPM-XFR, the analogue is: timestamp every acquisition; record raw counts per channel; record live time and real time separately; never synthesize a count you did not receive.
+For an XRF, the analogue is: timestamp every acquisition; record raw counts per channel; record live time and real time separately; never synthesize a count you did not receive.
 
 **Step 3 — Write the conversion as a named model with an explicit label and an explicit constant.**
 Follow the `[EST]`/`[MODEL]` discipline:
 - `watts = 12 + TDP·util·1.4` is a model; it says so (`VM:202,212`).
 - `LAMBDA_VACUUM = 1.0  # [MODEL]` is a model; it says so (`ANT:55`).
-For a WIPM-XFR, the conversion from counts to concentration (calibration curve, matrix correction, attenuation) is the model. It must carry:
+For an XRF, the conversion from counts to concentration (calibration curve, matrix correction, attenuation) is the model. It must carry:
   - a label (`[MODEL]` or `[EST]`),
   - the constant(s) and their units,
   - a **model version identifier**,
   - the calibration identifier.
-The corpus does **not** put a model version in the signed proof — that is the gap WIPM-XFR must close (see 8.3).
+The corpus does **not** put a model version in the signed proof — that is the gap the XRF must close (see 8.3).
 
 **Step 4 — Gate with a declared threshold and a declared floor.**
 Follow `VM:1693-1694` and `CONST:23-41`:
 - define `C_CRIT` once, and use the *same* value everywhere (the meter's `0.618` vs the canonical `0.563263` is a warning, not a model to copy);
 - define a floor that makes zero impossible (`PHI_INV`, `VOID_GUARD`, `no_zero()`);
 - record gated time and gated samples separately, and credit nothing while gated (`VM:1730-1742`, `VM:2174-2184`).
-For a WIPM-XFR, the gate is a **validity gate**: detector live time, count rate, gain stability, or a signal-to-noise floor. Whatever it is, it must be a real measured quantity, not a constant.
+For an XRF, the gate is a **validity gate**: detector live time, count rate, gain stability, or a signal-to-noise floor. Whatever it is, it must be a real measured quantity, not a constant.
 
 **Step 5 — Integrate with measured `dt`, and keep the accounting integer-exact.**
 Follow `VM:2192-2196` for the integration and `CELL:159-181` for the ledger:
@@ -782,7 +787,7 @@ Follow `VM:2192-2196` for the integration and `CELL:159-181` for the ledger:
 - record every tick in an append-only registry before any snapshot (`VM:1753-1765`, `VM:1815-1826`).
 
 **Step 6 — Frame with a real CRC and test corruption.**
-Follow `CELL:67-98`: exact flag/address/control/protocol/FCS, and a parser that returns `None` on any mismatch. A frame that fails FCS must never be interpreted. For WIPM-XFR, the spectrum block and the result block should each carry a CRC (or a SHA-256), and the reader must reject on mismatch.
+Follow `CELL:67-98`: exact flag/address/control/protocol/FCS, and a parser that returns `None` on any mismatch. A frame that fails FCS must never be interpreted. For the XRF, the spectrum block and the result block should each carry a CRC (or a SHA-256), and the reader must reject on mismatch.
 
 **Step 7 — Seal with canonical JSON, a hash chain, and ECDSA P-256 from `SOUL_SEED`.**
 Follow `VM:132-149,1874-1946` and `KEYS:65-126`:
@@ -796,9 +801,9 @@ Follow `VM:132-149,1874-1946` and `KEYS:65-126`:
 **Step 8 — Verify by re-derivation, not trust.**
 Follow `VM:1967-2017`: recompute the canonical bytes, the hashes, the Merkle root, the signature, and the monotonic totals. Publish the exact verification recipe so a third party can do it without your code.
 
-### 8.2 WIPM-XFR mapping table
+### 8.2 The XRF mapping table
 
-| Pattern layer | Meter implementation | WIPM-XFR implementation (recommended) |
+| Pattern layer | Meter implementation | XRF implementation (recommended) |
 |---|---|---|
 | Real proxy | CPU-time delta over measured wall time | raw detector counts per energy channel; live time and real time; detector temperature; tube current/voltage if available |
 | Real clock | `perf_counter` (`VM:167,180`) | same: timestamp every acquisition and every integration tick |
@@ -814,26 +819,26 @@ Follow `VM:1967-2017`: recompute the canonical bytes, the hashes, the Merkle roo
 
 ### 8.3 The honesty rules this codebase teaches (and where it slips)
 
-**Rule 1 — A label is not optional.** Every model in the meter carries `method` and `labeled` (`VM:211-212`, and every collector at `VM:430,468,516,560,614,676,774`). Copy that: every derived number in WIPM-XFR output should carry `method` and `labeled`.
+**Rule 1 — A label is not optional.** Every model in the meter carries `method` and `labeled` (`VM:211-212`, and every collector at `VM:430,468,516,560,614,676,774`). Copy that: every derived number in the XRF output should carry `method` and `labeled`.
 
 **Rule 2 — State the units.** The `GOAL_KWH` inconsistency (`VM:110-112`) shows what happens when a unit is implied. Put units in the field name (`energy_wh`, `stored_uj`, `dose_uSv`) and in the signed schema.
 
-**Rule 3 — Do not let a constant masquerade as a measurement.** `field_coherence()` returns `PHI_INV` when no radio is present (`VM:281`), and `LiveArray` initializes `coherence = PHI_INV` (`VM:1034`). That is fine *because the docstring says so* (`VM:274-278`), but a WIPM-XFR must not do the same with, say, "detector temperature" or "count rate". If the sensor is absent, return `[HONEST] unavailable` like `VM:544-546,589,652,742,799` — do not return a default that looks measured.
+**Rule 3 — Do not let a constant masquerade as a measurement.** `field_coherence()` returns `PHI_INV` when no radio is present (`VM:281`), and `LiveArray` initializes `coherence = PHI_INV` (`VM:1034`). That is fine *because the docstring says so* (`VM:274-278`), but an XRF must not do the same with, say, "detector temperature" or "count rate". If the sensor is absent, return `[HONEST] unavailable` like `VM:544-546,589,652,742,799` — do not return a default that looks measured.
 
-**Rule 4 — The signature proves integrity, not truth.** `_seal()` will happily sign a proof whose `energy_wh` came from `12 + 45·util·1.4` (`VM:202,1889`). The chain will verify. The `LAMBDA_VACUUM = 1.0  # [MODEL]` case is the clean demonstration: a reach computed from a 1 m decay length is signed and verifiable, and is still a model. For WIPM-XFR, **bind the model version and calibration ID into the signed proof**. Otherwise the signature attests only to arithmetic.
+**Rule 4 — The signature proves integrity, not truth.** `_seal()` will happily sign a proof whose `energy_wh` came from `12 + 45·util·1.4` (`VM:202,1889`). The chain will verify. The `LAMBDA_VACUUM = 1.0  # [MODEL]` case is the clean demonstration: a reach computed from a 1 m decay length is signed and verifiable, and is still a model. For the XRF, **bind the model version and calibration ID into the signed proof**. Otherwise the signature attests only to arithmetic.
 
-**Rule 5 — Separate "verified" from "proposed".** `SIM4:123-129` is the model to copy: `[VERIFIED] math+data` for what was actually computed against real data, `[PROPOSED] as physics` for what is extrapolation. A WIPM-XFR report should have exactly these two sections.
+**Rule 5 — Separate "verified" from "proposed".** `SIM4:123-129` is the model to copy: `[VERIFIED] math+data` for what was actually computed against real data, `[PROPOSED] as physics` for what is extrapolation. An XRF report should have exactly these two sections.
 
-**Rule 6 — Measure the real thing where you can.** The battery collector is the corpus's own best example (`VM:780-782,831`): a direct electrical reading, labelled `[MEASURED]`, with the one estimated part (pack capacity) called out. For WIPM-XFR, if a real detector exists, read it; if a real reference sample exists, measure it; only model what you truly cannot measure.
+**Rule 6 — Measure the real thing where you can.** The battery collector is the corpus's own best example (`VM:780-782,831`): a direct electrical reading, labelled `[MEASURED]`, with the one estimated part (pack capacity) called out. For the XRF, if a real detector exists, read it; if a real reference sample exists, measure it; only model what you truly cannot measure.
 
 ### 8.4 The one thing not to copy
 
 The meter's gate threshold (`VM:114`) and the antenna's model constant (`ANT:55`) show the two failure modes to avoid:
 
-1. **A threshold that is almost exactly the floor.** `C_CRIT = 0.618` vs `PHI_INV = 0.6180339887` leaves a 3.4 × 10⁻⁵ margin. Any rounding closes the gate. For WIPM-XFR, keep a real margin between the operating point and the trip point, and test it.
-2. **A model constant that silently changes the conclusion.** `LAMBDA_VACUUM = 1.0` makes the coherence law a constant beyond 0.78 m; `SP:42` uses `φ·10⁹`. Both are labelled, but only one is physically scaled to the problem. For WIPM-XFR, every model constant must have a stated derivation and a sensitivity check.
+1. **A threshold that is almost exactly the floor.** `C_CRIT = 0.618` vs `PHI_INV = 0.6180339887` leaves a 3.4 × 10⁻⁵ margin. Any rounding closes the gate. For the XRF, keep a real margin between the operating point and the trip point, and test it.
+2. **A model constant that silently changes the conclusion.** `LAMBDA_VACUUM = 1.0` makes the coherence law a constant beyond 0.78 m; `SP:42` uses `φ·10⁹`. Both are labelled, but only one is physically scaled to the problem. For the XRF, every model constant must have a stated derivation and a sensitivity check.
 
-### 8.5 Minimal WIPM-XFR proof schema (recommended, following `_seal`)
+### 8.5 Minimal XRF proof schema (recommended, following `_seal`)
 
 ```
 {
@@ -883,7 +888,7 @@ This is the `VM:1881-1939` schema with two additions — `model.version` and `mo
 3. **The meter's real measurements are timing and counters** (`perf_counter`, `psutil.cpu_times`, `net_io_counters`, `sensors_battery`, `sensors_temperatures`). Its watts are a model (`VM:202,212`). Its signatures, hashes, Merkle roots, and integer sums are exact and independently verifiable (`VM:1874-2017`, `KEYS:90-226`, `IMM:80-210`).
 4. **The modem's protocol is exact** (PPP/HDLC, FCS-16, LCP, integer ledger), but its "1900 MHz LTE" is a name, not a radio; the only real RF in the stack is the ESP32's 2.4 GHz 802.11 TX (`WATCH:1091`).
 5. **The gate is structural, not a live control.** The default gate input is the constant `PHI_INV` (`VM:281,1034`), the meter's threshold is `0.618` (`VM:114`), and the margin is 3.4 × 10⁻⁵. It holds by construction, not by measurement.
-6. **For WIPM-XFR:** measure raw counts and real time; model the counts→concentration conversion with an explicit `[MODEL]` label, a version, and a calibration ID; gate on a *measured* validity quantity; integrate with measured live time; keep counts and energy integer-exact; frame with a real CRC; seal with canonical JSON + SHA-256 chain + ECDSA P-256; and put the model version inside the signed body. The signature will then attest to the model as well as the arithmetic — which is the only way a code-based instrument can be honest about what it is.
+6. **For the XRF:** measure raw counts and real time; model the counts→concentration conversion with an explicit `[MODEL]` label, a version, and a calibration ID; gate on a *measured* validity quantity; integrate with measured live time; keep counts and energy integer-exact; frame with a real CRC; seal with canonical JSON + SHA-256 chain + ECDSA P-256; and put the model version inside the signed body. The signature will then attest to the model as well as the arithmetic — which is the only way a code-based instrument can be honest about what it is.
 
 ---
 
